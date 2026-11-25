@@ -1,21 +1,22 @@
 Component	Software	Version	Purpose	Status
-QC	FastQC	0.12.1	Raw and post-trimming read quality	Recorded in thesis
-QC	MultiQC	1.18	Aggregate QC reports	Recorded in thesis
-QC	fastp	0.23.4	Adapter/poly-G trimming and quality filtering	Recorded in thesis
-QC	SeqKit	2.13.0	Read-count and sequence summaries	Recorded in thesis
-Host removal	Bowtie2	2.5.5	Chicken host-read removal	Recorded in thesis
-Taxonomy	MetaPhlAn	4.2.5	Primary taxonomic profiling	Recorded in thesis
-Taxonomy	Kraken2	2.17.1	Secondary classification	Recorded in thesis
-Taxonomy	Bracken	3.0.1	Secondary abundance estimation	Recorded in thesis
-Function	HUMAnN	3.9	Functional profiling	Recorded in thesis
-Function	DIAMOND	Not recorded	Translated HUMAnN search	Version not stated in thesis
-Assembly	MEGAHIT	Not recorded	Independent per-sample metagenome assembly	Version not stated in thesis
-Gene prediction	Prodigal	Not recorded	Protein prediction for CAZyme analysis	Version not stated in thesis
-CAZyme	dbCAN	Not recorded	CAZyme annotation	Version not stated in thesis
-Resistome	RGI	Not recorded	CARD resistome screening	Version not stated in thesis
-Resistome/Virulome	ABRicate	1.4.0	ResFinder/VFDB/PlasmidFinder screening	Recorded in thesis
-Resistome	KMA	Not recorded	Read-level ResFinder ARG quantification	Version not stated in thesis
-Mobilome	ISEScan	1.7.3	Insertion-sequence detection	Recorded in thesis
-Mobilome	IntegronFinder	2.0.6	Integron and attC detection	Recorded in thesis
-Mobilome	geNomad	1.12.0	Plasmid/virus/provirus classification	Recorded in thesis
-Alignment	BLASTN	Not recorded	mph(A) locus nucleotide comparison	Version not stated in thesis
+QC	FastQC	0.12.1	Raw and post-trimming read quality	Thesis-reported; execution version not independently recovered
+QC	MultiQC	1.18	Aggregate QC reports	Thesis-reported; execution version not independently recovered
+QC	fastp	0.23.4	Adapter/poly-G trimming and quality filtering	Thesis-reported; execution version not independently recovered
+QC	SeqKit	2.13.0	Read-count and sequence summaries	Thesis-reported; matching current Conda installations
+Host removal	Bowtie2	2.5.5	Chicken host-read removal	Thesis-reported; matching analysis environments
+Taxonomy	MetaPhlAn	4.2.6	Primary taxonomic profiling	Environment-history confirmed; primary outputs generated after environment creation
+Taxonomy	Kraken2	2.17.1	Secondary taxonomic classification	Analysis-environment history confirmed
+Taxonomy	Bracken	3.1	Secondary abundance estimation	Analysis-environment history confirmed
+Function	HUMAnN	3.9	Functional profiling	Project-side record and analysis environment confirmed
+Function	DIAMOND	2.1.24	Translated HUMAnN search	HUMAnN analysis environment confirmed
+Assembly	MEGAHIT	1.2.9	Independent per-sample metagenome assembly	Execution-confirmed in project logs
+Gene prediction	Prodigal	2.6.3	Metagenomic protein prediction for RGI and downstream CAZyme analysis	Execution-confirmed in project logs
+CAZyme	dbCAN	5.2.9	CAZyme annotation	Analysis environment confirmed
+CAZyme	DIAMOND	2.2.7	dbCAN sequence similarity search	dbCAN analysis environment confirmed
+Resistome	RGI	6.0.5	CARD resistome screening	Analysis environment confirmed; execution commands recovered
+Resistome/Virulome	ABRicate	1.4.0	ResFinder/VFDB/PlasmidFinder screening	Thesis-reported; abricate2026 environment confirmed
+Resistome	KMA	1.6.8	Read-level ResFinder ARG quantification	rgi_env and rgi_env2 confirmed
+Mobilome	ISEScan	1.7.3	Insertion-sequence detection	Analysis environment confirmed
+Mobilome	IntegronFinder	2.0.6	Integron and attC detection	Execution-confirmed in all six sample logs
+Mobilome	geNomad	1.12.0	Plasmid/virus/provirus classification	Analysis environment confirmed
+Alignment	BLAST+	2.16.0	mph(A) locus nucleotide/protein comparison	Relevant analysis environments confirmed

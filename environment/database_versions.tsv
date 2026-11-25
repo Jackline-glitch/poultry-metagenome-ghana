@@ -1,14 +1,14 @@
-Database_or_reference	Release/version	Use
-Gallus gallus GRCg7b	GCF_016699485.2 / bGalGal1.mat.broiler.GRCg7b	Host-read removal
-MetaPhlAn marker database	mpa_vJan25_CHOCOPhlAnSGB_202503	Primary taxonomy
-Kraken2 PlusPF 16 GB	2026-06-26	Secondary taxonomic validation
-HUMAnN ChocoPhlAn	Local installation; release should be added	Nucleotide functional search
-UniRef50	Local installation; release should be added	Translated functional search
-MetaCyc	Installed HUMAnN pathway definitions; release not documented	Pathway reconstruction
-CARD	2026-Mar-04	Broad resistome screen
-ResFinder	3,206 reference sequences in thesis workflow; record exact database commit/release	Acquired ARG screening and KMA mapping
-VFDB	Record exact local database release/commit before publication	Virulence-gene screening
-PlasmidFinder	Record exact local database release/commit before publication	Plasmid replicon screening
-geNomad database	1.9	Plasmid/virus/provirus classification
-mph(A) reference protein	BAB12241.1	MphR(A) regulator validation
-mph(A) reference locus	AB038042.1 (plasmid pTZ3509)	Resistance-module structural comparison
+Database_or_reference	Release/version	Use	Status
+Gallus gallus reference	GRCg7b; GCF_016699485.2; bGalGal1.mat.broiler.GRCg7b	Host-read removal	Project-recorded reference
+MetaPhlAn marker database	mpa_vJan25_CHOCOPhlAnSGB_202503	Primary taxonomy	Execution-output confirmed from MetaPhlAn profile header
+Kraken2 PlusPF 16 GB	2026-06-26	Secondary taxonomic validation	Local database snapshot confirmed
+HUMAnN ChocoPhlAn	v201901_v31	Nucleotide functional search	Confirmed from installed database filenames
+UniRef50	201901b	Translated functional search	Confirmed from configured database directory
+MetaCyc pathway definitions	Bundled with HUMAnN 3.9; exact MetaCyc release not independently recoverable	Pathway reconstruction	Documented conservatively
+CARD	4.0.1	Broad resistome screening	Confirmed from local card.json and loaded RGI database metadata
+ResFinder	3,206 sequences; ABRicate snapshot 2026-Jun-5	Acquired ARG screening and KMA-linked interpretation	Confirmed by ABRicate database inventory
+VFDB	4,592 sequences; ABRicate snapshot 2026-Jun-5	Virulence-gene screening	Confirmed by ABRicate database inventory
+PlasmidFinder	488 sequences; ABRicate snapshot 2026-Jun-5	Plasmid replicon screening	Confirmed by ABRicate database inventory
+geNomad database	1.9	Plasmid/virus/provirus classification	Confirmed from version.txt
+mph(A) reference protein	BAB12241.1	MphR(A) regulator validation	Project-recorded reference
+mph(A) reference locus	AB038042.1; plasmid pTZ3509	Resistance-module structural comparison	Project-recorded reference
