@@ -1,0 +1,14 @@
+Database_or_reference	Release/version	Use
+Gallus gallus GRCg7b	GCF_016699485.2 / bGalGal1.mat.broiler.GRCg7b	Host-read removal
+MetaPhlAn marker database	mpa_vJan25_CHOCOPhlAnSGB_202503	Primary taxonomy
+Kraken2 PlusPF 16 GB	2026-06-26	Secondary taxonomic validation
+HUMAnN ChocoPhlAn	Local installation; release should be added	Nucleotide functional search
+UniRef50	Local installation; release should be added	Translated functional search
+MetaCyc	Installed HUMAnN pathway definitions; release not documented	Pathway reconstruction
+CARD	2026-Mar-04	Broad resistome screen
+ResFinder	3,206 reference sequences in thesis workflow; record exact database commit/release	Acquired ARG screening and KMA mapping
+VFDB	Record exact local database release/commit before publication	Virulence-gene screening
+PlasmidFinder	Record exact local database release/commit before publication	Plasmid replicon screening
+geNomad database	1.9	Plasmid/virus/provirus classification
+mph(A) reference protein	BAB12241.1	MphR(A) regulator validation
+mph(A) reference locus	AB038042.1 (plasmid pTZ3509)	Resistance-module structural comparison

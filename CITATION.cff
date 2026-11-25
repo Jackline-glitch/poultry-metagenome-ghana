@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this repository and the associated thesis/manuscript."
+title: "Poultry metagenome Ghana: analysis scripts and reproducibility resources"
+type: software
+authors:
+  - family-names: "Tepson"
+    given-names: "Jackline Ayebah"
+version: 1.0.0
+date-released: 2026-11-25
+repository-code: "https://github.com/USERNAME/poultry-metagenome-ghana"
+license: MIT
+keywords:
+  - shotgun metagenomics
+  - poultry microbiome
+  - antimicrobial resistance
+  - CAZymes
+  - mobile genetic elements
+  - Ghana

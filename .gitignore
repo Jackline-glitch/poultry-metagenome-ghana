@@ -1,0 +1,39 @@
+# Raw sequencing data
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Large sequence/reference files
+*.fasta
+*.fa
+*.fna
+*.faa
+*.bam
+*.sam
+*.bt2
+*.bt2l
+
+# Large databases and indexes
+databases/
+db/
+reference/
+indexes/
+
+# Conda/cache
+.conda/
+__pycache__/
+*.pyc
+
+# Results that should not be committed by default
+results/intermediate/
+tmp/
+temp/
+*.log
+
+# OS/editor
+.DS_Store
+*~
+
+# Local repository audit files
+audit/
