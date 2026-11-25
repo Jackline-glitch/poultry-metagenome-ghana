@@ -1,0 +1,17 @@
+Feature	Commercial_mean	Free_range_mean	Cliffs_delta_C_vs_FR	Exact_two_sided_P	Complete_ordering
+KMA_ARG_burden_per_million_pairs	281.75964266999995	81.55348488666668	1.0	0.1	Commercial_gt_FR
+Aminoglycoside_burden	78.68845087	10.388450746666667	1.0	0.1	Commercial_gt_FR
+Macrolide_burden	30.799771549999996	2.0448152233333334	1.0	0.1	Commercial_gt_FR
+Tetracycline_burden	69.85916733666666	31.3375086	0.7777777777777778	0.2	Overlap
+Beta_lactam_burden	17.12387449	7.390066686666667	0.5555555555555556	0.3	Overlap
+IS_copies_per_Mb	2.222595947634968	1.9439148870673721	0.5555555555555556	0.3	Overlap
+Complete_integrons_per_Mb	0.029845775438695606	0.013981969487292623	0.4444444444444444	0.5	Overlap
+Total_attC_per_Mb	1.4603698949520842	0.7010230801667059	0.3333333333333333	0.4	Overlap
+PlasmidFinder_replicon_richness	12.0	10.333333333333334	0.3333333333333333	0.6	Overlap
+geNomad_plasmid_sequences_per_Mb	5.240510523562668	5.2620771289917005	-0.1111111111111111	1.0	Overlap
+Fraction_ARG_hits_on_plasmid_contigs	0.3283337209001886	0.3789173789173789	-0.3333333333333333	0.6	Overlap
+Fraction_ARG_hits_IS_linked_le10kb	0.07084906670210135	0.12172364672364672	-0.5555555555555556	0.3	Overlap
+Fraction_ARG_hits_integron_overlap	0.14048375725765075	0.08653846153846154	0.5555555555555556	0.4	Overlap
+Provirus_bp_per_Mb	1595.1457315906891	5925.793157480384	-1.0	0.1	FR_gt_Commercial
+ARG_hits_provirus_overlap	0.0	0.0	0.0	1.0	Overlap
+mphA_Mrx_plasmid_locus	1.0	0.0	1.0	0.1	Commercial_gt_FR

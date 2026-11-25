@@ -1,0 +1,586 @@
+# Pathway	GHJTC01A_Abundance-CPM	GHJTC02A_Abundance-CPM	GHJTC03A_Abundance-CPM	GHJTF01A_Abundance-CPM	GHJTF02A_Abundance-CPM	GHJTF03A_Abundance-CPM
+12DICHLORETHDEG-PWY: 1,2-dichloroethane degradation	5.58054	13.2746	0	26.9692	0	0
+14DICHLORBENZDEG-PWY: 1,4-dichlorobenzene degradation	36.0099	59.304	11.7928	15.8968	0	0
+1CMET2-PWY: folate transformations III (E. coli)	6222.62	6407.66	2931.54	5943.09	5162.01	6260.24
+3-HYDROXYPHENYLACETATE-DEGRADATION-PWY: 4-hydroxyphenylacetate degradation	285.097	322.209	152.063	1138.61	722.461	244.074
+4-HYDROXYMANDELATE-DEGRADATION-PWY: 4-hydroxymandelate degradation	0	44.5379	10.7749	22.3418	39.2096	163.11
+AEROBACTINSYN-PWY: aerobactin biosynthesis	0	10.6213	0	0	5.30767	15.0247
+ALL-CHORISMATE-PWY: superpathway of chorismate metabolism	0	370.393	299.091	385.127	0	328.037
+ALLANTOINDEG-PWY: superpathway of allantoin degradation in yeast	810.367	265.109	149.962	468.975	239.713	341.621
+ANAEROFRUCAT-PWY: homolactic fermentation	4108.98	2902.25	2013.81	3296.13	3148.52	4617.08
+ANAGLYCOLYSIS-PWY: glycolysis III (from glucose)	6289.87	4924.69	3175.47	5238.09	3979.36	5653.42
+ARG+POLYAMINE-SYN: superpathway of arginine and polyamine biosynthesis	3301.6	1969.97	1711.24	2988.8	3043.51	2530.8
+ARGDEG-PWY: superpathway of L-arginine, putrescine, and 4-aminobutanoate degradation	974.587	1170.38	1402.49	1012.83	1949.43	1432.09
+ARGININE-SYN4-PWY: L-ornithine biosynthesis II	2597.27	1521.06	1136.08	2491.66	772.608	1331.76
+ARGSYN-PWY: L-arginine biosynthesis I (via L-ornithine)	5010.35	4777.94	5517.33	5311.02	4725.23	4161.88
+ARGSYNBSUB-PWY: L-arginine biosynthesis II (acetyl cycle)	5073.58	5220.7	5761.61	6037.15	5073.26	4369.28
+ARO-PWY: chorismate biosynthesis I	5177.44	5166.02	5160.85	5457.42	4591.54	5062.87
+ASPASN-PWY: superpathway of L-aspartate and L-asparagine biosynthesis	3846.43	4180.34	6042.68	3217.61	3812.33	3901.29
+AST-PWY: L-arginine degradation II (AST pathway)	844.772	1435.27	2726.46	1060.04	2096.93	1050.31
+BIOTIN-BIOSYNTHESIS-PWY: biotin biosynthesis I	3471.59	3769.12	3222.44	3911.8	4291.63	3498.74
+BRANCHED-CHAIN-AA-SYN-PWY: superpathway of branched chain amino acid biosynthesis	6375.18	7195.35	7903.79	6528.14	5419.27	5905.09
+CALVIN-PWY: Calvin-Benson-Bassham cycle	8842.67	6018.09	4743.79	6814.79	5290.73	5907
+CARNMET-PWY: L-carnitine degradation I	145.864	40.6529	91.647	49.2042	770.79	88.0249
+CATECHOL-ORTHO-CLEAVAGE-PWY: catechol degradation to &beta;-ketoadipate	261.475	558.544	1163.21	730.165	653.697	899.865
+CENTFERM-PWY: pyruvate fermentation to butanoate	1196.69	515.031	185.413	738.737	391.586	975.852
+CHLOROPHYLL-SYN: 3,8-divinyl-chlorophyllide a biosynthesis I (aerobic, light-dependent)	0	0	0	22.3109	0	0
+CITRULBIO-PWY: L-citrulline biosynthesis	3383.86	1919.89	1461.33	3158.06	1076.18	2420.96
+COA-PWY-1: superpathway of coenzyme A biosynthesis III (mammals)	3888.66	4194.58	3997.7	3862.27	4378.99	4294.72
+COA-PWY: coenzyme A biosynthesis I (prokaryotic)	3508.12	3901.72	3989.87	3494.91	4153.57	3961.95
+COBALSYN-PWY: superpathway of adenosylcobalamin salvage from cobinamide I	1876.65	1851.43	1243.4	2256.71	2531.61	1612.86
+COLANSYN-PWY: colanic acid building blocks biosynthesis	3130.47	1995.39	1121.17	1864.89	1614.26	2530
+COMPLETE-ARO-PWY: superpathway of aromatic amino acid biosynthesis	5428.04	5385.84	5266.02	5467.72	4173.54	5342.06
+CRNFORCAT-PWY: creatinine degradation I	95.2764	213.044	227.873	191.588	172.006	430.687
+DAPLYSINESYN-PWY: L-lysine biosynthesis I	3096.12	4514.81	5425.99	4088.35	4476.86	3927.89
+DARABCATK12-PWY: D-arabinose degradation I	142.353	43.497	57.4646	73.5163	134.863	323.822
+DENITRIFICATION-PWY: nitrate reduction I (denitrification)	79.1144	741.885	580.105	317.048	589.66	140.141
+DENOVOPURINE2-PWY: superpathway of purine nucleotides de novo biosynthesis II	2033.58	767.12	1271.79	1929.7	3560.93	5036.91
+DHGLUCONATE-PYR-CAT-PWY: glucose degradation (oxidative)	0	0	5.47354	0	0	0
+DTDPRHAMSYN-PWY: dTDP-&beta;-L-rhamnose biosynthesis	6615.21	6554.55	6205.19	6074.06	4606.72	6427.04
+ECASYN-PWY: enterobacterial common antigen biosynthesis	245.331	106.848	161.243	151.243	412.74	309.351
+FAO-PWY: fatty acid &beta;-oxidation I (generic)	2173.1	7243.3	11419.8	5622.81	9083.12	5422.05
+FASYN-ELONG-PWY: fatty acid elongation -- saturated	4217.11	5908.87	4050.47	6661.65	6320.07	4501.63
+FERMENTATION-PWY: mixed acid fermentation	4748.55	5140.68	6851	3714.64	3643.46	3875.12
+FOLSYN-PWY: superpathway of tetrahydrofolate biosynthesis and salvage	1721.26	2319.03	1186.39	1361.1	1422.7	2291.54
+FUC-RHAMCAT-PWY: superpathway of fucose and rhamnose degradation	1572.14	366.911	418.96	480.103	803.405	1223.31
+FUCCAT-PWY: fucose degradation	1659.6	277.746	502.843	293.139	711.976	852.74
+GALACT-GLUCUROCAT-PWY: superpathway of hexuronide and hexuronate degradation	984.463	314.661	320.182	564.03	700.449	771.654
+GALACTARDEG-PWY: D-galactarate degradation I	2557.33	788.65	857.005	548.48	1745.18	1562.51
+GALACTITOLCAT-PWY: galactitol degradation	1038.36	181.607	497.926	281.619	458.344	603.062
+GALACTUROCAT-PWY: D-galacturonate degradation I	1619.07	818.138	436.714	1246.09	750.913	958.267
+GALLATE-DEGRADATION-I-PWY: gallate degradation II	19.1168	89.6308	105.326	93.8062	24.371	63.7321
+GALLATE-DEGRADATION-II-PWY: gallate degradation I	16.4357	22.3692	0	87.8329	23.1865	62.2475
+GLCMANNANAUT-PWY: superpathway of N-acetylglucosamine, N-acetylmannosamine and N-acetylneuraminate degradation	1881.41	923.068	625.636	713.829	948.446	1959.08
+GLUCARDEG-PWY: D-glucarate degradation I	1831.1	496.905	742.916	438.76	1156.01	1135.51
+GLUCARGALACTSUPER-PWY: superpathway of D-glucarate and D-galactarate degradation	2557.33	788.65	857.005	548.48	1745.18	1562.51
+GLUCONEO-PWY: gluconeogenesis I	6233.61	5856.25	5955.42	6132.88	4873.07	5337.46
+GLUCOSE1PMETAB-PWY: glucose and glucose-1-phosphate degradation	3927.46	3297.59	3116.95	3609.66	3296.67	3540.48
+GLUCUROCAT-PWY: superpathway of &beta;-D-glucuronosides degradation	1600.4	383.743	444.126	553.673	933.154	980.269
+GLUDEG-I-PWY: GABA shunt	453.492	847.813	820.684	1127.19	1845.13	1295.31
+GLUDEG-II-PWY: L-glutamate degradation VII (to butanoate)	819.53	356.219	88.6122	208.114	98.8131	612.489
+GLUTORN-PWY: L-ornithine biosynthesis I	3716.72	5149.76	6139.27	4423.71	4914.42	4386.67
+GLYCOCAT-PWY: glycogen degradation I	1735.9	764.726	335.037	1001.09	756.903	751.385
+GLYCOGENSYNTH-PWY: glycogen biosynthesis I (from ADP-D-Glucose)	5321.96	1962.05	899.604	2002.06	1925.55	3079.63
+GLYCOL-GLYOXDEG-PWY: superpathway of glycol metabolism and degradation	301.063	399.4	699.851	56.0394	214.539	384.974
+GLYCOLYSIS-E-D: superpathway of glycolysis and the Entner-Doudoroff pathway	2775.45	2398.45	1429.75	2776.75	2618.92	2324.36
+GLYCOLYSIS-TCA-GLYOX-BYPASS: superpathway of glycolysis, pyruvate dehydrogenase, TCA, and glyoxylate bypass	2480.43	3747.37	2916.91	4030.66	3915.06	3128.1
+GLYCOLYSIS: glycolysis I (from glucose 6-phosphate)	6352.39	5785.15	4682.05	5747.09	4440.71	5620.47
+GLYOXYLATE-BYPASS: glyoxylate cycle	3019.85	4711.13	6101.96	4592.31	4771.1	3923.86
+GOLPDLCAT-PWY: superpathway of glycerol degradation to 1,3-propanediol	327.626	131.434	72.2731	245.982	555.898	254.003
+HCAMHPDEG-PWY: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation to 2-hydroxypentadienoate	872.327	341.979	433.65	547.085	1025.78	654.011
+HEME-BIOSYNTHESIS-II-1: heme b biosynthesis V (aerobic)	1420.99	4750.8	4709.17	3693.47	4371.86	2887.99
+HEME-BIOSYNTHESIS-II: heme b biosynthesis I (aerobic)	1468.21	4750.8	4709.17	3693.47	4371.86	2887.99
+HEMESYN2-PWY: heme b biosynthesis II (oxygen-independent)	1738.66	4609.67	4596.46	3111.82	4171.09	2961.57
+HEXITOLDEGSUPER-PWY: superpathway of hexitol degradation (bacteria)	2234.9	509.844	1151.02	741.134	1159.47	1436.68
+HISDEG-PWY: L-histidine degradation I	900.569	2277.27	2969.32	1772.59	2447.15	2446.38
+HISTSYN-PWY: L-histidine biosynthesis	5385.08	5136.42	4065.79	5915.91	4414.37	4372.82
+HOMOSER-METSYN-PWY: L-methionine biosynthesis I	2566	4037.02	5404.67	2148.15	3625.41	3401.88
+HSERMETANA-PWY: L-methionine biosynthesis III	3347.96	4432.6	4931.38	3976.49	3284.71	4062.11
+ILEUDEG-PWY: L-isoleucine degradation I	49.0592	95.7694	109.213	259.563	215.927	162.966
+ILEUSYN-PWY: L-isoleucine biosynthesis I (from threonine)	6986.97	7645.34	8893.53	6561.2	5735.6	6413.85
+KDO-NAGLIPASYN-PWY: superpathway of (Kdo)2-lipid A biosynthesis	333.897	205.936	218.375	228.196	465.367	326.927
+KETOGLUCONMET-PWY: ketogluconate metabolism	812.783	471.059	415.862	494.425	843.234	1042.77
+LACTOSECAT-PWY: lactose and galactose degradation I	126.121	82.5561	50.3155	99.3569	0	85.3084
+LEU-DEG2-PWY: L-leucine degradation I	78.9548	466.73	408.007	615.287	209.772	396.165
+LIPA-CORESYN-PWY: lipid A-core biosynthesis (E. coli K-12)	202.801	23.2542	15.529	0	67.4419	22.9795
+LIPASYN-PWY: phospholipases	1855.38	299.386	747.257	714.858	1308.52	1216.38
+LPSSYN-PWY: superpathway of lipopolysaccharide biosynthesis	423.683	35.6308	39.804	0	194.058	30.078
+M-CRESOL-DEGRADATION-PWY: m-cresol degradation	10.271	57.8797	29.4866	70.9228	32.0372	0
+MET-SAM-PWY: superpathway of S-adenosyl-L-methionine biosynthesis	3391.36	4788.81	6067.73	3089.22	4330.54	4078.05
+METH-ACETATE-PWY: methanogenesis from acetate	203.305	0	0	30.3869	0	25.2173
+METHANOGENESIS-PWY: methanogenesis from H2 and CO2	122.18	0	0	85.2224	0	0
+METHGLYUT-PWY: superpathway of methylglyoxal degradation	448.435	529.414	390.757	546.793	556.57	643.423
+METHYLGALLATE-DEGRADATION-PWY: methylgallate degradation	23.787	111.153	130.181	116.64	30.427	78.9624
+METSYN-PWY: superpathway of L-homoserine and L-methionine biosynthesis	3450.67	4925.65	6656.07	2957.72	4433.92	4202.55
+NAD-BIOSYNTHESIS-II: NAD salvage pathway III (to nicotinamide riboside)	569.36	129.807	177.512	262.076	407.895	327.587
+NADSYN-PWY: NAD de novo biosynthesis II (from tryptophan)	25.669	340.587	40.8596	125.752	0	132.223
+NAGLIPASYN-PWY: lipid IVA biosynthesis (E. coli)	2433.09	3292.61	3319.82	2900.23	3468.73	3826.06
+NONMEVIPP-PWY: methylerythritol phosphate pathway I	5306.98	3947.1	2706.21	4796.18	3857	4383.26
+NONOXIPENT-PWY: pentose phosphate pathway (non-oxidative branch) I	6656.77	5738.27	5861.92	6098.65	5591.64	6279.68
+OANTIGEN-PWY: O-antigen building blocks biosynthesis (E. coli)	4173.02	4872.59	4558.73	5080.38	3910.56	4417.7
+ORNARGDEG-PWY: superpathway of L-arginine and L-ornithine degradation	974.587	1170.38	1402.49	1012.83	1949.43	1432.09
+ORNDEG-PWY: superpathway of ornithine degradation	3178.31	956.574	2254.68	1345.2	2404.33	2045.32
+P101-PWY: ectoine biosynthesis	118.538	2742.74	4219.46	881.393	1776.37	1306.55
+P105-PWY: TCA cycle IV (2-oxoglutarate decarboxylase)	2460.26	3642.91	5510.88	1967.67	2193.33	2804.77
+P108-PWY: pyruvate fermentation to propanoate I	737.072	1056.87	1484.42	1279.54	594.94	577.868
+P122-PWY: heterolactic fermentation	779.813	568.461	349.201	345.192	854.417	1576.13
+P124-PWY: Bifidobacterium shunt	333.906	181.206	132.286	210.236	75.5279	38.5328
+P125-PWY: superpathway of (R,R)-butanediol biosynthesis	94.8098	15.1966	52.8799	109.547	71.7024	100.202
+P161-PWY: acetylene degradation (anaerobic)	3481.79	2429.57	1548.84	4691.5	4473.36	3163.46
+P162-PWY: L-glutamate degradation V (via hydroxyglutarate)	416.987	94.023	181.91	480.383	134.423	543.092
+P163-PWY: L-lysine fermentation to acetate and butanoate	624.133	82.4591	53.0533	109.731	8.74621	174.683
+P164-PWY: purine nucleobases degradation I (anaerobic)	1103.52	1127.77	1242.39	791.083	625.33	367.996
+P184-PWY: protocatechuate degradation I (meta-cleavage pathway)	11.2859	18.3074	164.466	69.9652	28.8805	62.8015
+P185-PWY: formaldehyde assimilation III (dihydroxyacetone cycle)	173.164	54.9363	55.6386	191.496	256.446	81.1885
+P221-PWY: octane oxidation	745.663	1036.26	327.706	1579.09	958.892	1328.37
+P23-PWY: reductive TCA cycle I	967.401	1014.81	110.407	1330.02	136.39	719.893
+P241-PWY: coenzyme B biosynthesis	20.8208	0	0	0	0	0
+P261-PWY: coenzyme M biosynthesis I	10.2284	0	0	0	0	0
+P4-PWY: superpathway of L-lysine, L-threonine and L-methionine biosynthesis I	2007.59	3999.57	5438.22	1896.14	3629.07	3000.98
+P41-PWY: pyruvate fermentation to acetate and (S)-lactate I	2244.37	1568.07	1023.95	2298.22	2319.96	940.161
+P42-PWY: incomplete reductive TCA cycle	1796.6	884.931	691.918	1447.84	1114.62	701.913
+P441-PWY: superpathway of N-acetylneuraminate degradation	3272.72	1949.58	1332.92	1776.28	2037.07	3269.96
+P461-PWY: hexitol fermentation to lactate, formate, ethanol and acetate	2999.88	580.023	1277.66	904.116	1609.01	1357.6
+P562-PWY: myo-inositol degradation I	73.0082	72.899	39.5673	143.088	183.612	100.005
+P621-PWY: nylon-6 oligomer degradation	45.5078	39.0773	67.6097	96.5879	52.35	72.0283
+PANTO-PWY: phosphopantothenate biosynthesis I	4718.81	4752.45	4908.06	4520.19	4370.23	4937.09
+PANTOSYN-PWY: superpathway of coenzyme A biosynthesis I (bacteria)	3953.65	4211.41	4210.37	3991.47	4224.19	4288.77
+PENTOSE-P-PWY: pentose phosphate pathway	2637.48	2365.98	1426.84	1799.32	2805.61	3397.44
+PEPTIDOGLYCANSYN-PWY: peptidoglycan biosynthesis I (meso-diaminopimelate containing)	5983.19	4874.21	4083.21	5174.02	4346.05	5054.48
+PHOSLIPSYN-PWY: superpathway of phospholipid biosynthesis I (bacteria)	4042.93	3547.9	2954.92	3247.54	3844.28	3468.62
+POLYAMINSYN3-PWY: superpathway of polyamine biosynthesis II	826.407	964.914	504.386	1954.73	436.058	582.867
+POLYAMSYN-PWY: superpathway of polyamine biosynthesis I	2487.63	1242.18	1019.25	2090.93	2251.55	1821.03
+POLYISOPRENSYN-PWY: polyisoprenoid biosynthesis (E. coli)	1724.18	1154.05	783.987	1038.54	1102.75	1154.42
+PPGPPMET-PWY: ppGpp metabolism	1066.47	3230.28	5096.98	2100.27	3245.16	2245.56
+PROPFERM-PWY: superpathway of L-alanine fermentation (Stickland reaction)	40.943	0	0	98.4865	0	0
+PROTOCATECHUATE-ORTHO-CLEAVAGE-PWY: protocatechuate degradation II (ortho-cleavage pathway)	269.563	339.95	97.8401	614.782	401.998	714.281
+PRPP-PWY: superpathway of histidine, purine, and pyrimidine biosynthesis	2152.61	955.86	1307.89	1805.23	3294.33	4191.8
+PWY-1042: glycolysis IV	9463.02	6746.33	6802.31	6998.18	5264.13	7105.65
+PWY-1269: CMP-3-deoxy-D-manno-octulosonate biosynthesis	2646.19	3501.77	4665.79	3059.55	4360.48	3552.32
+PWY-1361: benzoyl-CoA degradation I (aerobic)	88.0417	24.9747	20.6689	182.453	95.8017	65.0494
+PWY-1501: mandelate degradation I	0	40.2016	10.9076	17.2564	11.1611	117.8
+PWY-1622: formaldehyde assimilation I (serine pathway)	0	33.4201	0	0	0	0
+PWY-181: photorespiration	0	55.881	0	0	0	0
+PWY-1861: formaldehyde assimilation II (assimilatory RuMP Cycle)	170.422	0	0	141.809	0	26.8432
+PWY-2201: folate transformations I	70.2914	42.1672	150.33	0	0	49.4083
+PWY-2221: Entner-Doudoroff pathway III (semi-phosphorylative)	34.7366	42.869	12.5346	53.0691	0	0
+PWY-241: C4 photosynthetic carbon assimilation cycle, NADP-ME type	2758.15	2711.63	773.041	3479.95	957.043	2468.59
+PWY-2941: L-lysine biosynthesis II	1724.51	1126.74	466.077	1957.01	717.324	2897.19
+PWY-2942: L-lysine biosynthesis III	4314.89	4674.58	2351.16	5162.83	3300.72	4420.86
+PWY-3001: superpathway of L-isoleucine biosynthesis I	4582.12	6032.65	7462.21	5543.61	5226.62	4867.23
+PWY-3481: superpathway of L-phenylalanine and L-tyrosine biosynthesis	13.4751	0	0	0	0	0
+PWY-3661: glycine betaine degradation I	0	34.0953	0	0	0	0
+PWY-3781: aerobic respiration I (cytochrome c)	369.545	1294.64	414.983	1038.42	1360.78	960.888
+PWY-3801: sucrose degradation II (sucrose synthase)	0	0	0	0	62.2683	0
+PWY-3841: folate transformations II (plants)	8643.15	7052.17	5477.5	6930.57	5893.55	6486.67
+PWY-3941: &beta;-alanine biosynthesis II	0	0	46.5431	0	0	0
+PWY-4041: &gamma;-glutamyl cycle	2220.32	1407.51	2249.88	1234.81	2868.15	2195.72
+PWY-4361: S-methyl-5-thio-&alpha;-D-ribose 1-phosphate degradation I	59.0055	74.5041	37.8135	474.818	25.6118	0
+PWY-4984: urea cycle	1282.06	1456.56	1209.24	2362.72	373.098	2147.65
+PWY-5004: superpathway of L-citrulline metabolism	182.501	23.561	109.462	117.16	32.5945	80.2032
+PWY-5005: biotin biosynthesis II	63.2087	0	27.5403	0	0	0
+PWY-5022: 4-aminobutanoate degradation V	2882.74	1783.29	2854.95	1868.52	2078.78	2408.17
+PWY-5028: L-histidine degradation II	126.531	105.999	141.865	182.13	67.1461	317.389
+PWY-5030: L-histidine degradation III	983.045	583.377	473.027	728.351	440.436	1794.64
+PWY-5055: nicotinate degradation III	35.2711	0	0	27.3442	0	0
+PWY-5062: superpathway of nicotinate degradation	18.0389	0	0	8.96991	0	0
+PWY-5088: L-glutamate degradation VIII (to propanoate)	242.247	79.3369	57.9983	44.8249	132.772	225.944
+PWY-5097: L-lysine biosynthesis VI	5537.32	5313.88	5312.91	5656.13	4826.01	4907.33
+PWY-5100: pyruvate fermentation to acetate and lactate II	2308.53	1146.47	650.228	1997.69	920.749	1097.36
+PWY-5101: L-isoleucine biosynthesis II	162.138	0	0	238.894	0	0
+PWY-5103: L-isoleucine biosynthesis III	6190.39	7071.98	7892.59	6004.8	5005.97	5649.71
+PWY-5104: L-isoleucine biosynthesis IV	908.272	35.1291	0	98.1194	0	16.1516
+PWY-5109: propanoate fermentation to 2-methylbutanoate	19.6629	0	0	74.7372	0	0
+PWY-5121: superpathway of geranylgeranyl diphosphate biosynthesis II (via MEP)	531.85	1704.2	1178.9	1193.6	1323.12	1082.77
+PWY-5130: 2-oxobutanoate degradation I	253.152	311.479	31.0717	519.721	273.139	1936.41
+PWY-5136: fatty acid &beta;-oxidation II (plant peroxisome)	3723.29	8333.87	12672.2	6586.6	10521.3	6813.8
+PWY-5138: fatty acid &beta;-oxidation IV (unsaturated, even number)	1105.22	5914.8	8533.97	5106.99	7309.27	4162.41
+PWY-5154: L-arginine biosynthesis III (via N-acetyl-L-citrulline)	3461.14	4581.82	5834.71	3905.07	4589.88	4216.78
+PWY-5156: superpathway of fatty acid biosynthesis II (plant)	230.327	143.359	51.2492	468.476	0	0
+PWY-5178: toluene degradation IV (aerobic) (via catechol)	28.3512	115.026	57.2381	76.5485	0	0
+PWY-5180: toluene degradation I (aerobic) (via o-cresol)	1165.03	1015.34	763.246	1678.4	2345.48	1362.17
+PWY-5181: toluene degradation III (aerobic) (via p-cresol)	43.4565	435.345	95.5174	553.702	262.566	387.008
+PWY-5188: tetrapyrrole biosynthesis I (from glutamate)	3046.6	5286.85	6311.81	4909.16	4910.83	3734.23
+PWY-5189: tetrapyrrole biosynthesis II (from glycine)	1527.15	2285.86	1528.82	2460.25	2727.75	1642.23
+PWY-5198: factor 420 biosynthesis II (mycobacteria)	44.8929	0	0	0	0	0
+PWY-5209: methyl-coenzyme M oxidation to CO2	96.5739	0	0	71.7772	0	0
+PWY-5265: peptidoglycan biosynthesis II (staphylococci)	215.603	98.7197	0	0	0	0
+PWY-5345: superpathway of L-methionine biosynthesis (by sulfhydrylation)	3273.65	4677.7	6082.76	3670.61	4125.74	3628.99
+PWY-5347: superpathway of L-methionine biosynthesis (transsulfuration)	3412.82	5046.91	6757.85	3131.63	4484.33	4172.84
+PWY-5367: petroselinate biosynthesis	811.969	145.633	284.935	214.207	669.158	479.63
+PWY-5384: sucrose degradation IV (sucrose phosphorylase)	2741.79	1316.34	762.95	1254.25	2048.07	2383.05
+PWY-5392: reductive TCA cycle II	609.135	535.695	79.0857	674.209	122.317	404.585
+PWY-5415: catechol degradation I (meta-cleavage pathway)	54.1653	152.339	100.313	639.179	654.542	204.844
+PWY-5417: catechol degradation III (ortho-cleavage pathway)	347.982	748.149	1242.93	1008.07	889.896	1140.98
+PWY-5419: catechol degradation to 2-hydroxypentadienoate II	28.4557	49.1884	24.8012	55.8203	301.636	38.3318
+PWY-5420: catechol degradation II (meta-cleavage pathway)	48.9864	83.3759	42.4221	95.6778	484.043	65.8181
+PWY-5427: naphthalene degradation (aerobic)	0	0	0	0	15.6536	0
+PWY-5430: meta cleavage pathway of aromatic compounds	49.0779	89.7099	46.4826	85.7259	240.598	72.9621
+PWY-5431: aromatic compounds degradation via &beta;-ketoadipate	347.982	748.149	1242.93	1008.07	889.896	1140.98
+PWY-5464: superpathway of cytosolic glycolysis (plants), pyruvate dehydrogenase and TCA cycle	809.449	3554.44	2455.53	2606.63	2970.66	2676.95
+PWY-5484: glycolysis II (from fructose 6-phosphate)	5143.22	5257.63	3807.48	5046.77	4175.67	5327.16
+PWY-5494: pyruvate fermentation to propanoate II (acrylate pathway)	18.4112	0	0	44.9484	0	0
+PWY-5497: purine nucleobases degradation II (anaerobic)	895.282	765.414	860.077	1198.56	1150.17	860.037
+PWY-5505: L-glutamate and L-glutamine biosynthesis	115.528	747.952	395.347	1036.32	1326	573.814
+PWY-5514: UDP-N-acetyl-D-galactosamine biosynthesis II	72.5438	294.69	90.899	183.216	30.5459	180.544
+PWY-5517: L-arabinose degradation III	0	19.5424	11.945	13.5514	0	25.941
+PWY-5532: nucleoside and nucleotide degradation (archaea)	16.2401	0	0	18.6311	0	0
+PWY-561: superpathway of glyoxylate cycle and fatty acid degradation	3166.38	5233.31	6920.89	3678.82	3088.06	3743.46
+PWY-5647: 2-nitrobenzoate degradation I	0	42.0939	5.11241	8.78368	0	11.9966
+PWY-5651: L-tryptophan degradation to 2-amino-3-carboxymuconate semialdehyde	16.0847	220.565	25.6714	79.6289	0	84.0558
+PWY-5652: 2-amino-3-carboxymuconate semialdehyde degradation to glutaryl-CoA	0	22.7596	0	0	0	0
+PWY-5654: 2-amino-3-carboxymuconate semialdehyde degradation to 2-hydroxypentadienoate	0	34.4175	4.16731	7.08007	0	9.89252
+PWY-5655: L-tryptophan degradation IX	0	58.5044	0	0	0	0
+PWY-5656: mannosylglycerate biosynthesis I	1087.52	170.96	501.984	258.803	525.684	533.784
+PWY-5659: GDP-mannose biosynthesis	3005.97	1913.19	1001.58	1719.14	1541.73	2070.15
+PWY-5667: CDP-diacylglycerol biosynthesis I	3840.58	4175.46	3826.4	3492.15	3852.13	4039.37
+PWY-5675: nitrate reduction V (assimilatory)	3329.98	1426.66	1413.04	1592.35	1894.96	1801.07
+PWY-5676: acetyl-CoA fermentation to butanoate II	1904.88	959.823	1196.79	1136.83	2307.39	2151.27
+PWY-5677: succinate fermentation to butanoate	350.904	83.7381	69.7279	114.199	51.2454	35.1977
+PWY-5686: UMP biosynthesis I	6196.66	6245.92	5617.33	6160.95	4888	5449.02
+PWY-5690: TCA cycle II (plants and fungi)	797.999	3556.27	5704.55	2669.63	2645.22	2071.99
+PWY-5692: allantoin degradation to glyoxylate II	49.7131	23.0358	45.7975	155.673	129.284	54.0473
+PWY-5695: inosine 5'-phosphate degradation	7325.4	5037.86	7326.26	4302.16	5082.46	5406.58
+PWY-5705: allantoin degradation to glyoxylate III	191.171	59.8745	267.312	233.226	341.327	231.763
+PWY-5723: Rubisco shunt	2187.25	4028.84	4133.64	965.194	4112.14	3224.74
+PWY-5724: superpathway of atrazine degradation	15.4127	0	11.9291	0	0	0
+PWY-5741: ethylmalonyl-CoA pathway	0	24.6139	0	0	0	0
+PWY-5742: L-arginine degradation IX (arginine:pyruvate transaminase pathway)	0	0	0	10.2029	0	0
+PWY-5747: 2-methylcitrate cycle II	751.11	1735.84	2620.71	2120.5	2608.25	1182.13
+PWY-5823: superpathway of CDP-glucose-derived O-antigen building blocks biosynthesis	33.7396	49.8121	0	0	6.10761	936.735
+PWY-5837: 2-carboxy-1,4-naphthoquinol biosynthesis	1227.23	295.83	549.623	714.138	1330.67	813.504
+PWY-5838: superpathway of menaquinol-8 biosynthesis I	2130.6	822.245	1409.19	1316.12	2343.92	1717.17
+PWY-5840: superpathway of menaquinol-7 biosynthesis	1577.26	764.487	838.84	1275.92	1416.87	1118.55
+PWY-5845: superpathway of menaquinol-9 biosynthesis	1534.47	761.414	838.84	1265.18	1620.1	1294.65
+PWY-5850: superpathway of menaquinol-6 biosynthesis	1534.47	334.339	838.84	565.491	1416.87	1118.55
+PWY-5855: ubiquinol-7 biosynthesis (early decarboxylation)	328.82	1536.47	1358.27	1704.13	2666.79	793.94
+PWY-5860: superpathway of demethylmenaquinol-6 biosynthesis I	1176.38	227.67	594.803	393.936	1033.39	813.565
+PWY-5861: superpathway of demethylmenaquinol-8 biosynthesis I	1734.43	577.985	1044.4	975.002	1821.59	1312.91
+PWY-5862: superpathway of demethylmenaquinol-9 biosynthesis	1176.38	533.079	594.803	933.254	1197.76	955.334
+PWY-5870: ubiquinol-8 biosynthesis (late decarboxylation)	0	158.594	98.4018	136.471	51.906	75.2707
+PWY-5873: ubiquinol-7 biosynthesis (late decarboxylation)	0	499.131	148.415	0	31.0438	52.671
+PWY-5896: superpathway of menaquinol-10 biosynthesis	1534.47	334.339	838.84	565.491	1416.87	1118.55
+PWY-5897: superpathway of menaquinol-11 biosynthesis	2132.31	746.873	1290.86	1265.15	2273.3	1627.88
+PWY-5898: superpathway of menaquinol-12 biosynthesis	2132.31	746.873	1290.86	1265.15	2273.3	1627.88
+PWY-5899: superpathway of menaquinol-13 biosynthesis	2132.31	746.873	1290.86	1265.15	2273.3	1627.88
+PWY-5910: superpathway of geranylgeranyldiphosphate biosynthesis I (via mevalonate)	80.3133	139.553	5.43835	85.8628	42.0926	41.4433
+PWY-5913: partial TCA cycle (obligate autotrophs)	2776.16	5140.68	6851	4347.91	4314.89	3573.08
+PWY-5918: superpathway of heme b biosynthesis from glutamate	1922.08	3442.05	3796.72	3875.61	3935.13	2609.08
+PWY-5920: superpathway of heme b biosynthesis from glycine	1484.53	2304.87	2089.3	2844.68	3115.43	1903.17
+PWY-5941: glycogen degradation II	6264.04	1959.43	1345.75	2834.45	2202.01	2745.98
+PWY-5971: palmitate biosynthesis (type II fatty acid synthase)	3864.16	4131.82	3466.31	4814.97	5640.83	3840.41
+PWY-5972: stearate biosynthesis I (animals)	92.3091	114.025	89.6168	117.388	140.143	31.7608
+PWY-5973: cis-vaccenate biosynthesis	4189.13	5159.48	3070.14	6196.75	5215.58	3553.56
+PWY-5981: CDP-diacylglycerol biosynthesis III	1340.71	2527.52	2392.42	2689.73	2806.96	2092.96
+PWY-5989: stearate biosynthesis II (bacteria and plants)	3790.52	5148.23	3395.57	5679.95	5608.27	3698.59
+PWY-6060: malonate degradation II (biotin-dependent)	62.0751	0	14.1556	0	54.4386	0
+PWY-6071: superpathway of phenylethylamine degradation	0	0	0	0	0	43.9173
+PWY-6084: 3,5-dichlorocatechol degradation	36.0099	59.304	11.7928	15.8968	0	0
+PWY-6087: 4-chlorocatechol degradation	0	25.4442	10.8835	0	0	0
+PWY-6089: 3-chlorocatechol degradation I (ortho)	0	25.4442	10.8835	0	0	0
+PWY-6093: 4,5-dichlorocatechol degradation	0	34.035	9.69012	0	0	0
+PWY-6107: chlorosalicylate degradation	0	20.5981	9.47492	0	0	0
+PWY-6121: 5-aminoimidazole ribonucleotide biosynthesis I	6203.27	5644.94	6936.73	5503.83	4273.08	4957.92
+PWY-6122: 5-aminoimidazole ribonucleotide biosynthesis II	6417.08	6059.92	7437.29	6296.19	4559.81	4977.18
+PWY-6123: inosine-5'-phosphate biosynthesis I	4787.6	5636.88	4881.56	5688.62	4406.07	5164.95
+PWY-6124: inosine-5'-phosphate biosynthesis II	4532.14	5647.03	5480.16	5502.09	4227.4	5080.14
+PWY-6125: superpathway of guanosine nucleotides de novo biosynthesis II	4720.62	6718.74	5856.66	7019.03	5375.47	6124.91
+PWY-6126: superpathway of adenosine nucleotides de novo biosynthesis II	5486.96	7022.42	5519.43	7509.03	5496.5	6357.89
+PWY-6138: CMP-N-acetylneuraminate biosynthesis I (eukaryotes)	89.1467	44.0537	15.613	93.1595	0.434621	69.0215
+PWY-6143: CMP-pseudaminate biosynthesis	0	0	0	0	0	30.3544
+PWY-6147: 6-hydroxymethyl-dihydropterin diphosphate biosynthesis I	2927.59	2607.36	2943.84	2859.44	3711.9	1919.54
+PWY-6151: S-adenosyl-L-methionine salvage I	4475.29	3634.94	4405.36	3486.06	3801.61	3037.2
+PWY-6160: 3-dehydroquinate biosynthesis II (archaea)	142.75	0	0	38.4095	0	0
+PWY-6163: chorismate biosynthesis from 3-dehydroquinate	5906.52	5618.74	5328.97	5729.46	4490.34	5386.9
+PWY-6165: chorismate biosynthesis II (archaea)	364.181	0	0	101.246	0	0
+PWY-6168: flavin biosynthesis III (fungi)	2695.37	1931.57	1880.41	1708.01	2682.46	2671.24
+PWY-6174: mevalonate pathway II (haloarchaea)	54.927	0	0	28.0974	0	0
+PWY-6182: superpathway of salicylate degradation	289.485	647.201	1177.6	904.313	768.891	1034.43
+PWY-6185: 4-methylcatechol degradation (ortho cleavage)	360.445	857.131	1115.17	1030.56	1022.26	1269.1
+PWY-6193: 3-chlorocatechol degradation II (ortho)	0	25.4442	10.8835	0	0	0
+PWY-6210: 2-aminophenol degradation	0	26.3367	0	0	0	0
+PWY-6215: 4-chlorobenzoate degradation	111.745	248	316.623	202.886	68.4585	242.041
+PWY-621: sucrose degradation III (sucrose invertase)	2376.87	1062.62	622.193	1083.06	1733.77	2361.61
+PWY-622: starch biosynthesis	226.748	697.406	325.74	755.445	0	184.292
+PWY-6269: superpathway of adenosylcobalamin salvage from cobinamide II	51.0502	65.7845	119.895	127.809	116.888	28.0916
+PWY-6270: isoprene biosynthesis I	4014.41	2550.77	1642.8	2648.76	2432.33	2873.89
+PWY-6277: superpathway of 5-aminoimidazole ribonucleotide biosynthesis	6417.08	6059.92	7437.29	6296.19	4559.81	4977.18
+PWY-6282: palmitoleate biosynthesis I (from (5Z)-dodec-5-enoate)	3789.85	5429.07	3584.3	5731.09	5835.19	3760.66
+PWY-6284: superpathway of unsaturated fatty acids biosynthesis (E. coli)	1890.43	653.914	1091.04	926.883	2283.64	1587.2
+PWY-6285: superpathway of fatty acids biosynthesis (E. coli)	2604.07	1171.22	1703.06	1606.94	3253.5	2304.2
+PWY-6292: superpathway of L-cysteine biosynthesis (mammalian)	186.819	958.54	98.8267	323.977	57.1521	286.608
+PWY-6293: superpathway of L-cysteine biosynthesis (fungi)	372.408	568.727	191.366	500.544	123.983	450.7
+PWY-6305: superpathway of putrescine biosynthesis	2771.62	803.111	900.595	2009.96	1919.25	1769.8
+PWY-6307: L-tryptophan degradation X (mammalian, via tryptamine)	0	136.108	30.1648	0	0	93.254
+PWY-6313: serotonin degradation	0	180.296	40.1207	0	0	122.622
+PWY-6317: D-galactose degradation I (Leloir pathway)	3594.22	1527.92	773.127	1699.83	2030.08	2140.62
+PWY-6318: L-phenylalanine degradation IV (mammalian, via side chain)	333.814	476.248	250.122	585.288	536.062	442.571
+PWY-6328: L-lysine degradation X	64.5996	303.907	199.247	512.488	948.375	441.491
+PWY-6338: superpathway of vanillin and vanillate degradation	0	0	0	48.3217	0	0
+PWY-6339: syringate degradation	0	0	0	656.67	0	693.727
+PWY-6344: L-arginine degradation XIV (oxidative Stickland reaction)	49.5278	40.8935	0	25.3429	0	26.6886
+PWY-6349: CDP-archaeol biosynthesis	105.729	0	0	43.664	0	0
+PWY-6350: archaetidylinositol biosynthesis	83.2658	0	0	31.0338	0	0
+PWY-6353: purine nucleotides degradation II (aerobic)	3168.74	2435.99	4444.68	2059.41	3727.64	3523.29
+PWY-6383: mono-trans, poly-cis decaprenyl phosphate biosynthesis	0	0	0	0	0	9.03306
+PWY-6385: peptidoglycan biosynthesis III (mycobacteria)	6064.6	4991.79	3983.67	5494.36	4585.3	5277.86
+PWY-6386: UDP-N-acetylmuramoyl-pentapeptide biosynthesis II (lysine-containing)	5915.36	4860.87	3995.01	5164.92	4393.48	5123.04
+PWY-6387: UDP-N-acetylmuramoyl-pentapeptide biosynthesis I (meso-diaminopimelate containing)	5893.46	4786.93	3944.44	5249.68	4345.07	5058.1
+PWY-6396: superpathway of 2,3-butanediol biosynthesis	37.4318	0	17.538	14.0721	0	0
+PWY-6435: 4-hydroxybenzoate biosynthesis III (plants)	67.7324	431.374	566.206	278.544	86.7122	400.794
+PWY-6470: peptidoglycan biosynthesis V (&beta;-lactam resistance)	789.43	35.1284	12.7265	216.029	102.851	107.033
+PWY-6471: peptidoglycan biosynthesis IV (Enterococcus faecium)	190.796	26.2668	0	189.135	0	92.5084
+PWY-6478: GDP-D-glycero-&alpha;-D-manno-heptose biosynthesis	116.002	58.4994	0	28.8549	6.101	17.1593
+PWY-6486: D-galacturonate degradation II	13.4012	0	17.8509	0	0	89.8188
+PWY-6501: D-glucuronate degradation II	32.56	47.0638	22.2306	70.9516	49.9529	124.886
+PWY-6505: L-tryptophan degradation XII (Geobacillus)	0	50.3631	0	0	0	0
+PWY-6507: 4-deoxy-L-threo-hex-4-enopyranuronate degradation	1501.06	929.512	432.771	1544.42	1015.9	973.557
+PWY-6519: 8-amino-7-oxononanoate biosynthesis I	3431.27	4012.04	3072.52	4104.83	4476.45	3393.48
+PWY-6527: stachyose degradation	3263.97	1693.15	837.761	2033.66	2248.65	2488.25
+PWY-6531: mannitol cycle	1617.35	277.946	532.846	358.494	1029.41	1018.72
+PWY-6545: pyrimidine deoxyribonucleotides de novo biosynthesis III	2854.99	1923.93	1805.01	2205.29	2462.87	3414
+PWY-6549: L-glutamine biosynthesis III	1802.1	3208.26	1052.61	2685.75	1703.55	2206.72
+PWY-6562: norspermidine biosynthesis	309.759	624.177	259.258	811.46	666.275	405.651
+PWY-6565: superpathway of polyamine biosynthesis III	94.3134	120.379	0	150.936	30.5466	19.0911
+PWY-6572: chondroitin sulfate degradation I (bacterial)	52.7776	0	0	102.809	9.6899	9.67414
+PWY-6583: pyruvate fermentation to butanol I	1180.31	358.94	95.5066	609.481	91.6167	954.587
+PWY-6588: pyruvate fermentation to acetone	770.156	29.0151	111.903	53.0205	241.827	371.835
+PWY-6590: superpathway of Clostridium acetobutylicum acidogenic fermentation	1454.4	660.393	244.346	942.017	505.636	1211.41
+PWY-6594: superpathway of Clostridium acetobutylicum solventogenic fermentation	390.58	30.8141	49.3153	98.835	23.9219	142.298
+PWY-6595: superpathway of guanosine nucleotides degradation (plants)	140.421	225.284	27.9653	275.031	31.2895	94.6189
+PWY-6596: adenosine nucleotides degradation I	89.2512	0	0	15.5989	29.6213	24.8642
+PWY-6604: superpathway of Clostridium acetobutylicum acidogenic and solventogenic fermentation	495.387	42.4482	63.2681	132.793	32.8889	186.444
+PWY-6606: guanosine nucleotides degradation II	1701.67	1433.54	2703.15	1398.08	2452.43	2571.96
+PWY-6607: guanosine nucleotides degradation I	142.889	227.697	27.9799	274.279	31.3304	94.8866
+PWY-6608: guanosine nucleotides degradation III	4610.13	1963.77	3740.9	2442.03	3238.63	3123.7
+PWY-6609: adenine and adenosine salvage III	6189.85	4258.04	5882.22	3721.02	4346.33	4481.56
+PWY-6612: superpathway of tetrahydrofolate biosynthesis	1272.06	1853.92	866.695	1012.12	1080.7	1795.27
+PWY-6628: superpathway of L-phenylalanine biosynthesis	3848.47	3548	2943.26	3924.7	2778.76	3081.94
+PWY-6629: superpathway of L-tryptophan biosynthesis	4274.4	5258.2	4837.53	5474.79	4243.43	4944.73
+PWY-6630: superpathway of L-tyrosine biosynthesis	3265.33	3625.81	3976.17	3657.35	3102.94	3077.58
+PWY-6641: superpathway of sulfolactate degradation	68.2078	194.795	431.503	115.157	58.1966	135.917
+PWY-6690: cinnamate and 3-hydroxycinnamate degradation to 2-hydroxypentadienoate	872.327	341.979	433.65	547.085	1025.78	654.011
+PWY-6700: queuosine biosynthesis I (de novo)	6317.4	5199.37	4163.71	5497.43	4066.56	5145.77
+PWY-6703: preQ0 biosynthesis	3844.94	3407.38	2984.02	3957.86	2971.17	3790.87
+PWY-6708: ubiquinol-8 biosynthesis (early decarboxylation)	180.91	443.489	119.619	183.572	619.701	224.006
+PWY-6728: methylaspartate cycle	0	46.7511	0	0	0	0
+PWY-6731: starch degradation III	1563.07	306.29	449.326	593.873	592.756	1135.6
+PWY-6748: nitrate reduction VII (denitrification)	61.1491	517.109	580.105	273.022	128.536	140.141
+PWY-6749: CMP-legionaminate biosynthesis I	101.223	437.488	8.57565	224.654	15.9805	988.984
+PWY-6803: phosphatidylcholine acyl editing	2637.53	564.392	1261.17	782.452	2109.04	1964.78
+PWY-6807: xyloglucan degradation II (exoglucanase)	135.971	90.9042	0	27.1103	54.3703	1144.34
+PWY-6823: molybdopterin biosynthesis	1519.54	2577.97	3153	2047.31	4056.94	3294.02
+PWY-6834: spermidine biosynthesis III	7.355	198.303	0	416.793	0	32.5137
+PWY-6859: all-trans-farnesol biosynthesis	191.379	635.462	516.776	371.701	615.497	383.172
+PWY-6863: pyruvate fermentation to hexanol (engineered)	368.494	0	0	87.715	0	0
+PWY-6873: long chain fatty acid ester synthesis (engineered)	0	0	0	0	30.5922	0
+PWY-6876: isopropanol biosynthesis (engineered)	92.1421	0	24.1945	21.4588	21.7523	34.744
+PWY-6883: pyruvate fermentation to butanol II (engineered)	275.21	18.9249	14.1512	132.21	14.4874	92.3177
+PWY-6892: thiazole component of thiamine diphosphate biosynthesis I	2527.2	3056.26	5137.06	1083.77	3442.68	2621.68
+PWY-6895: superpathway of thiamine diphosphate biosynthesis II	2988.96	2413.53	2115.72	1741.9	2592.54	3078.71
+PWY-6897: thiamine diphosphate salvage II	2808.76	2296.41	1641.66	2495.09	2246.14	3339.85
+PWY-6901: superpathway of glucose and xylose degradation	3327.64	2337.54	1542.85	2191.13	2579.74	3682.86
+PWY-6902: chitin degradation II (Vibrio)	694.844	490.401	450.173	331.068	574.962	1209.28
+PWY-6906: chitin derivatives degradation	229.984	664.403	239.038	644.083	545.546	635.664
+PWY-6920: 6-gingerol analog biosynthesis (engineered)	20.2731	0	0	30.1235	0	0
+PWY-6922: L-N&delta;-acetylornithine biosynthesis	493.349	1109.21	850.141	1893.07	334.787	1309.1
+PWY-6936: seleno-amino acid biosynthesis (plants)	2320.06	3752.87	4110.57	3340.55	3815.41	3543.2
+PWY-6948: sitosterol degradation to androstenedione	0	66.9539	12.0363	23.3833	12.9513	24.8905
+PWY-6953: dTDP-3-acetamido-&alpha;-D-fucose biosynthesis	65.4666	83.3703	12.5412	34.217	11.8628	53.3042
+PWY-6956: naphthalene degradation to acetyl-CoA	0	0	0	0	18.5033	0
+PWY-6957: mandelate degradation to acetyl-CoA	0	115.874	37.6063	54.1406	0	222
+PWY-6961: L-ascorbate degradation II (bacterial, aerobic)	1401.86	233.517	555.623	309.384	862.883	655.406
+PWY-6969: TCA cycle V (2-oxoglutarate synthase)	3547.05	4980.27	6068.7	3185.94	2478.01	3417.39
+PWY-6986: alginate degradation	0	0	8.16375	14.4179	9.65804	16.8956
+PWY-6992: 1,5-anhydrofructose degradation	835.103	218.252	156.1	316.035	320.361	658.887
+PWY-6993: nicotine degradation II (pyrrolidine pathway)	0	0	0	5.59671	7.93885	0
+PWY-7003: glycerol degradation to butanol	553.869	164.307	129.772	490.305	187.169	253.222
+PWY-7009: 2,2'-dihydroxybiphenyl degradation	40.6766	10.5876	9.4974	34.5166	63.2691	0
+PWY-7013: (S)-propane-1,2-diol degradation	655.268	197.972	178.345	399.21	1363.44	444.344
+PWY-702: L-methionine biosynthesis II	2059.74	3280.81	4104.53	2279.09	3208.19	2518.16
+PWY-7039: phosphatidate metabolism, as a signaling molecule	0	0	10.3831	0	657.007	6.22988
+PWY-7052: cyanophycin metabolism	89.0101	210.828	84.9792	40.4148	0	48.5441
+PWY-7090: UDP-2,3-diacetamido-2,3-dideoxy-&alpha;-D-mannuronate biosynthesis	41.9993	123.643	11.3529	74.2611	65.0274	107.493
+PWY-7094: fatty acid salvage	387.058	1510.66	304.007	1370.32	3303.38	1087.06
+PWY-7097: vanillin and vanillate degradation I	0	0	0	48.3217	0	0
+PWY-7098: vanillin and vanillate degradation II	12.9356	21.8705	57.7033	76.7505	31.4868	70.3455
+PWY-7111: pyruvate fermentation to isobutanol (engineered)	8328.91	7495.09	8974.67	7328.97	6842.62	6979.94
+PWY-7115: C4 photosynthetic carbon assimilation cycle, NAD-ME type	1840.01	3160.42	4037.37	3175.8	3332.01	2332.99
+PWY-7117: C4 photosynthetic carbon assimilation cycle, PEPCK type	2581.26	5183.33	5710.36	4583.63	5299.54	3781.84
+PWY-7118: chitin deacetylation	2633.41	3236.61	4496.37	3321.23	4249.35	2469.42
+PWY-7159: 3,8-divinyl-chlorophyllide a biosynthesis III (aerobic, light independent)	32.4743	0	0	76.7464	0	0
+PWY-7165: L-ascorbate biosynthesis VIII (engineered pathway)	41.4009	132.12	39.1866	61.8164	0	153.364
+PWY-7184: pyrimidine deoxyribonucleotides de novo biosynthesis I	2977.12	2082.12	2406.65	2211.47	3126.9	3741.28
+PWY-7185: UTP and CTP dephosphorylation I	2238.3	1360.5	827.908	1574.34	423.922	651.07
+PWY-7187: pyrimidine deoxyribonucleotides de novo biosynthesis II	1441.1	553.574	866.545	1019.06	2271.62	3445.32
+PWY-7196: superpathway of pyrimidine ribonucleosides salvage	178.394	0	0	30.3094	42.7315	47.0108
+PWY-7197: pyrimidine deoxyribonucleotide phosphorylation	3163.65	3919.96	3281.36	4667.51	3594.36	3264.82
+PWY-7198: pyrimidine deoxyribonucleotides de novo biosynthesis IV	2176.05	1489.49	879.743	1824.57	486.681	733.726
+PWY-7199: pyrimidine deoxyribonucleosides salvage	4955.12	3018.89	1727.86	3585.7	2360.33	4687.01
+PWY-7200: superpathway of pyrimidine deoxyribonucleoside salvage	1454.97	267.407	403.864	2037.9	1619.65	2948.15
+PWY-7204: pyridoxal 5'-phosphate salvage II (plants)	867.48	344.691	677.459	359.776	1266.93	999.823
+PWY-7208: superpathway of pyrimidine nucleobases salvage	4093.19	6279.79	5666.24	6443.78	5066.36	5397.21
+PWY-7209: superpathway of pyrimidine ribonucleosides degradation	8.83097	28.0485	5.29058	91.6866	12.188	70.7064
+PWY-7210: pyrimidine deoxyribonucleotides biosynthesis from CTP	2451.8	1883.41	1161.24	2278.26	659.474	967.64
+PWY-7211: superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis	2959.74	2276.22	1665.46	2226.79	1047.2	1506.98
+PWY-7220: adenosine deoxyribonucleotides de novo biosynthesis II	3895.65	7233.53	5889.82	7425.89	6427.27	6333.87
+PWY-7221: guanosine ribonucleotides de novo biosynthesis	7684.98	6636.05	6216.4	6820.8	5021.14	6383.19
+PWY-7222: guanosine deoxyribonucleotides de novo biosynthesis II	3895.65	7233.53	5889.82	7425.89	6427.27	6333.87
+PWY-7228: superpathway of guanosine nucleotides de novo biosynthesis I	5296.53	7006.66	6197.83	7259.9	5636.92	6444.27
+PWY-7229: superpathway of adenosine nucleotides de novo biosynthesis I	6481.5	7395.79	5763.08	7880.43	5583.69	6747.78
+PWY-722: nicotinate degradation I	11.4399	43.0369	45.7892	35.9607	7.97119	88.5417
+PWY-7234: inosine-5'-phosphate biosynthesis III	2803.82	4358.57	3901.54	4710.62	4234.78	3767.37
+PWY-7237: myo-, chiro- and scyllo-inositol degradation	938.046	668.648	313.771	922.736	1173.67	2039.27
+PWY-7238: sucrose biosynthesis II	6761.56	1689.56	1142.01	2567.09	1931	2463.06
+PWY-7242: D-fructuronate degradation	1326.43	349.433	412.138	428.995	1023.47	848.28
+PWY-7245: superpathway of NAD/NADP - NADH/NADPH interconversion (yeast)	11.5874	212.644	495.134	72.917	187.514	367.207
+PWY-724: superpathway of L-lysine, L-threonine and L-methionine biosynthesis II	4123.06	4803.92	5267.26	4987.8	4585.76	4116.92
+PWY-7254: TCA cycle VII (acetate-producers)	1949.15	2779.44	1020.19	2968.37	2259.16	2647.42
+PWY-7268: cytosolic NADPH production (yeast)	8.75293	180.284	485.296	60.167	152.967	347.785
+PWY-7269: mitochondrial NADPH production (yeast)	760.196	848.322	944.682	387.024	1015.76	809.811
+PWY-7270: L-methionine salvage cycle II (plants)	0	0	0	313.017	0	0
+PWY-7279: aerobic respiration II (cytochrome c) (yeast)	304.796	435.047	463.35	197.842	557.784	410.249
+PWY-7282: 4-amino-2-methyl-5-diphosphomethylpyrimidine biosynthesis II	2434.96	1690.84	1308.46	2235.38	2024.16	3486.04
+PWY-7290: Escherichia coli serotype O86 O-antigen biosynthesis	16.6345	0	0	0	0	0
+PWY-7294: D-xylose degradation IV	10.196	0	8.05583	0	11.0083	0
+PWY-7295: L-arabinose degradation IV	0	67.6121	14.2519	14.3578	0	67.3022
+PWY-7315: dTDP-N-acetylthomosamine biosynthesis	783.248	332.05	400.065	308.765	713.512	655.615
+PWY-7316: dTDP-N-acetylviosamine biosynthesis	465.845	281.759	8.47952	169.297	19.7889	215.73
+PWY-7317: superpathway of dTDP-glucose-derived O-antigen building blocks biosynthesis	37.0506	0	0	0	0	0
+PWY-7323: superpathway of GDP-mannose-derived O-antigen building blocks biosynthesis	2433.34	1488.75	595.806	1310.71	1135.15	1793.45
+PWY-7328: superpathway of UDP-glucose-derived O-antigen building blocks biosynthesis	3645.43	1877.97	338.355	2349.84	549.339	2405.43
+PWY-7332: superpathway of UDP-N-acetylglucosamine-derived O-antigen building blocks biosynthesis	96.0662	178.324	45.2465	131.429	23.5354	244.655
+PWY-7340: 9-cis, 11-trans-octadecadienoyl-CoA degradation (isomerase-dependent, yeast)	108.029	293.126	123.155	183.879	180.005	38.1161
+PWY-7345: superpathway of anaerobic sucrose degradation	4413.85	3255.96	2137.22	3180.02	3560.93	4281.88
+PWY-7356: thiamine diphosphate salvage IV (yeast)	843.027	1409.67	880.427	1750.42	1473.91	2182.27
+PWY-7357: thiamine phosphate formation from pyrithiamine and oxythiamine (yeast)	2628.19	2230.28	1731.71	2377	2099.66	3469
+PWY-7371: 1,4-dihydroxy-6-naphthoate biosynthesis II	25.1121	169.234	0	162.243	0	42.3628
+PWY-7373: superpathway of demethylmenaquinol-6 biosynthesis II	0	138.443	0	40.1639	0	29.0569
+PWY-7374: 1,4-dihydroxy-6-naphthoate biosynthesis I	21.9808	131.846	0	21.3918	0	41.0758
+PWY-7376: cob(II)yrinate a,c-diamide biosynthesis II (late cobalt incorporation)	0	34.1049	0	185.378	65.4664	154.841
+PWY-7377: cob(II)yrinate a,c-diamide biosynthesis I (early cobalt insertion)	128.042	84.6097	16.7741	258.547	84.9439	84.3143
+PWY-7383: anaerobic energy metabolism (invertebrates, cytosol)	3578.33	2724.31	2703.61	3090.05	1527.63	2429.15
+PWY-7384: anaerobic energy metabolism (invertebrates, mitochondrial)	344.94	488.087	121.813	758.929	488.77	771.051
+PWY-7385: 1,3-propanediol biosynthesis (engineered)	543.572	236.898	128.291	186.009	848.858	489.659
+PWY-7388: octanoyl-[acyl-carrier protein] biosynthesis (mitochondria, yeast)	1176.44	393.332	563.182	749.806	525.773	825.818
+PWY-7389: superpathway of anaerobic energy metabolism (invertebrates)	511.236	713.274	192.525	1069.14	661.892	1045.54
+PWY-7391: isoprene biosynthesis II (engineered)	50.2105	0	0	34.395	0	0
+PWY-7392: taxadiene biosynthesis (engineered)	384.723	1276.57	993.598	798.991	869.546	787.083
+PWY-7396: butanol and isobutanol biosynthesis (engineered)	0	0	0	0	50.5786	0
+PWY-7399: methylphosphonate degradation II	27.8804	0	0	0	0	0
+PWY-7400: L-arginine biosynthesis IV (archaebacteria)	4867.8	4729.3	5282.37	5185.3	4661.99	4116.63
+PWY-7401: crotonate fermentation (to acetate and cyclohexane carboxylate)	0	98.2702	53.9818	24.8905	0	30.3665
+PWY-7409: phospholipid remodeling (phosphatidylethanolamine, yeast)	133.521	56.8553	96.6869	46.8941	249.214	142.354
+PWY-7411: phosphatidate biosynthesis (yeast)	0	255.808	0	47.9759	0	48.5295
+PWY-7431: aromatic biogenic amine degradation (bacteria)	0	167.423	39.1821	0	0	111.526
+PWY-7434: terminal O-glycans residues modification (via type 2 precursor disaccharide)	80.4493	0	0	8.8108	0	0
+PWY-7446: sulfoquinovose degradation I	164.436	39.7291	70.538	25.3205	194.095	185.232
+PWY-7456: &beta;-(1,4)-mannan degradation	988.727	811.536	69.4416	847.739	234.189	1896.21
+PWY-7480: 2,3-dihydroxybenzoate degradation	27.9642	13.5455	8.58249	36.4063	115.763	0
+PWY-7527: L-methionine salvage cycle III	95.1721	114.528	54.9143	470.974	41.6927	0
+PWY-7528: L-methionine salvage cycle I (bacteria and plants)	87.481	106.123	57.0343	471.983	41.6758	0
+PWY-7560: methylerythritol phosphate pathway II	4055.8	3751.86	3774.54	3384.88	3030.41	3445.04
+PWY-7616: methanol oxidation to carbon dioxide	169.926	96.1677	112.608	65.6195	194.016	182.669
+PWY-7663: gondoate biosynthesis (anaerobic)	4085.16	6815.41	6157.15	6377.64	6644.89	5370.91
+PWY-7664: oleate biosynthesis IV (anaerobic)	3877.93	5596.26	3911.72	5885.48	6001.73	3978.49
+PWY-7674: CMP-8-amino-3,8-dideoxy-D-manno-octulosonate biosynthesis	0	0	0	0	694.292	0
+PWY-7688: dTDP-&alpha;-D-ravidosamine and dTDP-4-acetyl-&alpha;-D-ravidosamine biosynthesis	118.063	210.545	24.6205	137.201	24.7878	117.723
+PWY-7723: bacterial bioluminescence	65.4661	108.882	4.56278	104.451	47.6662	63.8392
+PWY-7761: NAD salvage pathway II (PNC IV cycle)	1979.62	1180.64	1028.39	1701.06	1325.78	1225.4
+PWY-7783: plasmalogen degradation	16.3384	53.6542	83.5014	103.416	69.1226	151.933
+PWY-7790: UMP biosynthesis II	6196.66	6245.92	5526.43	6160.95	4888	5449.02
+PWY-7791: UMP biosynthesis III	6196.66	6245.92	5526.43	6160.95	4888	5449.02
+PWY-7805: (aminomethyl)phosphonate degradation	187.9	134.992	152.81	49.104	295.876	114.636
+PWY-7807: glyphosate degradation III	176.017	148.429	153.221	51.5956	288.185	105.882
+PWY-7820: teichuronic acid biosynthesis (B. subtilis 168)	0	52.6813	6.09942	7.25569	0	0
+PWY-7822: chitin degradation III (Serratia)	0	14.2276	74.9375	63.8257	47.1946	75.4054
+PWY-7851: coenzyme A biosynthesis II (eukaryotic)	3508.12	3818.25	3601.97	3494.91	4153.57	3961.95
+PWY-7854: crotonyl-CoA/ethylmalonyl-CoA/hydroxybutyryl-CoA cycle (engineered)	0	119.779	0	0	0	0
+PWY-7855: ectoine degradation	53.5223	69.7925	325.84	138.783	130.347	158.687
+PWY-7858: (5Z)-dodecenoate biosynthesis II	1290.61	3672.55	3096.29	3975.39	4671.19	2812.79
+PWY-7873: D-erythronate degradation II	109.135	31.4514	35.2871	95.0975	232.155	84.5171
+PWY-7874: L-threonate degradation	171.796	43.064	78.5885	132.086	297.167	157.551
+PWY-7883: anhydromuropeptides recycling II	511.588	860.905	826.809	1231.16	1196.92	918.692
+PWY-7902: glucosylglycerol biosynthesis	0	24.2267	12.9288	18.7917	57.3205	0
+PWY-7942: 5-oxo-L-proline metabolism	1092.32	1177.59	592.426	1066.77	729.183	1349.98
+PWY-7953: UDP-N-acetylmuramoyl-pentapeptide biosynthesis III (meso-diaminopimelate containing)	5373.95	4483.4	3928.78	4672.99	4044.64	4710.48
+PWY-7977: L-methionine biosynthesis IV	5365.32	7477.18	10294.5	5933.49	5540.31	6713.76
+PWY-7992: superpathway of menaquinol-8 biosynthesis III	65.9481	422.953	0	398.623	0	110.843
+PWY-8004: Entner-Doudoroff pathway I	1931.83	1723.97	986.057	1682.5	2086.45	1884.75
+PWY-8011: L-serine biosynthesis II	0	11.342	0	0	0	0
+PWY-801: homocysteine and cysteine interconversion	235.474	377.868	131.139	325.2	83.2451	318.395
+PWY-8020: D-xylose degradation V	0	0	6.89028	0	0	0
+PWY-8073: lipid IVA biosynthesis (P. putida)	2433.09	3292.61	3319.82	2900.23	3468.73	3826.06
+PWY-8085: picolinate degradation	0	68.1093	0	40.3793	6.48638	71.9873
+PWY-8086: (S)-lactate fermentation to propanoate, acetate and hydrogen	162.229	49.5433	37.4839	32.2339	171.619	174.095
+PWY-8091: D-apionate degradation I (xylose isomerase family decarboxylase)	0	0	0	0	23.0927	0
+PWY-8111: carbaryl degradation	0	0	0	0	11.757	0
+PWY-8112: factor 420 biosynthesis I (archaea)	46.1416	0	0	0	0	0
+PWY-8125: mevalonate pathway IV (archaea)	54.927	0	0	28.0974	0	0
+PWY-8131: 5'-deoxyadenosine degradation II	128.098	109.848	94.9866	401.411	267.753	224.89
+PWY-8173: anteiso-branched-chain fatty acid biosynthesis	1508.8	706.748	1177.96	1602.7	739.095	1316.6
+PWY-8174: odd iso-branched-chain fatty acid biosynthesis	1508.8	706.748	1177.96	1602.7	739.095	1316.6
+PWY-8175: even iso-branched-chain fatty acid biosynthesis	1508.8	706.748	1177.96	1602.7	739.095	1316.6
+PWY-8178: pentose phosphate pathway (non-oxidative branch) II	6839.19	5367.91	5298.7	5699.02	5168.6	6136.67
+PWY-8181: 2-methyl-branched fatty acid &beta;-oxidation	101.233	204.562	50.711	376.232	544.496	279.974
+PWY-8182: valproate &beta;-oxidation	1053.03	688.283	45.5266	717.698	486.998	1700.2
+PWY-8187: L-arginine degradation XIII (reductive Stickland reaction)	2633.18	1465.64	1096.73	2548.59	767.659	1300.69
+PWY-8188: L-alanine degradation VI (reductive Stickland reaction)	40.943	0	0	98.4865	0	0
+PWY-8189: L-alanine degradation V (oxidative Stickland reaction)	40.943	0	0	98.4865	0	0
+PWY-8190: L-glutamate degradation XI (reductive Stickland reaction)	416.987	94.023	558.342	475.995	168.607	543.092
+PWY-821: superpathway of sulfur amino acid biosynthesis (Saccharomyces cerevisiae)	2227.55	3198.29	1688.01	2711.66	1237.4	2048.06
+PWY-822: fructan biosynthesis	0	0	0	0	10.472	0
+PWY-841: superpathway of purine nucleotides de novo biosynthesis I	5358.54	6066.58	5859.03	6051.68	4776.27	5608.83
+PWY-922: mevalonate pathway I (eukaryotes and bacteria)	66.6325	103.631	3.81707	64.3579	30.3128	30.0455
+PWY-I9: L-cysteine biosynthesis VI (from L-methionine)	3747.7	3650.73	4775.07	2259.49	3508.61	2940.45
+PWY0-1061: superpathway of L-alanine biosynthesis	1797.28	3498.83	5250.31	3564.74	3228.59	2607
+PWY0-1221: putrescine degradation II	330.315	633.12	526.858	386.281	1435.02	488.631
+PWY0-1241: ADP-L-glycero-&beta;-D-manno-heptose biosynthesis	1030.12	2011.62	3010.01	1491.8	2442.58	1861.92
+PWY0-1261: anhydromuropeptides recycling I	2390.67	1287.83	1594.51	1467.54	2124.47	1771.69
+PWY0-1277: 3-phenylpropanoate and 3-(3-hydroxyphenyl)propanoate degradation	1151.34	719.275	663.115	1200.6	1838.77	1132.85
+PWY0-1296: purine ribonucleosides degradation	5192.73	3755.99	6911.86	3017.46	4174.13	3662.29
+PWY0-1297: superpathway of purine deoxyribonucleosides degradation	3593.09	2778.69	4766.76	3039.14	3517.59	3077.95
+PWY0-1298: superpathway of pyrimidine deoxyribonucleosides degradation	2984.45	2946.22	2696.45	3549.41	3298.13	3148.58
+PWY0-1319: CDP-diacylglycerol biosynthesis II	3840.58	4175.46	3826.4	3492.15	3852.13	4039.37
+PWY0-1337: oleate &beta;-oxidation	440.568	713.539	335.08	1079.33	2072.59	454.722
+PWY0-1338: polymyxin resistance	662.96	134.148	325.225	155.463	465.649	335.196
+PWY0-1415: superpathway of heme b biosynthesis from uroporphyrinogen-III	1165.58	512.004	725.66	301.978	2624.34	930.6
+PWY0-1477: ethanolamine utilization	4173.53	2429.57	1977.54	4691.5	4473.36	3163.46
+PWY0-1479: tRNA processing	3135.48	3511.95	3734.48	3747.21	4155.95	3094.07
+PWY0-1533: methylphosphonate degradation I	103.985	90.6053	92.4851	30.3645	175.666	61.7214
+PWY0-1586: peptidoglycan maturation (meso-diaminopimelate containing)	7570.8	8153.56	6680.29	9449.92	12241.7	8825.73
+PWY0-162: superpathway of pyrimidine ribonucleotides de novo biosynthesis	4153.45	5464.92	5490.36	5134.16	4554.86	4871.93
+PWY0-166: superpathway of pyrimidine deoxyribonucleotides de novo biosynthesis (E. coli)	3039.69	2112.82	2323.41	1840.55	3114.64	3525.23
+PWY0-301: L-ascorbate degradation I (bacterial, anaerobic)	1675.86	266.026	642.551	367.276	1078.5	800.441
+PWY0-321: phenylacetate degradation I (aerobic)	0	0	0	0	0	36.1858
+PWY0-41: allantoin degradation IV (anaerobic)	138.794	46.1033	101.469	66.1517	188.248	65.527
+PWY0-42: 2-methylcitrate cycle I	938.919	1735.84	2620.71	903.241	1997.95	1182.13
+PWY0-461: L-lysine degradation I	164.91	303.907	445.54	512.488	948.375	441.491
+PWY0-781: aspartate superpathway	2045.87	4000.11	5158.53	1958.95	3632.29	3019.69
+PWY0-845: superpathway of pyridoxal 5'-phosphate biosynthesis and salvage	2029.02	2284.88	2464.33	2687.82	3162.42	4053.82
+PWY0-862: (5Z)-dodecenoate biosynthesis I	3778.77	5404.62	4036.51	5730.83	5885.45	3784.58
+PWY1G-0: mycothiol biosynthesis	0	23.6201	0	0	10.0388	0
+PWY1ZNC-1: assimilatory sulfate reduction IV	1455.75	3345.6	4334.66	2835.82	3199.58	2394.67
+PWY3DJ-35471: L-ascorbate biosynthesis IV (animals, D-glucuronate pathway)	0	0	7.35383	0	0	24.3537
+PWY3O-4107: NAD salvage pathway V (PNC V cycle)	1923.47	1474.53	1956.19	1237.07	1302.07	1492.71
+PWY490-3: nitrate reduction VI (assimilatory)	152.673	563.002	69.5013	578.33	35.6712	222.567
+PWY4FS-7: phosphatidylglycerol biosynthesis I (plastidic)	3720.87	3497.56	4043.09	3337.45	3655.81	3346.43
+PWY4FS-8: phosphatidylglycerol biosynthesis II (non-plastidic)	3720.87	3497.56	4043.09	3337.45	3655.81	3346.43
+PWY4LZ-257: superpathway of fermentation (Chlamydomonas reinhardtii)	2907.3	1070.55	960.753	1846.81	1568.1	1721.89
+PWY5F9-12: biphenyl degradation	70.0308	22.737	41.647	48.1844	74.4913	58.6107
+PWY66-367: ketogenesis	74.8166	149.305	48.3314	83.4836	90.5211	68.4433
+PWY66-389: phytol degradation	2641.13	5616.75	4517.77	6104.89	5363.17	3140.81
+PWY66-391: fatty acid &beta;-oxidation VI (mammalian peroxisome)	143.411	377.894	158.45	236.912	231.407	49.0532
+PWY66-398: TCA cycle III (animals)	561.476	2871.8	1849.98	817.46	2426.14	2059.22
+PWY66-399: gluconeogenesis III	3247.18	2756.31	1609.48	3651.2	1650.26	1943.6
+PWY66-409: superpathway of purine nucleotide salvage	3389	4562.58	5304.5	2512.87	4376.57	4039.62
+PWY66-429: fatty acid biosynthesis initiation (mitochondria)	5893.71	5544.56	5104.19	5610.98	4104.69	4700.58
+PWY66-430: myristate biosynthesis (mitochondria)	1182.85	389.803	566.621	728.739	541.212	831.132
+PYRIDNUCSAL-PWY: NAD salvage pathway I (PNC VI cycle)	1886.96	1098.1	1169.71	1304.13	1247.54	1263.17
+PYRIDNUCSYN-PWY: NAD de novo biosynthesis I (from aspartate)	4170.43	4161.36	3712	3896.7	2947.91	3373.83
+PYRIDOXSYN-PWY: pyridoxal 5'-phosphate biosynthesis I	2255.22	4692.46	4903.07	3806.96	3965.45	4661.69
+REDCITCYC: TCA cycle VI (Helicobacter)	1124.74	1332.61	1160.83	1691.53	1732.99	958.732
+RHAMCAT-PWY: L-rhamnose degradation I	2205.26	511.377	533.379	1018.58	1002.62	1787.04
+RIBOSYN2-PWY: flavin biosynthesis I (bacteria and plants)	3160.41	3122.32	3204.68	2706.73	3315.54	3163.32
+RUMP-PWY: formaldehyde oxidation I	56.6232	0	0	0	0	0
+SALVADEHYPOX-PWY: adenosine nucleotides degradation II	4333.17	1819.4	3538.77	1374.04	3128.3	2883.44
+SER-GLYSYN-PWY: superpathway of L-serine and glycine biosynthesis I	4495.99	4754.05	4330.38	5188.5	4017.99	3674.03
+SO4ASSIM-PWY: assimilatory sulfate reduction I	2751.61	3823.9	5390.85	2835.82	4071.25	3609.06
+SULFATE-CYS-PWY: superpathway of sulfate assimilation and cysteine biosynthesis	3289.21	4130.57	4816.57	3543.24	4090.87	3699.24
+TCA-GLYOX-BYPASS: superpathway of glyoxylate bypass and TCA	3023.83	4589.19	3936.67	3729.15	4189.92	3411.04
+TCA: TCA cycle I (prokaryotic)	3500.77	4658.4	3613.01	3536.94	4139.13	3417.39
+THISYN-PWY: superpathway of thiamine diphosphate biosynthesis I	3204.12	2909.11	3573.38	2222.88	3007.99	3398.08
+THISYNARA-PWY: superpathway of thiamine diphosphate biosynthesis III (eukaryotes)	817.531	646.755	331.902	1243.01	99.0568	948.419
+THREOCAT-PWY: superpathway of L-threonine metabolism	496.922	153.415	58.9597	148.707	373.775	425.795
+THRESYN-PWY: superpathway of L-threonine biosynthesis	3850.68	5491.26	7282.04	5175.41	5029.78	4509.7
+TRIGLSYN-PWY: diacylglycerol and triacylglycerol biosynthesis	0	0	0	0	0	125.786
+TRNA-CHARGING-PWY: tRNA charging	7776.75	6695.73	7488.02	6251.1	4533.64	5504.34
+TRPSYN-PWY: L-tryptophan biosynthesis	3535.45	5679.36	4725.54	6297.42	4899.03	4875.66
+TYRFUMCAT-PWY: L-tyrosine degradation I	148.068	503.562	347.456	723.027	411.064	438.021
+UBISYN-PWY: superpathway of ubiquinol-8 biosynthesis (early decarboxylation)	195.089	478.373	132.876	201.362	659.669	244.376
+UDPNACETYLGALSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis II	74.4001	311.199	93.7777	189.082	30.8666	198.96
+UDPNAGSYN-PWY: UDP-N-acetyl-D-glucosamine biosynthesis I	4221.87	4942.12	4867.15	4987.18	4770.61	4654.75
+URDEGR-PWY: superpathway of allantoin degradation in plants	49.7131	23.0358	45.7975	155.673	129.284	54.0473
+URSIN-PWY: ureide biosynthesis	0	1604.82	3280.26	602.325	1137.2	1579.79
+VALDEG-PWY: L-valine degradation I	0	168.93	184.615	253.332	217.922	117.726
+VALSYN-PWY: L-valine biosynthesis	8210.24	7900.12	9700.55	7383.07	6691.05	7457.61

@@ -1,0 +1,7 @@
+Sample	Group	Total_ResFinder_hits	geNomad_plasmid_ARG_hits	geNomad_plasmid_ARG_fraction	ARG_bearing_geNomad_plasmid_contigs	IS_same_contig_ARG_hits	IS_same_contig_ARG_fraction	Integron_overlap_ARG_hits	Integron_overlap_ARG_fraction	Complete_integron_ARG_hits	Provirus_overlap_ARG_hits	Provirus_overlap_ARG_fraction	PlasmidFinder_same_contig_ARG_hits	Commercial_IncFIB_ARG_same_contig_hits
+GHJTC01A	Commercial	38	9	0.23684210526315788	9	3	0.07894736842105263	2	0.05263157894736842	0	0	0.0	1	0
+GHJTC02A	Commercial	97	31	0.31958762886597936	23	9	0.09278350515463918	14	0.14432989690721648	2	0	0.0	4	0
+GHJTC03A	Commercial	49	21	0.42857142857142855	15	2	0.04081632653061224	11	0.22448979591836735	1	0	0.0	0	0
+GHJTF01A	Free-range	40	10	0.25	5	7	0.175	5	0.125	0	0	0.0	1	0
+GHJTF02A	Free-range	39	14	0.358974358974359	12	2	0.05128205128205128	2	0.05128205128205128	2	0	0.0	2	0
+GHJTF03A	Free-range	36	19	0.5277777777777778	14	5	0.1388888888888889	3	0.08333333333333333	0	0	0.0	1	0

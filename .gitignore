@@ -37,3 +37,6 @@ temp/
 
 # Local repository audit files
 audit/
+
+# High-resolution reproducible figure exports
+results/figures/*.png

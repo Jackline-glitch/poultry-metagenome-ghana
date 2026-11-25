@@ -1,0 +1,6 @@
+Feature_1	Feature_2	Spearman_rho	Exact_permutation_P
+Plant_3tool_per1000	PWY5676_AcetylCoA_to_butyrate_CPM	0.42857142857142855	0.41944444444444445
+Plant_3tool_per1000	K00248_ButyrylCoA_dehydrogenase_CPM	0.6571428571428571	0.175
+Plant_3tool_per1000	Mixed_acid_fermentation_CPM	-0.6	0.24166666666666667
+Plant_3tool_per1000	Comamonas_percent	0.8857142857142857	0.03333333333333333
+Plant_3tool_per1000	Escherichia_percent	-0.08571428571428572	0.9194444444444444

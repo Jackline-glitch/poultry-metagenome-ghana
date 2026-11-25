@@ -1,0 +1,109 @@
+Gene	Virulence_factor	VF_ID	Category	VFC_ID	GHJTC01A	GHJTC02A	GHJTC03A	GHJTF01A	GHJTF02A	GHJTF03A	Commercial_prevalence	Free_range_prevalence	Total_prevalence	Classification
+cfaB	Adhesive fimbriae	VF0213	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+cgsD	Curli fibers	VF1138	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+cgsE	Curli fibers	VF1138	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+cgsF	Curli fibers	VF1138	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+cgsG	Curli fibers	VF1138	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+csgA	Curli fibers	VF1138	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+csgB	Curli fibers	VF1138	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+csgC	Curli fibers	VF1138	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimB	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimC	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimD	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimE	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimF	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimG	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimH	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fimI	Type 1 fimbriae	VF0221	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+yagV/ecpE	ECP	VF0404	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+yagW/ecpD	ECP	VF0404	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+yagX/ecpC	ECP	VF0404	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+yagY/ecpB	ECP	VF0404	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+yagZ/ecpA	ECP	VF0404	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+ykgK/ecpR	ECP	VF0404	Adherence	VFC0001	1	1	1	1	1	1	3	3	6	Core_6_of_6
+espR1	TTSS secreted effectors	VF1111	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+espX1	TTSS secreted effectors	VF1110	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+gspF	T2SS	VF0333	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+gspG	T2SS	VF0333	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+gspH	T2SS	VF0333	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+gspI	T2SS	VF0333	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+gspJ	T2SS	VF0333	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+hcp1/tssD1	T6SS	VF0579	Effector delivery system	VFC0086	1	1	1	1	1	1	3	3	6	Core_6_of_6
+entA	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+entB	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+entC	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+entD	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+entE	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fepB	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fepD	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fepE	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+fes	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	1	1	3	3	6	Core_6_of_6
+rpoS	RpoS	VF0112	Regulation	VFC0301	1	1	1	1	1	1	3	3	6	Core_6_of_6
+cfaA	Adhesive fimbriae	VF0213	Adherence	VFC0001	1	1	0	1	1	1	2	3	5	Free_range_core_not_exclusive
+cfaC	Adhesive fimbriae	VF0213	Adherence	VFC0001	1	0	1	1	1	1	2	3	5	Free_range_core_not_exclusive
+fimA	Type 1 fimbriae	VF0221	Adherence	VFC0001	0	1	1	1	1	1	2	3	5	Free_range_core_not_exclusive
+espL1	TTSS secreted effectors	VF1111	Effector delivery system	VFC0086	0	1	1	1	1	1	2	3	5	Free_range_core_not_exclusive
+espX5	TTSS secreted effectors	VF1111	Effector delivery system	VFC0086	1	1	1	1	0	1	3	2	5	Commercial_core_not_exclusive
+gspK	T2SS	VF0333	Effector delivery system	VFC0086	1	1	1	1	0	1	3	2	5	Commercial_core_not_exclusive
+gspL	T2SS	VF0333	Effector delivery system	VFC0086	1	1	1	1	1	0	3	2	5	Commercial_core_not_exclusive
+gspM	T2SS	VF0333	Effector delivery system	VFC0086	0	1	1	1	1	1	2	3	5	Free_range_core_not_exclusive
+tssB	T6SS	VF0579	Effector delivery system	VFC0086	1	1	1	0	1	1	3	2	5	Commercial_core_not_exclusive
+tssM	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	1	1	1	2	3	5	Free_range_core_not_exclusive
+ibeC	Ibes	VF0237	Invasion	VFC0083	0	1	1	1	1	1	2	3	5	Free_range_core_not_exclusive
+entF	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	0	1	3	2	5	Commercial_core_not_exclusive
+entS	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	0	1	3	2	5	Commercial_core_not_exclusive
+fepC	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	0	1	1	1	1	2	3	5	Free_range_core_not_exclusive
+fepG	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	1	1	1	1	0	1	3	2	5	Commercial_core_not_exclusive
+cfaD/cfaE	Adhesive fimbriae	VF0213	Adherence	VFC0001	1	0	1	0	1	1	2	2	4	Shared_prevalent
+espX4	TTSS secreted effectors	VF1110	Effector delivery system	VFC0086	1	0	1	1	0	1	2	2	4	Shared_prevalent
+gspC	T2SS	VF0333	Effector delivery system	VFC0086	1	0	0	1	1	1	1	3	4	Free_range_core_not_exclusive
+gspE	T2SS	VF0333	Effector delivery system	VFC0086	0	1	1	1	1	0	2	2	4	Shared_prevalent
+hcp2/tssD2	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+tssA	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+tssC	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+tssF	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+tssG	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+tssJ	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+tssK	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+tssL	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	1	2	2	4	Shared_prevalent
+ibeB	Ibes	VF0237	Invasion	VFC0083	1	1	0	0	1	1	2	2	4	Shared_prevalent
+ompA	OmpA	VF0236	Invasion	VFC0083	1	1	0	1	0	1	2	2	4	Shared_prevalent
+fepA	Enterobactin	VF0228	Nutritional/Metabolic factor	VFC0272	0	1	1	1	0	1	2	2	4	Shared_prevalent
+espL4	TTSS secreted effectors	VF1110	Effector delivery system	VFC0086	1	0	1	0	1	0	2	1	3	Other
+fha	T6SS	VF0579	Effector delivery system	VFC0086	1	0	1	0	1	0	2	1	3	Other
+east1	EAST1	VF0216	Exotoxin	VFC0235	1	0	1	0	0	1	2	1	3	Other
+fdeC	FdeC	VF0506	Adherence	VFC0001	0	0	1	0	0	1	1	1	2	Other
+clpV/tssH	T6SS	VF0579	Effector delivery system	VFC0086	0	0	1	0	0	1	1	1	2	Other
+espY2	TTSS secreted effectors	VF1110	Effector delivery system	VFC0086	1	0	1	0	0	0	2	0	2	Other
+gspD	T2SS	VF0333	Effector delivery system	VFC0086	0	0	0	1	0	1	0	2	2	Other
+hcpA	HSI-2	VF0943	Effector delivery system	VFC0086	0	0	0	1	0	1	0	2	2	Other
+AAA92657	TraJ	VF0241	Invasion	VFC0083	0	0	0	1	1	0	0	2	2	Other
+aslA	AslA	VF0238	Invasion	VFC0083	0	1	0	1	0	0	1	1	2	Other
+kpsF	K1 capsule	VF0239	Invasion	VFC0083	1	0	1	0	0	0	2	0	2	Other
+kpsU	K1 capsule	VF0239	Invasion	VFC0083	1	0	1	0	0	0	2	0	2	Other
+cheY	Flagella	VF0273	Motility	VFC0204	1	1	0	0	0	0	2	0	2	Other
+pilI	TFP	VF1334	Adherence	VFC0001	0	0	0	0	0	1	0	1	1	Singleton
+pilZ	Type IV pili	VF0082	Adherence	VFC0001	0	1	0	0	0	0	1	0	1	Singleton
+espY1	TTSS secreted effectors	VF1110	Effector delivery system	VFC0086	0	1	0	0	0	0	1	0	1	Singleton
+rhs/PAAR	T6SS	VF0579	Effector delivery system	VFC0086	0	0	0	1	0	0	0	1	1	Singleton
+KP1_RS17280	Capsule	VF0560	Immune modulation	VFC0258	0	0	0	0	0	1	0	1	1	Singleton
+gtrA	LPS	VF0124	Immune modulation	VFC0258	0	0	0	0	1	0	0	1	1	Singleton
+rfbK1	Capsule	VF0560	Immune modulation	VFC0258	0	0	0	0	0	1	0	1	1	Singleton
+kpsD	K1 capsule	VF0239	Invasion	VFC0083	1	0	0	0	0	0	1	0	1	Singleton
+kpsM	K1 capsule	VF0239	Invasion	VFC0083	1	0	0	0	0	0	1	0	1	Singleton
+kpsS	K1 capsule	VF0239	Invasion	VFC0083	1	0	0	0	0	0	1	0	1	Singleton
+PA1464	Flagella	VF0273	Motility	VFC0204	1	0	0	0	0	0	1	0	1	Singleton
+chuS	Chu	VF0234	Nutritional/Metabolic factor	VFC0272	1	0	0	0	0	0	1	0	1	Singleton
+chuW	Chu	VF0234	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+chuX	Chu	VF0234	Nutritional/Metabolic factor	VFC0272	1	0	0	0	0	0	1	0	1	Singleton
+fyuA/psn	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+irp1	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+irp2	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtA	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtE	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtP	Ybt	VF0564	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtQ	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtS	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtT	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtU	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton
+ybtX	Yersiniabactin	VF0136	Nutritional/Metabolic factor	VFC0272	0	0	0	0	1	0	0	1	1	Singleton

@@ -1,0 +1,18 @@
+Domain	Indicator	Unit	Commercial_mean	Free_range_mean	Effect_type	Effect_value	Pseudo_F	R2	Exact_two_sided_P	Complete_ordering	Pattern
+Taxonomic diversity	Species-level Shannon diversity	Shannon index	3.215205830848018	3.2060215280380078	Cliffs_delta	0.1111111111111111			1.0	Overlap	Commercial higher; farm-level overlap
+Taxonomic composition	Species-level Bray-Curtis composition	PERMANOVA			PERMANOVA_R2	0.17406139108707253	0.8429749582292382	0.17406139108707253	0.8		No clear production-system separation
+Taxonomic ecology	Comamonas relative abundance	relative abundance (%)	0.4104253333333333	7.172163666666666	Cliffs_delta	-1.0			0.1	FR_gt_Commercial	Free-range > commercial in all farms
+Nutritional functional potential	Strict plant-polysaccharide CAZyme potential	hits per 1,000 predicted proteins	1.3183417722540463	2.3904551862635888	Cliffs_delta	-0.7777777777777778			0.2	Overlap	Free-range higher; farm-level overlap
+Nutritional functional potential	Beta-mannan degradation potential	hits per 1,000 predicted proteins	0.15948264619529162	0.343211975177607	Cliffs_delta	-1.0			0.1	FR_gt_Commercial	Free-range > commercial in all farms
+Nutritional functional potential	Mixed-acid fermentation pathway	CPM	5580.076666666667	3744.4066666666668	Cliffs_delta	1.0			0.1	Commercial_gt_FR	Commercial > free-range in all farms
+Nutritional functional potential	Butyryl-CoA dehydrogenase (K00248)	CPM	33.81458017465131	102.99295239854628	Cliffs_delta	-1.0			0.1	FR_gt_Commercial	Free-range > commercial in all farms
+Resistome	Acquired ARG richness	richness	60.0	38.0	Cliffs_delta	0.5555555555555556			0.3	Overlap	Commercial higher; farm-level overlap
+Resistome	Total acquired ARG burden	normalized depth per million read pairs	281.75964266999995	81.55348488666668	Cliffs_delta	1.0			0.1	Commercial_gt_FR	Commercial > free-range in all farms
+Resistome	Aminoglycoside ARG burden	normalized depth per million read pairs	78.68845087	10.388450746666667	Cliffs_delta	1.0			0.1	Commercial_gt_FR	Commercial > free-range in all farms
+Resistome	Macrolide ARG burden	normalized depth per million read pairs	30.799771549999996	2.0448152233333334	Cliffs_delta	1.0			0.1	Commercial_gt_FR	Commercial > free-range in all farms
+Virulome	Virulence-associated gene richness	richness	70.33333333333333	72.66666666666667	Cliffs_delta	-0.3333333333333333			0.6	Overlap	Free-range higher; farm-level overlap
+Mobilome	Insertion-sequence density	copies per Mb	2.222595947634968	1.9439148870673721	Cliffs_delta	0.5555555555555556			0.3	Overlap	Commercial higher; farm-level overlap
+Mobilome	Plasmid-derived sequence density	sequences per Mb	5.240510523562668	5.2620771289917005	Cliffs_delta	-0.1111111111111111			1.0	Overlap	Free-range higher; farm-level overlap
+Mobilome	Provirus sequence burden	bp per Mb	1595.1457315906891	5925.793157480384	Cliffs_delta	-1.0			0.1	FR_gt_Commercial	Free-range > commercial in all farms
+ARG-MGE context	ARG hits on plasmid-derived contigs	proportion	0.3283337209001886	0.3789173789173789	Cliffs_delta	-0.3333333333333333			0.6	Overlap	Free-range higher; farm-level overlap
+ARG-MGE context	mph(A)-mrx plasmid-associated locus prevalence	proportion of farms	1.0	0.0	Cliffs_delta	1.0			0.1	Commercial_gt_FR	Commercial > free-range in all farms

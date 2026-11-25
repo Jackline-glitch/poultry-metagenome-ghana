@@ -1,0 +1,7 @@
+SampleID	ManagementSystem	Observed_species	Species_ge_0.01pct	Species_ge_0.1pct	Shannon	Simpson_1_D	Pielou_evenness	Dominant_genus	Dominant_genus_relative_abundance_percent	Dominant_species	Dominant_species_relative_abundance_percent
+GHJTC01A	Commercial_caged	748	567	199	5.268675222084917	0.9850179714414569	0.7961847328357214	Escherichia	4.527363	Escherichia coli	4.102759
+GHJTC02A	Commercial_caged	238	156	64	3.30101848768045	0.8949156030212491	0.6032264638448008	Oceanimonas	15.300874	Oceanimonas smirnovii	15.300874
+GHJTC03A	Commercial_caged	165	72	25	1.0759237827786876	0.34913843359512076	0.21071979485060152	Oceanimonas	50.463669	Oceanimonas smirnovii	50.463669
+GHJTF01A	Free-range	399	303	113	3.981404321850965	0.9309306959105778	0.6647904444037233	Geopseudomonas	9.722698	Geopseudomonas guangdongensis	9.722698
+GHJTF02A	Free-range	143	101	42	2.5381345604415926	0.8564666641298264	0.5114273666690768	Oceanimonas	18.007448	Oceanimonas smirnovii	17.818252
+GHJTF03A	Free-range	195	137	57	3.098525701821466	0.9155348963925204	0.5876210812096936	Bacteroides	23.428549	Bacteroides fragilis	10.872863

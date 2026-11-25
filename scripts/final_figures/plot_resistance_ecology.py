@@ -14,34 +14,34 @@ from matplotlib.lines import Line2D
 # PATHS
 # ============================================================
 
-PROJECT = Path(os.environ.get("POULTRY_PROJECT", "/data/poultry_metagenome"))
+PROJECT = Path(os.environ.get("POULTRY_PROJECT", str(Path(__file__).resolve().parents[2])))
 
 MATRIX_FILE = (
     PROJECT /
-    "results/final_thesis/source_data/resistance_ecology/"
+    "source_data/resistance_ecology/"
     "resistance_ecology_six_farm_matrix.tsv"
 )
 
 GROUP_FILE = (
     PROJECT /
-    "results/final_thesis/source_data/resistance_ecology/"
+    "source_data/resistance_ecology/"
     "resistance_ecology_group_comparison.tsv"
 )
 
 MPHA_FILE = (
     PROJECT /
-    "results/final_thesis/source_data/resistance_ecology/"
+    "source_data/resistance_ecology/"
     "mphA_locus_integrated_status.tsv"
 )
 
 OUTDIR = (
     PROJECT /
-    "results/final_thesis/figures"
+    "results/figures"
 )
 
 SOURCE_DIR = (
     PROJECT /
-    "results/final_thesis/source_data/resistance_ecology"
+    "source_data/resistance_ecology"
 )
 
 OUTDIR.mkdir(

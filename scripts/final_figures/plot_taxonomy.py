@@ -16,36 +16,36 @@ from matplotlib.patches import Polygon
 # PATHS
 # ============================================================
 
-PROJECT = Path(os.environ.get("POULTRY_PROJECT", "/data/poultry_metagenome"))
+PROJECT = Path(os.environ.get("POULTRY_PROJECT", str(Path(__file__).resolve().parents[2])))
 
 GENUS_FILE = (
     PROJECT /
-    "results/taxonomy/metaphlan/rank_tables/metaphlan_genus.tsv"
+    "source_data/taxonomy/metaphlan_genus.tsv"
 )
 
 ALPHA_FILE = (
     PROJECT /
-    "results/taxonomy/metaphlan/diversity/alpha_diversity_species.tsv"
+    "source_data/taxonomy/alpha_diversity_species.tsv"
 )
 
 PCOA_FILE = (
     PROJECT /
-    "results/taxonomy/metaphlan/diversity/bray_curtis_pcoa_species.tsv"
+    "source_data/taxonomy/bray_curtis_pcoa_species.tsv"
 )
 
 PERMANOVA_FILE = (
     PROJECT /
-    "results/taxonomy/metaphlan/diversity/exact_permanova_species.tsv"
+    "source_data/taxonomy/exact_permanova_species.tsv"
 )
 
 OUTDIR = (
     PROJECT /
-    "results/final_thesis/figures"
+    "results/figures"
 )
 
 SOURCEDIR = (
     PROJECT /
-    "results/final_thesis/source_data/taxonomy"
+    "source_data/taxonomy"
 )
 
 OUTDIR.mkdir(

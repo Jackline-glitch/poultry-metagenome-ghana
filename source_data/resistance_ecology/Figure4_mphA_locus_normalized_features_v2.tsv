@@ -1,0 +1,22 @@
+Sample	Contig	Feature	Name	ORF_ID	Original_start	Original_end	Original_strand	Display_orientation	Relative_start_from_mphA	Relative_end_from_mphA	Display_strand
+GHJTC01A	k119_147060	CDS	mphA	k119_147060_1	188	1093	+	forward	0	905	+
+GHJTC01A	k119_147060	ARG_ResFinder	mph(A)_2		188	1109	+	forward	0	921	+
+GHJTC01A	k119_147060	CDS	Mrx	k119_147060_2	1090	2328	+	forward	902	2140	+
+GHJTC01A	k119_147060	CDS	k119_147060_3	k119_147060_3	2328	2912	+	forward	2140	2724	+
+GHJTC01A	k119_147060	Insertion_sequence	IS6:IS6_292		3350	4231	-	forward	3162	4043	-
+GHJTC01A	k119_147060	CDS	k119_147060_4	k119_147060_4	3405	4169	-	forward	3217	3981	-
+GHJTC02A	k119_26443	CDS	k119_26443_1	k119_26443_1	558	1142	-	reverse-complemented	2140	2724	+
+GHJTC02A	k119_26443	CDS	Mrx	k119_26443_2	1142	2380	-	reverse-complemented	902	2140	+
+GHJTC02A	k119_26443	ARG_ResFinder	mph(A)_2		2361	3282	-	reverse-complemented	0	921	+
+GHJTC02A	k119_26443	CDS	mphA	k119_26443_3	2377	3282	-	reverse-complemented	0	905	+
+GHJTC03A	k119_46536	CDS	k119_46536_1	k119_46536_1	406	1131	+	reverse-complemented	5072	5797	-
+GHJTC03A	k119_46536	CDS	k119_46536_2	k119_46536_2	1183	1329	-	reverse-complemented	4874	5020	+
+GHJTC03A	k119_46536	CDS	k119_46536_3	k119_46536_3	1364	1993	-	reverse-complemented	4210	4839	+
+GHJTC03A	k119_46536	Insertion_sequence	IS6:IS6_292		2160	3041	+	reverse-complemented	3162	4043	-
+GHJTC03A	k119_46536	CDS	k119_46536_4	k119_46536_4	2222	2986	+	reverse-complemented	3217	3981	-
+GHJTC03A	k119_46536	CDS	k119_46536_5	k119_46536_5	3479	4063	-	reverse-complemented	2140	2724	+
+GHJTC03A	k119_46536	CDS	Mrx	k119_46536_6	4063	5301	-	reverse-complemented	902	2140	+
+GHJTC03A	k119_46536	ARG_ResFinder	mph(A)_2		5282	6203	-	reverse-complemented	0	921	+
+GHJTC03A	k119_46536	CDS	mphA	k119_46536_7	5298	6203	-	reverse-complemented	0	905	+
+GHJTC03A	k119_46536	Insertion_sequence	IS6:IS6_292		6273	7092	-	reverse-complemented	-889	-70	+
+GHJTC03A	k119_46536	CDS	k119_46536_8	k119_46536_8	6325	7029	-	reverse-complemented	-826	-122	+

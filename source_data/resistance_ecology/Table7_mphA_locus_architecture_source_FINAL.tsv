@@ -1,0 +1,4 @@
+Sample	Contig	Contig_length_bp	mphA_CDS_coordinates	mphA_ResFinder_coordinates	mphA_ResFinder_coverage_percent	mphA_ResFinder_identity_percent	Mrx_coordinates	mphR_A_candidate_ORF	mphR_A_candidate_coordinates	mphR_A_candidate_length_aa	Complete_IS6_count	Complete_IS6_coordinates	geNomad_plasmid_derived_contig	Focal_mphA_Mrx_plasmid_locus
+GHJTC01A	k119_147060	4349	188-1093 (+)	188-1109 (+)	100.0	99.67	1090-2328 (+)	k119_147060_3	2328-2912 (+)	195	1	3350-4231 (-)	Yes	Yes
+GHJTC02A	k119_26443	3469	2377-3282 (-)	2361-3282 (-)	100.0	99.67	1142-2380 (-)	k119_26443_1	558-1142 (-)	195	0	None detected	Yes	Yes
+GHJTC03A	k119_46536	7466	5298-6203 (-)	5282-6203 (-)	100.0	99.67	4063-5301 (-)	k119_46536_5	3479-4063 (-)	195	2	2160-3041 (+); 6273-7092 (-)	Yes	Yes

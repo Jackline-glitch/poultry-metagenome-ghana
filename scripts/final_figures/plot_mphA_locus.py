@@ -16,40 +16,28 @@ from matplotlib.lines import Line2D
 # PATHS
 # ============================================================
 
-PROJECT = Path(os.environ.get("POULTRY_PROJECT", "/data/poultry_metagenome"))
+PROJECT = Path(os.environ.get("POULTRY_PROJECT", str(Path(__file__).resolve().parents[2])))
 
-FEATURE_FILE = (
-    PROJECT /
-    "results/mobilome/mphA_context/"
-    "mphA_three_farm_feature_map.tsv"
-)
+FEATURE_FILE = PROJECT / "source_data/resistance_ecology/mphA_three_farm_feature_map.tsv"
 
-BLAST_FILE = (
-    PROJECT /
-    "results/mobilome/mphA_context/"
-    "mphA_pairwise_blast.tsv"
-)
+BLAST_FILE = PROJECT / "source_data/resistance_ecology/mphA_pairwise_blast.tsv"
 
-MPHR_FILE = (
-    PROJECT /
-    "results/mobilome/mphA_context/mphR_check/"
-    "candidate_pairwise.tsv"
-)
+MPHR_FILE = PROJECT / "source_data/resistance_ecology/candidate_pairwise.tsv"
 
 STATUS_FILE = (
     PROJECT /
-    "results/final_thesis/source_data/resistance_ecology/"
+    "source_data/resistance_ecology/"
     "mphA_locus_integrated_status.tsv"
 )
 
 OUTDIR = (
     PROJECT /
-    "results/final_thesis/figures"
+    "results/figures"
 )
 
 SOURCEDIR = (
     PROJECT /
-    "results/final_thesis/source_data/resistance_ecology"
+    "source_data/resistance_ecology"
 )
 
 OUTDIR.mkdir(

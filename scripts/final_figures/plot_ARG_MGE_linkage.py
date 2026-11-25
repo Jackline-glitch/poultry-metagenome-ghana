@@ -18,52 +18,28 @@ from matplotlib.patches import Rectangle
 # PATHS
 # ============================================================
 
-PROJECT = Path(os.environ.get("POULTRY_PROJECT", "/data/poultry_metagenome"))
+PROJECT = Path(os.environ.get("POULTRY_PROJECT", str(Path(__file__).resolve().parents[2])))
 
-ARG_EFFECT_FILE = (
-    PROJECT /
-    "results/resistome/analysis/"
-    "KMA_ResFinder_ARG_abundance_effects.tsv"
-)
+ARG_EFFECT_FILE = PROJECT / "source_data/resistance_ecology/KMA_ResFinder_ARG_abundance_effects.tsv"
 
-ARG_DEPTH_FILE = (
-    PROJECT /
-    "results/resistome/analysis/"
-    "KMA_ResFinder_depth_per_million_pairs.tsv"
-)
+ARG_DEPTH_FILE = PROJECT / "source_data/resistance_ecology/KMA_ResFinder_depth_per_million_pairs.tsv"
 
-PLASMID_FILE = (
-    PROJECT /
-    "results/mobilome/analysis/"
-    "ResFinder_geNomad_plasmid_context.tsv"
-)
+PLASMID_FILE = PROJECT / "source_data/resistance_ecology/ResFinder_geNomad_plasmid_context.tsv"
 
-IS_FILE = (
-    PROJECT /
-    "results/mobilome/analysis/"
-    "ResFinder_ISEScan_same_contig.tsv"
-)
+IS_FILE = PROJECT / "source_data/resistance_ecology/ResFinder_ISEScan_same_contig.tsv"
 
-INTEGRON_FILE = (
-    PROJECT /
-    "results/mobilome/analysis/"
-    "ResFinder_IntegronFinder_context.tsv"
-)
+INTEGRON_FILE = PROJECT / "source_data/resistance_ecology/ResFinder_IntegronFinder_context.tsv"
 
-REPLICON_FILE = (
-    PROJECT /
-    "results/mobilome/analysis/"
-    "PlasmidFinder_ResFinder_same_contig.tsv"
-)
+REPLICON_FILE = PROJECT / "source_data/resistance_ecology/PlasmidFinder_ResFinder_same_contig.tsv"
 
 OUTDIR = (
     PROJECT /
-    "results/final_thesis/figures"
+    "results/figures"
 )
 
 SOURCE_DIR = (
     PROJECT /
-    "results/final_thesis/source_data/resistance_ecology"
+    "source_data/resistance_ecology"
 )
 
 OUTDIR.mkdir(

@@ -17,34 +17,30 @@ from matplotlib.patches import Polygon
 # PATHS
 # ============================================================
 
-PROJECT = Path(os.environ.get("POULTRY_PROJECT", "/data/poultry_metagenome"))
+PROJECT = Path(os.environ.get("POULTRY_PROJECT", str(Path(__file__).resolve().parents[2])))
 
-HUMANN_PATHWAYS = (
-    PROJECT /
-    "results/functional/humann/analysis_ready/pathways/"
-    "pathabundance_metacyc_characterized_cpm.tsv"
-)
+HUMANN_PATHWAYS = PROJECT / "source_data/nutritional_ecology/pathabundance_metacyc_characterized_cpm.tsv"
 
 NUTRITION_MATRIX = (
     PROJECT /
-    "results/final_thesis/source_data/nutritional_ecology/"
+    "source_data/nutritional_ecology/"
     "nutritional_ecology_six_farm_matrix.tsv"
 )
 
 GROUP_COMPARISON = (
     PROJECT /
-    "results/final_thesis/source_data/nutritional_ecology/"
+    "source_data/nutritional_ecology/"
     "nutritional_ecology_group_comparison.tsv"
 )
 
 OUTDIR = (
     PROJECT /
-    "results/final_thesis/figures"
+    "results/figures"
 )
 
 SOURCEDIR = (
     PROJECT /
-    "results/final_thesis/source_data/nutritional_ecology"
+    "source_data/nutritional_ecology"
 )
 
 OUTDIR.mkdir(

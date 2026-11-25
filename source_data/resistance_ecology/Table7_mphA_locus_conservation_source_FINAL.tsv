@@ -1,0 +1,5 @@
+Comparison	Molecule	Alignment_length	Identity_percent	Interpretation
+GHJTC01A-GHJTC02A	Nucleotide	3469	100.0	Longest exact shared locus segment
+GHJTC02A-GHJTC03A	Nucleotide	3469	100.0	Longest exact shared locus segment
+GHJTC01A-GHJTC03A	Nucleotide	4349	100.0	Longest exact shared locus segment
+mphR(A) candidate proteins across C1-C3	Protein	195_aa	100.0	Candidate proteins identical across all three commercial farms
