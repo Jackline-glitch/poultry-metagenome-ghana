@@ -1,0 +1,185 @@
+Evidence type	Sample	Production system	ARG	Contig	ARG coordinates	ARG coverage (%)	ARG identity (%)	MGE / structure	MGE details	MGE coordinates	Relationship	Distance (bp)
+Complete IS same contig	GHJTC01A	Commercial caged	mph(A)_2	k119_147060	188-1109	100.0	99.67	IS6	IS6_292	3350-4231	ARG and complete IS on same assembled contig	2241
+Complete IS same contig	GHJTC01A	Commercial caged	tet(Q)_1	k119_34863	1569-3494	100.0	90.55	IS982	IS982_267|IS982||protein:plasmid:24018	220-1249	ARG and complete IS on same assembled contig	320
+Complete IS same contig	GHJTC01A	Commercial caged	qnrS1_1	k119_412653	4435-5091	100.0	100.0	IS3	IS3_255	2566-3435	ARG and complete IS on same assembled contig	1000
+IntegronFinder structure	GHJTC01A	Commercial caged	ant(3'')-Ia_1	k119_387083	1273-2075			integron_01	CALIN; attC=3; intI=0	134-2135	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC01A	Commercial caged	dfrA1_8	k119_387083	134-607			integron_01	CALIN; attC=3; intI=0	134-2135	ARG fully within IntegronFinder structure	0
+PlasmidFinder marker same contig	GHJTC01A	Commercial caged	qnrB19_1	k119_311718	304-948	100.0	100.0	Col(pHAD28)_1	replicon coverage=100.0%; identity=100.0%	1474-1604	ARG and PlasmidFinder marker on same assembled contig	913.0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	mph(A)_2	k119_147060	188-1109	100.00	99.67	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	erm(G)_1	k119_166043	1639-2373	100.00	99.86	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	aph(3')-Ia_3	k119_193293	2191-3006	100.00	99.39	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	tet(A)_6	k119_231669	981-2227	97.80	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	dfrA14_5	k119_387109	124-606	100.00	99.59	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	qnrS1_1	k119_412653	4435-5091	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	tet(L)_2	k119_443591	7-1383	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	sul2_2	k119_532744	2182-2997	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC01A	Commercial caged	tet(L)_1	k119_96351	3548-4930	100.00	99.71	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+Complete IS same contig	GHJTC02A	Commercial caged	aph(3')-III_1	k119_117611	2917-3711	100.0	100.0	IS5	IS5_200	1635-2891	ARG and complete IS on same assembled contig	26
+Complete IS same contig	GHJTC02A	Commercial caged	aph(3')-III_1	k119_117611	2917-3711	100.0	100.0	IS21	IS21_159	6138-8506	ARG and complete IS on same assembled contig	2427
+Complete IS same contig	GHJTC02A	Commercial caged	erm(Q)_1	k119_145199	1886-2659	100.0	100.0	IS91	IS91_83	3585-5613	ARG and complete IS on same assembled contig	926
+Complete IS same contig	GHJTC02A	Commercial caged	blaOXA-347_1	k119_197977	2653-3477	100.0	100.0	IS91	IS91_83	1-2367	ARG and complete IS on same assembled contig	286
+Complete IS same contig	GHJTC02A	Commercial caged	aph(3'')-Ib_5	k119_283277	148-951	100.0	100.0	IS4	IS4_107	4156-5546	ARG and complete IS on same assembled contig	3205
+Complete IS same contig	GHJTC02A	Commercial caged	aph(6)-Id_1	k119_283277	951-1787	100.0	100.0	IS4	IS4_107	4156-5546	ARG and complete IS on same assembled contig	2369
+Complete IS same contig	GHJTC02A	Commercial caged	tet(Y)_1	k119_283277	2237-3412	100.0	100.0	IS4	IS4_107	4156-5546	ARG and complete IS on same assembled contig	744
+Complete IS same contig	GHJTC02A	Commercial caged	mph(B)_1	k119_343485	2929-3837	100.0	100.0	IS91	IS91_50	907-3376	ARG and complete IS on same assembled contig	0
+Complete IS same contig	GHJTC02A	Commercial caged	tet(36)_1	k119_3520	3047-4957	99.38	90.89	IS30	IS30_173	1667-2881	ARG and complete IS on same assembled contig	166
+Complete IS same contig	GHJTC02A	Commercial caged	FloR_4	k119_63082	1064-2278	100.0	99.92	IS91	IS91_50	2231-4391	ARG and complete IS on same assembled contig	0
+IntegronFinder structure	GHJTC02A	Commercial caged	ant(2'')-Ia_1	k119_103770	191-724			integron_01	CALIN; attC=2; intI=0	137-1257	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	dfrA1_8	k119_103770	784-1257			integron_01	CALIN; attC=2; intI=0	137-1257	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	catB3_2	k119_105521	2067-2699			integron_01	CALIN; attC=4; intI=0	3-2753	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	dfrA17_1	k119_105521	135-608			integron_01	CALIN; attC=4; intI=0	3-2753	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	CmlA7_1	k119_127995	3635-4948			integron_01	CALIN; attC=3; intI=0	1427-4894	ARG overlaps IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	ant(3'')-Ia_1	k119_127995	2751-3552			integron_01	CALIN; attC=3; intI=0	1427-4894	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	sul3_2	k119_127995	278-1069			integron_01	CALIN; attC=3; intI=0	1427-4894	ARG on same contig but outside IntegronFinder structure	358
+IntegronFinder structure	GHJTC02A	Commercial caged	dfrA15_2	k119_131173	22-495			integron_01	CALIN; attC=2; intI=0	22-1544	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	blaCARB-2_1	k119_140636	186-1052			integron_01	CALIN; attC=5; intI=0	93-4142	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	aadA2_1	k119_161728	198-999			integron_01	CALIN; attC=5; intI=0	137-3233	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	aac(6')-IIa_1	k119_241068	678-1232			integron_01	CALIN; attC=2; intI=0	2-1286	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	dfrA6_2	k119_59869	1035-1508			integron_01	CALIN; attC=3; intI=0	220-3533	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	qnrVC1_1	k119_59869	220-876			integron_01	CALIN; attC=3; intI=0	220-3533	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	ARR-3_4	k119_65170	1346-1888			integron_01	complete; attC=3; intI=1	253-3026	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC02A	Commercial caged	dfrA5_1	k119_65170	2022-2495			integron_01	complete; attC=3; intI=1	253-3026	ARG fully within IntegronFinder structure	0
+PlasmidFinder marker same contig	GHJTC02A	Commercial caged	qnrD1_1	k119_223043	287-931	100.0	100.0	Col3M_1	replicon coverage=100.0%; identity=98.09%	1025-1181	ARG and PlasmidFinder marker on same assembled contig	494.0
+PlasmidFinder marker same contig	GHJTC02A	Commercial caged	aadD_1	k119_266013	768-1538	100.0	99.74	rep22_1b_repB(pAMalpha1)	replicon coverage=86.87%; identity=100.0%	1698-2570	ARG and PlasmidFinder marker on same assembled contig	981.0
+PlasmidFinder marker same contig	GHJTC02A	Commercial caged	bleO_1	k119_266013	147-545	100.0	100.0	rep22_1b_repB(pAMalpha1)	replicon coverage=86.87%; identity=100.0%	1698-2570	ARG and PlasmidFinder marker on same assembled contig	1788.0
+PlasmidFinder marker same contig	GHJTC02A	Commercial caged	erm(T)_2	k119_352263	2734-3327	80.82	97.47	repUS12_3_rep(pMSA16)	replicon coverage=100.0%; identity=100.0%	1673-2656	ARG and PlasmidFinder marker on same assembled contig	866.0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	CmlA7_1	k119_127995	3635-4948	100.00	99.85	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	ant(3'')-Ia_1	k119_127995	2751-3552	82.51	99.75	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	sul3_2	k119_127995	278-1069	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	erm(Q)_1	k119_145199	1886-2659	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tet(G)_2	k119_146674	3126-4301	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tet(C)_3	k119_165253	1639-2829	100.00	99.83	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tetA(P)_1	k119_19719	98-1360	100.00	92.08	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	dfrG_1	k119_199973	2549-3046	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	mph(F)_1	k119_202606	2350-3249	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tet(39)_2	k119_229592	792-1979	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tet(Q)_1	k119_233065	32186-34111	100.00	90.55	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	mph(A)_2	k119_26443	2361-3282	100.00	99.67	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	aadD_1	k119_266013	768-1538	100.00	99.74	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	bleO_1	k119_266013	147-545	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	aph(3'')-Ib_5	k119_283277	148-951	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	aph(6)-Id_1	k119_283277	951-1787	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tet(Y)_1	k119_283277	2237-3412	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	mph(E)_1	k119_299512	2541-3425	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	msr(E)_1	k119_299512	3481-4956	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	lnu(B)_2	k119_321377	3651-4454	100.00	99.88	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	lsa(E)_1	k119_321377	4508-5992	100.00	99.93	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	cmx_1	k119_332544	347-1522	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tmexC3_1	k119_335931	1987-3150	100.00	99.74	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	mph(B)_1	k119_343485	2929-3837	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	erm(T)_2	k119_352263	2734-3327	80.82	97.47	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	blaOXA-85_1	k119_372281	1392-2177	100.00	99.36	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tet(45)_1	k119_49272	520-1896	100.00	92.23	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	FloR_4	k119_63082	1064-2278	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	tet(A)_6	k119_63650	707-1953	97.80	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	ARR-3_4	k119_65170	1346-1888	100.00	99.45	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC02A	Commercial caged	dfrA5_1	k119_65170	2022-2495	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+Complete IS same contig	GHJTC03A	Commercial caged	qnrS1_1	k119_13678	5453-6109	100.0	100.0	IS3	IS3_255	3584-4453	ARG and complete IS on same assembled contig	1000
+Complete IS same contig	GHJTC03A	Commercial caged	mph(A)_2	k119_46536	5282-6203	100.0	99.67	IS6	IS6_292	2160-3041	ARG and complete IS on same assembled contig	2241
+Complete IS same contig	GHJTC03A	Commercial caged	mph(A)_2	k119_46536	5282-6203	100.0	99.67	IS6	IS6_292	6273-7092	ARG and complete IS on same assembled contig	70
+IntegronFinder structure	GHJTC03A	Commercial caged	CmlA7_1	k119_102593	2241-3554			integron_01	CALIN; attC=3; intI=0	1507-4498	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	ant(2'')-Ia_1	k119_102593	1507-2040			integron_01	CALIN; attC=3; intI=0	1507-4498	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	ant(3'')-Ia_1	k119_102593	3637-4438			integron_01	CALIN; attC=3; intI=0	1507-4498	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	aph(3'')-Ib_5	k119_102593	148-951			integron_01	CALIN; attC=3; intI=0	1507-4498	ARG on same contig but outside IntegronFinder structure	556
+IntegronFinder structure	GHJTC03A	Commercial caged	dfrA1_8	k119_102593	974-1447			integron_01	CALIN; attC=3; intI=0	1507-4498	ARG on same contig but outside IntegronFinder structure	60
+IntegronFinder structure	GHJTC03A	Commercial caged	blaCARB-2_1	k119_108736	807-1673			integron_01	CALIN; attC=2; intI=0	144-1787	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	sul3_2	k119_121364	1731-2522			integron_01	CALIN; attC=2; intI=0	61-1373	ARG on same contig but outside IntegronFinder structure	358
+IntegronFinder structure	GHJTC03A	Commercial caged	aadA2_1	k119_13145	708-1509			integron_01	complete; attC=3; intI=1	100-4283	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	ARR-3_4	k119_137044	63-605			integron_01	CALIN; attC=3; intI=0	3-1293	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	dfrA5_1	k119_137044	739-1212			integron_01	CALIN; attC=3; intI=0	3-1293	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	aadA24_1	k119_158217	1758-2537			integron_01	CALIN; attC=7; intI=0	731-6152	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	blaCARB-4_1	k119_158217	2661-3527			integron_01	CALIN; attC=7; intI=0	731-6152	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	dfrA15_2	k119_158217	1171-1644			integron_01	CALIN; attC=7; intI=0	731-6152	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTC03A	Commercial caged	fosF_1	k119_80741	109-507			integron_01	CALIN; attC=6; intI=0	15-3693	ARG fully within IntegronFinder structure	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	CmlA7_1	k119_102593	2241-3554	100.00	99.77	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	ant(2'')-Ia_1	k119_102593	1507-2040	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	ant(3'')-Ia_1	k119_102593	3637-4438	82.51	99.88	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	aph(3'')-Ib_5	k119_102593	148-951	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	dfrA1_8	k119_102593	974-1447	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	tet(40)_1	k119_112526	2142-3362	100.00	99.75	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	FloR_4	k119_113565	327-1541	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	sul3_2	k119_121364	1731-2522	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	erm(F)_3	k119_128552	1619-2419	100.00	99.62	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	tet(X)_2	k119_128552	243-1409	100.00	99.57	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	dfrA14_5	k119_130350	127-609	100.00	99.59	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	aadA2_1	k119_13145	708-1509	97.92	99.88	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	qnrS1_1	k119_13678	5453-6109	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	tet(L)_1	k119_152506	1-1304	94.29	99.77	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	CmlA9_1	k119_35403	783-1997	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	mph(A)_2	k119_46536	5282-6203	100.00	99.67	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	fosF_1	k119_80741	109-507	100.00	95.49	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	tet(39)_2	k119_80936	996-2183	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	tet(G)_2	k119_91359	3125-4300	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	aph(6)-Id_1	k119_99319	4103-4937	99.76	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTC03A	Commercial caged	tet(A)_6	k119_99319	1596-2842	97.80	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+Complete IS same contig	GHJTF01A	Free-range	CmlA9_1	k119_167572	966-2180	100.0	99.92	IS91	IS91_50	4826-6899	ARG and complete IS on same assembled contig	2646
+Complete IS same contig	GHJTF01A	Free-range	tet(G)_2	k119_167572	3117-4292	100.0	100.0	IS91	IS91_50	4826-6899	ARG and complete IS on same assembled contig	534
+Complete IS same contig	GHJTF01A	Free-range	FloR_4	k119_350525	7435-8649	100.0	100.0	IS91	IS91_50	5532-7200	ARG and complete IS on same assembled contig	235
+Complete IS same contig	GHJTF01A	Free-range	sul2_2	k119_350525	466-1281	100.0	100.0	IS91	IS91_50	5532-7200	ARG and complete IS on same assembled contig	4251
+Complete IS same contig	GHJTF01A	Free-range	erm(F)_3	k119_409114	1652-2452	100.0	99.88	IS5	IS5_197	685-1564	ARG and complete IS on same assembled contig	88
+Complete IS same contig	GHJTF01A	Free-range	aph(3'')-Ib_2	k119_52422	789-1591	99.88	100.0	IS3	IS3_176	1237-2212	ARG and complete IS on same assembled contig	0
+Complete IS same contig	GHJTF01A	Free-range	aph(6)-Id_1	k119_52422	1-789	94.27	100.0	IS3	IS3_176	1237-2212	ARG and complete IS on same assembled contig	448
+IntegronFinder structure	GHJTF01A	Free-range	dfrA1_8	k119_358170	425-898			integron_01	CALIN; attC=2; intI=0	161-982	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTF01A	Free-range	ant(2'')-Ia_6	k119_377218	1859-2392			integron_01	CALIN; attC=3; intI=0	446-3032	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTF01A	Free-range	blaOXA-101_1	k119_377218	1042-1842			integron_01	CALIN; attC=3; intI=0	446-3032	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTF01A	Free-range	dfrA15_2	k119_377218	2461-2934			integron_01	CALIN; attC=3; intI=0	446-3032	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTF01A	Free-range	dfrA22_1	k119_377218	446-943			integron_01	CALIN; attC=3; intI=0	446-3032	ARG fully within IntegronFinder structure	0
+PlasmidFinder marker same contig	GHJTF01A	Free-range	qnrD1_1	k119_419710	708-1352	100.0	100.0	Col3M_1	replicon coverage=100.0%; identity=98.09%	458-614	ARG and PlasmidFinder marker on same assembled contig	494.0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	CmlA9_1	k119_167572	966-2180	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	tet(G)_2	k119_167572	3117-4292	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	tet(A)_6	k119_204423	1156-2402	97.80	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	FloR_4	k119_350525	7435-8649	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	sul2_2	k119_350525	466-1281	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	ant(2'')-Ia_6	k119_377218	1859-2392	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	blaOXA-101_1	k119_377218	1042-1842	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	dfrA15_2	k119_377218	2461-2934	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	dfrA22_1	k119_377218	446-943	100.00	99.80	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF01A	Free-range	tet(W)_5	k119_86985	916-2835	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+Complete IS same contig	GHJTF02A	Free-range	qnrS1_1	k119_231790	5499-6155	100.0	100.0	IS3	IS3_255	3630-4499	ARG and complete IS on same assembled contig	1000
+Complete IS same contig	GHJTF02A	Free-range	tet(L)_2	k119_68859	2103-3445	97.53	99.93	IS6	IS6_292	554-2023	ARG and complete IS on same assembled contig	80
+IntegronFinder structure	GHJTF02A	Free-range	CmlA7_1	k119_188791	1258-2571			integron_01	complete; attC=2; intI=1	111-3873	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTF02A	Free-range	blaCARB-4_1	k119_188791	240-1106			integron_01	complete; attC=2; intI=1	111-3873	ARG fully within IntegronFinder structure	0
+PlasmidFinder marker same contig	GHJTF02A	Free-range	qnrB19_1	k119_111392	740-1384	100.0	100.0	Col(pHAD28)_1	replicon coverage=100.0%; identity=100.0%	1910-2040	ARG and PlasmidFinder marker on same assembled contig	913.0
+PlasmidFinder marker same contig	GHJTF02A	Free-range	tet(L)_2	k119_68859	2103-3445	97.53	99.93	rep22_1a_repB(pUB110)	replicon coverage=87.29%; identity=100.0%	1351-1968	ARG and PlasmidFinder marker on same assembled contig	1114.5
+geNomad plasmid-derived contig	GHJTF02A	Free-range	qnrB19_1	k119_111392	740-1384	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	FloR_4	k119_116478	1327-2541	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	tet(B)_1	k119_133510	1-1032	85.57	99.90	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	lnu(B)_2	k119_134036	473-1276	100.00	99.75	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	lsa(E)_1	k119_134036	1330-2814	100.00	99.93	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	qnrD1_1	k119_146493	121-765	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	tet(A)_6	k119_174178	930-2176	97.80	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	tet(W)_5	k119_177778	662-2581	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	qnrS1_1	k119_231790	5499-6155	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	sul1_5	k119_34463	426-1292	100.00	99.89	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	aph(3'')-Ib_5	k119_52113	3435-4238	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	aph(6)-Id_1	k119_52113	4238-5074	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	tet(L)_2	k119_68859	2103-3445	97.53	99.93	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF02A	Free-range	tet(39)_2	k119_77848	1877-3064	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+Complete IS same contig	GHJTF03A	Free-range	tet(G)_1	k119_210079	1069-2244	100.0	94.73	IS6	IS6_303	2309-3166	ARG and complete IS on same assembled contig	65
+Complete IS same contig	GHJTF03A	Free-range	nimA_1	k119_241473	4966-5498	100.0	99.25	IS5	IS5_200	5541-6809	ARG and complete IS on same assembled contig	43
+Complete IS same contig	GHJTF03A	Free-range	sul1_5	k119_31468	1975-2841	100.0	99.89	IS6	IS6_292	153-1032	ARG and complete IS on same assembled contig	943
+Complete IS same contig	GHJTF03A	Free-range	FloR_4	k119_82841	388-1602	100.0	100.0	IS91	IS91_50	1837-3505	ARG and complete IS on same assembled contig	235
+Complete IS same contig	GHJTF03A	Free-range	sul2_2	k119_82841	4105-4920	100.0	100.0	IS91	IS91_50	1837-3505	ARG and complete IS on same assembled contig	600
+IntegronFinder structure	GHJTF03A	Free-range	CmlA7_1	k119_37298	1687-3000			integron_01	CALIN; attC=4; intI=0	137-3945	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTF03A	Free-range	ant(3'')-Ia_1	k119_37298	3083-3884			integron_01	CALIN; attC=4; intI=0	137-3945	ARG fully within IntegronFinder structure	0
+IntegronFinder structure	GHJTF03A	Free-range	dfrA15_2	k119_37298	137-610			integron_01	CALIN; attC=4; intI=0	137-3945	ARG fully within IntegronFinder structure	0
+PlasmidFinder marker same contig	GHJTF03A	Free-range	qnrB19_1	k119_241490	197-841	100.0	100.0	Col(pHAD28)_1	replicon coverage=100.0%; identity=100.0%	1367-1497	ARG and PlasmidFinder marker on same assembled contig	913.0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	tet(A)_6	k119_10828	981-2227	97.80	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	tet(Q)_1	k119_113205	26-1951	100.00	99.84	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	blaTEM-116_1	k119_114473	758-1618	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	CmlA9_1	k119_125157	5247-6461	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	tet(G)_2	k119_125157	3135-4310	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	aph(3'')-Ib_2	k119_154234	1236-2038	99.88	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	aph(6)-Id_1	k119_154234	400-1236	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	mph(E)_1	k119_16843	11966-12850	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	msr(E)_1	k119_16843	10435-11910	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	tet(B)_2	k119_200715	1-1053	87.31	99.91	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	tet(G)_1	k119_210079	1069-2244	100.00	94.73	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	tetA(P)_1	k119_213270	7309-8571	100.00	92.48	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	mef(C)_1	k119_233126	1477-2700	100.00	99.92	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	mph(G)_1	k119_233126	588-1472	100.00	99.77	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	nimA_1	k119_241473	4966-5498	100.00	99.25	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	qnrB19_1	k119_241490	197-841	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	sul1_5	k119_31468	1975-2841	100.00	99.89	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	FloR_4	k119_82841	388-1602	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0
+geNomad plasmid-derived contig	GHJTF03A	Free-range	sul2_2	k119_82841	4105-4920	100.00	100.00	geNomad plasmid classification			ARG located on plasmid-classified contig	0

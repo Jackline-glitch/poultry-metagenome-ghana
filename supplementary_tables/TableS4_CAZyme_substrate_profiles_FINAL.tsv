@@ -1,0 +1,10 @@
+CAZyme substrate category	GHJTC01A	GHJTC02A	GHJTC03A	GHJTF01A	GHJTF02A	GHJTF03A	Commercial mean	Free-range mean	Cliff's delta	Exact P	Farm-level ordering
+Plant-polysaccharide CAZyme composite (high-confidence)	2.030	2.936	0.536	2.882	2.980	3.344	1.834	3.069	-0.78	0.20	Overlap
+Plant-polysaccharide CAZyme composite (strict three-tool)	1.340	2.250	0.366	2.155	2.328	2.688	1.318	2.390	-0.78	0.20	Overlap
+β-mannan degradation potential	0.134	0.292	0.052	0.311	0.301	0.418	0.159	0.343	-1.00	0.10	Free-range > commercial
+Cellulose degradation potential	0.023	0.110	0.033	0.207	0.148	0.116	0.055	0.157	-1.00	0.10	Free-range > commercial
+Xyloglucan degradation potential	0.252	0.229	0.026	0.257	0.292	0.350	0.169	0.300	-1.00	0.10	Free-range > commercial
+Pectin degradation potential	0.375	0.714	0.046	0.630	0.722	0.738	0.378	0.697	-0.78	0.20	Overlap
+Xylan degradation potential	0.518	0.800	0.118	0.763	0.634	0.757	0.478	0.718	-0.33	0.40	Overlap
+Host-glycan degradation potential	2.336	1.894	0.601	1.427	1.703	2.729	1.610	1.953	-0.11	0.70	Overlap
+α-glucan degradation potential	1.246	1.026	0.536	0.986	0.861	0.828	0.936	0.891	+0.33	0.90	Overlap

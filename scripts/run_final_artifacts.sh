@@ -29,6 +29,7 @@ for script in \
     build_table7_mphA_locus.py \
     build_supplementary_taxonomy_tables.py \
     build_tableS2_metacyc_pathway_comparison.py \
+    build_tableS3_metacyc_taxa.py \
     build_tableS4_cazyme_substrate_profiles.py \
     build_tableS5_resistome.py \
     build_tableS6_virulome.py \

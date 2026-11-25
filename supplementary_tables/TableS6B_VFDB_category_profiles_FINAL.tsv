@@ -1,0 +1,9 @@
+Virulence category	GHJTC01A	GHJTC02A	GHJTC03A	GHJTF01A	GHJTF02A	GHJTF03A	Commercial mean	Free-range mean	Difference C-FR	Cliff's delta	Exact P	Farm-level ordering
+Adherence	25	25	26	25	26	28	25.33	26.33	-1.00	-0.44	0.70	Overlap
+Effector delivery system	26	16	29	20	25	27	23.67	24.00	-0.33	+0.11	1.00	Overlap
+Exotoxin	1	0	1	0	0	1	0.67	0.33	+0.33	+0.33	1.00	Overlap
+Immune modulation	0	0	0	0	1	2	0.00	1.00	-1.00	-0.67	0.40	Overlap
+Invasion	7	4	3	4	3	3	4.67	3.33	+1.33	+0.44	0.70	Overlap
+Motility	2	1	0	0	0	0	1.00	0.00	+1.00	+0.67	0.40	Overlap
+Nutritional/Metabolic factor	15	13	14	14	22	14	14.00	16.67	-2.67	-0.33	0.70	Overlap
+Regulation	1	1	1	1	1	1	1.00	1.00	+0.00	+0.00	1.00	Overlap

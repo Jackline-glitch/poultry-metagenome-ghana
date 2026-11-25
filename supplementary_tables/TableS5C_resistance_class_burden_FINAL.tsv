@@ -1,0 +1,11 @@
+Resistance class	GHJTC01A	GHJTC02A	GHJTC03A	GHJTF01A	GHJTF02A	GHJTF03A	Commercial mean	Free-range mean	Difference C-FR	C/FR fold	Cliff's delta	Exact P	Farm-level ordering
+Aminoglycoside	49.665	131.236	55.164	10.935	10.744	9.486	78.688	10.388	+68.300	7.57	+1.00	0.10	Commercial > free-range
+Tetracycline	92.045	91.353	26.179	16.410	9.593	68.009	69.859	31.338	+38.522	2.23	+0.78	0.20	Overlap
+Sulfonamide	2.227	72.654	32.879	6.390	5.852	3.684	35.920	5.309	+30.611	6.77	+0.33	0.40	Overlap
+Macrolide	26.565	60.633	5.201	2.053	1.665	2.416	30.800	2.045	+28.755	15.06	+1.00	0.10	Commercial > free-range
+Trimethoprim	1.384	30.386	27.297	4.355	2.967	1.567	19.689	2.963	+16.726	6.65	+0.33	0.40	Overlap
+Lincosamide	28.101	21.086	1.485	1.430	0.828	3.406	16.891	1.888	+15.003	8.95	+0.78	0.20	Overlap
+Phenicol	0.200	34.490	14.184	2.371	2.707	2.155	16.291	2.411	+13.880	6.76	+0.33	0.40	Overlap
+Beta_lactam	1.089	21.668	28.615	5.411	15.824	0.935	17.124	7.390	+9.734	2.32	+0.56	0.30	Overlap
+Quinolone	3.076	3.541	1.034	0.319	12.364	4.627	2.550	5.770	-3.220	0.44	-0.33	0.50	Overlap
+Pleuromutilin	0.198	2.752	0.240	0.193	0.447	0.196	1.063	0.279	+0.785	3.81	+0.56	0.50	Overlap

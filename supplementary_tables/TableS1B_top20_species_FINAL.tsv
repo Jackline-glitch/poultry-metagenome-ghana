@@ -1,0 +1,21 @@
+Rank	Species	Commercial mean (%)	Free-range mean (%)	Overall mean (%)	Commercial prevalence	Free-range prevalence	Cliff's delta	Exact P
+1	Oceanimonas smirnovii	21.922	9.304	15.613	2/3	3/3	+0.11	0.70
+2	Comamonas kerstersii	0.223	6.700	3.461	2/3	3/3	-1.00	0.10
+3	Escherichia coli	2.693	2.783	2.738	3/3	3/3	-0.11	0.80
+4	Geopseudomonas guangdongensis	0.673	4.238	2.455	3/3	3/3	-0.78	0.20
+5	Bacteroides fragilis	0.365	3.641	2.003	2/3	2/3	+0.00	0.90
+6	Fusobacterium mortiferum	1.266	2.681	1.974	2/3	3/3	-0.11	0.80
+7	Shewanella algae	0.020	3.586	1.803	2/3	2/3	-0.22	0.70
+8	Acinetobacter indicus	1.232	0.973	1.103	3/3	3/3	-0.33	1.00
+9	Bacteroides uniformis	0.014	2.085	1.049	1/3	3/3	-1.00	0.10
+10	Acinetobacter amyesii	0.451	1.598	1.025	2/3	3/3	-0.33	0.50
+11	Acinetobacter sp B51 2017	0.067	1.804	0.936	3/3	3/3	+0.33	1.00
+12	Bacteroides ovatus	0.105	1.527	0.816	1/3	3/3	-0.56	0.50
+13	Veillonella magna	0.021	1.482	0.751	3/3	2/3	-0.11	0.70
+14	Bacteroides thetaiotaomicron	0.023	1.088	0.556	1/3	3/3	-0.78	0.20
+15	GGB4402 SGB6076	0.499	0.402	0.450	3/3	3/3	-0.11	0.90
+16	GGB82122 SGB113569	0.111	0.773	0.442	2/3	1/3	+0.11	1.00
+17	Empedobacter stercoris	0.847	0.037	0.442	2/3	2/3	+0.44	0.40
+18	Parabacteroides distasonis	0.000	0.831	0.416	0/3	1/3	-0.33	1.00
+19	GGB126963 SGB186656	0.829	0.000	0.415	1/3	0/3	+0.33	1.00
+20	GGB96017 SGB133851	0.396	0.419	0.408	2/3	3/3	-0.11	0.90

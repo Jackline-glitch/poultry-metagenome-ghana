@@ -1,0 +1,7 @@
+Sample	Production system	Total ResFinder hits	ARG hits on geNomad plasmid-derived contigs	Plasmid-associated ARG fraction (%)	ARG-bearing geNomad plasmid-derived contigs	ARG hits sharing contig with complete IS	IS-linked ARG fraction (%)	ARG hits overlapping integron structures	Integron-linked ARG fraction (%)	ARG hits in complete integrons	ARG hits overlapping proviruses	Provirus-linked ARG fraction (%)	ARG hits sharing contig with PlasmidFinder marker	ARG hits sharing contig with commercial-specific IncFIB markers
+GHJTC01A	Commercial caged	38	9	23.7	9	3	7.9	2	5.3	0	0	0.0	1	0
+GHJTC02A	Commercial caged	97	31	32.0	23	9	9.3	14	14.4	2	0	0.0	4	0
+GHJTC03A	Commercial caged	49	21	42.9	15	2	4.1	11	22.4	1	0	0.0	0	0
+GHJTF01A	Free-range	40	10	25.0	5	7	17.5	5	12.5	0	0	0.0	1	0
+GHJTF02A	Free-range	39	14	35.9	12	2	5.1	2	5.1	2	0	0.0	2	0
+GHJTF03A	Free-range	36	19	52.8	14	5	13.9	3	8.3	0	0	0.0	1	0

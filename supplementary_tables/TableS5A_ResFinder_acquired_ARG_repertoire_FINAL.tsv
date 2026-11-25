@@ -1,0 +1,120 @@
+Gene	Resistance phenotype(s)	GHJTC01A detections	GHJTC02A detections	GHJTC03A detections	GHJTF01A detections	GHJTF02A detections	GHJTF03A detections	Commercial prevalence	Free-range prevalence	Overall prevalence	Distribution category
+ARR-3	Rifampicin	0	1	1	0	0	0	2/3	0/3	2/6	Other
+CmlA7	Chloramphenicol	0	1	1	0	1	1	2/3	2/3	4/6	Shared prevalent
+CmlA9	Chloramphenicol	0	1	1	1	0	1	2/3	2/3	4/6	Shared prevalent
+FloR	Chloramphenicol;Florfenicol	0	1	1	1	1	1	2/3	3/3	5/6	Free-range core, also detected in commercial
+TOprJ3	Doxycycline;Minocycline;Tetracycline;Tigecycline	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+aac(3)-IIa	Gentamicin;Tobramycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+aac(3)-IId	Apramycin;Dibekacin;Gentamicin;Netilmicin;Sisomicin;Tobramycin	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+aac(6')-IIa	Dibekacin;Gentamicin;Netilmicin;Sisomicin;Tobramycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+aac(6')-Ic	Amikacin;Dibekacin;Netilmicin;Sisomicin;Tobramycin	0	0	1	1	1	1	1/3	3/3	4/6	Free-range core, also detected in commercial
+aac(6')-aph(2'')	Amikacin;Dibekacin;Fortimicin;Gentamicin;Isepamicin;Kanamycin;Netilmicin;Streptomycin;Tobramycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+aadA2	Spectinomycin;Streptomycin	0	1	1	0	0	1	2/3	1/3	3/6	Other
+aadA24	Spectinomycin;Streptomycin	0	0	1	0	0	0	1/3	0/3	1/6	Singleton
+aadD	Amikacin;Tobramycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+ant(2'')-Ia	Gentamicin;Tobramycin	0	1	1	1	0	0	2/3	1/3	3/6	Other
+ant(3'')-Ia	Streptomycin	1	1	1	1	0	1	3/3	2/3	5/6	Commercial core, also detected in free-range
+ant(6)-Ia	Streptomycin	1	2	2	1	0	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+ant(6)-Ib	Streptomycin	1	1	0	0	0	0	2/3	0/3	2/6	Other
+aph(2'')-If	Amikacin;Gentamicin;Kanamycin;Tobramycin	1	0	0	0	0	0	1/3	0/3	1/6	Singleton
+aph(3'')-Ib	Streptomycin	1	1	1	1	1	1	3/3	3/3	6/6	Core (6/6 farms)
+aph(3')-III	Amikacin;Butirosin;Isepamicin;Kanamycin;Lividomycin;Neomycin;Paromomycin;Ribostamycin	1	1	1	1	0	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+aph(3')-Ia	Kanamycin	1	1	1	0	1	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+aph(3')-Ib	Kanamycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+aph(6)-Id	Streptomycin	1	1	1	1	1	1	3/3	3/3	6/6	Core (6/6 farms)
+blaACI-1	Amoxicillin;Ampicillin;Cefotaxime;Ceftazidime;Ticarcillin	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+blaCARB-2	Amoxicillin;Ampicillin;Piperacillin	0	1	1	0	0	0	2/3	0/3	2/6	Other
+blaCARB-4	Amoxicillin;Ampicillin;Piperacillin	0	1	1	1	1	0	2/3	2/3	4/6	Shared prevalent
+blaCMY-79	Amoxicillin;Amoxicillin+Clavulanic_acid;Ampicillin;Ampicillin+Clavulanic_acid;Cefotaxime;Cefoxitin;Ceftazidime;Piperacillin;Piperacillin+Tazobactam;Ticarcillin;Ticarcillin+Clavulanic_acid	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+blaNPS	Amoxicillin;Ampicillin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+blaOXA-10	Amoxicillin;Ampicillin;Aztreonam;Piperacillin;Piperacillin+Tazobactam	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+blaOXA-101	Amoxicillin;Ampicillin	0	0	0	1	0	0	0/3	1/3	1/6	Singleton
+blaOXA-17	Amoxicillin;Ampicillin;Aztreonam;Cefepime;Cefixime;Cefotaxime;Ceftazidime	0	0	0	1	0	0	0/3	1/3	1/6	Singleton
+blaOXA-235	Amoxicillin;Ampicillin;Cefoxitin;Imipenem;Meropenem;Piperacillin;Piperacillin+Tazobactam	0	0	0	1	0	1	0/3	2/3	2/6	Other
+blaOXA-282		0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+blaOXA-347		1	1	0	0	0	0	2/3	0/3	2/6	Other
+blaOXA-55	Amoxicillin;Amoxicillin+Clavulanic_acid;Ampicillin;Ampicillin+Clavulanic_acid;Imipenem	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+blaOXA-58	Amoxicillin;Amoxicillin+Clavulanic_acid;Ampicillin;Ampicillin+Clavulanic_acid;Imipenem;Meropenem	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+blaOXA-85	Amoxicillin;Amoxicillin+Clavulanic_acid;Ampicillin;Ampicillin+Clavulanic_acid	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+blaSRT-2	Amoxicillin;Amoxicillin+Clavulanic_acid;Ampicillin;Ampicillin+Clavulanic_acid;Cefotaxime;Cefoxitin;Ceftazidime;Piperacillin;Piperacillin+Tazobactam;Ticarcillin;Ticarcillin+Clavulanic_acid	0	0	1	0	0	0	1/3	0/3	1/6	Singleton
+blaTEM-116	Amoxicillin;Ampicillin;Cephalothin;Piperacillin;Ticarcillin	0	0	0	1	1	1	0/3	3/3	3/6	Free-range-exclusive (3/3)
+blaTEM-122	Amoxicillin;Amoxicillin+Clavulanic_acid;Ampicillin;Ampicillin+Clavulanic_acid;Piperacillin;Piperacillin+Tazobactam;Ticarcillin;Ticarcillin+Clavulanic_acid	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+blaTEM-171		0	0	1	0	0	0	1/3	0/3	1/6	Singleton
+blaTEM-1B	Amoxicillin;Ampicillin;Cephalothin;Piperacillin;Ticarcillin	1	0	0	0	0	0	1/3	0/3	1/6	Singleton
+bleO	Bleomycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+catA1	Chloramphenicol	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+catB3	Chloramphenicol	0	1	0	1	0	0	1/3	1/3	2/6	Other
+catQ	Chloramphenicol	0	1	0	1	1	0	1/3	2/3	3/6	Other
+cfiA2		0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+cfiA4		0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+cfxA3	Ampicillin	1	1	0	0	0	0	2/3	0/3	2/6	Other
+cfxA5		0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+cmlB1	Chloramphenicol	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+cmx	Chloramphenicol	0	1	1	0	0	1	2/3	1/3	3/6	Other
+dfrA1	Trimethoprim	1	1	1	1	1	0	3/3	2/3	5/6	Commercial core, also detected in free-range
+dfrA10	Trimethoprim	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+dfrA14	Trimethoprim	1	1	1	0	1	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+dfrA15	Trimethoprim	0	1	1	1	1	1	2/3	3/3	5/6	Free-range core, also detected in commercial
+dfrA16	Trimethoprim	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+dfrA17	Trimethoprim	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+dfrA22	Trimethoprim	0	1	0	1	0	0	1/3	1/3	2/6	Other
+dfrA31	Trimethoprim	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+dfrA36	Trimethoprim	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+dfrA5	Trimethoprim	0	1	1	0	0	0	2/3	0/3	2/6	Other
+dfrA6	Trimethoprim	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+dfrG	Trimethoprim	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+ere(A)	Erythromycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+erm(B)	Clindamycin;Erythromycin;Lincomycin;Pristinamycin_IA;Quinupristin;Virginiamycin_S	0	1	1	1	0	0	2/3	1/3	3/6	Other
+erm(F)	Clindamycin;Erythromycin;Lincomycin;Pristinamycin_IA;Quinupristin;Virginiamycin_S	1	1	1	1	0	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+erm(G)	Clindamycin;Erythromycin;Lincomycin;Pristinamycin_IA;Quinupristin;Virginiamycin_S	1	1	0	0	0	0	2/3	0/3	2/6	Other
+erm(Q)	Clindamycin;Erythromycin;Lincomycin;Pristinamycin_IA;Quinupristin;Virginiamycin_S	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+erm(T)	Clindamycin;Erythromycin;Lincomycin;Pristinamycin_IA;Quinupristin;Virginiamycin_S	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+fosA4	Fosfomycin	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+fosF	Fosfomycin	0	0	1	0	0	0	1/3	0/3	1/6	Singleton
+lnu(B)	Clindamycin;Lincomycin	0	1	1	0	1	0	2/3	1/3	3/6	Other
+lnu(C)	Lincomycin	2	1	1	1	0	1	3/3	2/3	5/6	Commercial core, also detected in free-range
+lnu(P)	Lincomycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+lsa(E)	Clindamycin;Dalfopristin;Lincomycin;Pristinamycin_IIA;Tiamulin;Virginiamycin_M	0	1	0	0	1	0	1/3	1/3	2/6	Other
+mef(A)	Azithromycin;Erythromycin	1	4	0	1	2	0	2/3	2/3	4/6	Shared prevalent
+mef(C)	Erythromycin	0	1	0	0	0	1	1/3	1/3	2/6	Other
+mph(A)	Azithromycin;Erythromycin;Spiramycin;Telithromycin	1	1	1	0	0	0	3/3	0/3	3/6	Commercial-exclusive (3/3)
+mph(B)	Erythromycin;Spiramycin;Telithromycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+mph(E)	Erythromycin	0	1	1	1	1	1	2/3	3/3	5/6	Free-range core, also detected in commercial
+mph(F)	Erythromycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+mph(G)	Erythromycin	0	1	0	0	0	1	1/3	1/3	2/6	Other
+mph(N)	Erythromycin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+msr(D)	Azithromycin;Erythromycin;Pristinamycin_IA;Quinupristin;Telithromycin;Virginiamycin_S	1	0	1	1	0	0	2/3	1/3	3/6	Other
+msr(E)	Azithromycin;Erythromycin;Pristinamycin_IA;Quinupristin;Virginiamycin_S	1	1	0	0	1	1	2/3	2/3	4/6	Shared prevalent
+nimA	Metronidazole	0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+qnrA7	Ciprofloxacin	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+qnrB19	Ciprofloxacin	1	1	1	0	1	1	3/3	2/3	5/6	Commercial core, also detected in free-range
+qnrD1	Ciprofloxacin	0	1	0	1	1	0	1/3	2/3	3/6	Other
+qnrS1	Ciprofloxacin	1	1	1	0	1	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+qnrVC1	Ciprofloxacin	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+sul1	Sulfamethoxazole	1	0	1	1	1	1	2/3	3/3	5/6	Free-range core, also detected in commercial
+sul2	Sulfamethoxazole	1	1	1	1	1	1	3/3	3/3	6/6	Core (6/6 farms)
+sul3	Sulfamethoxazole	0	1	1	0	0	0	2/3	0/3	2/6	Other
+tet(31)	Doxycycline;Tetracycline	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+tet(32)	Doxycycline;Minocycline;Tetracycline	1	0	0	0	0	0	1/3	0/3	1/6	Singleton
+tet(36)	Doxycycline;Minocycline;Tetracycline	0	2	0	0	0	0	1/3	0/3	1/6	Singleton
+tet(39)	Doxycycline;Tetracycline;Tigecycline	1	1	1	1	1	1	3/3	3/3	6/6	Core (6/6 farms)
+tet(40)	Doxycycline;Tetracycline	1	1	1	1	0	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+tet(44)	Doxycycline;Minocycline;Tetracycline	1	1	0	0	0	0	2/3	0/3	2/6	Other
+tet(45)	Doxycycline;Tetracycline	1	1	1	1	0	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+tet(A)	Doxycycline;Tetracycline	1	1	1	1	1	1	3/3	3/3	6/6	Core (6/6 farms)
+tet(B)	Doxycycline;Minocycline;Tetracycline	0	0	0	0	1	1	0/3	2/3	2/6	Other
+tet(C)	Doxycycline;Tetracycline	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+tet(G)	Doxycycline;Tetracycline	0	1	1	1	0	2	2/3	2/3	4/6	Shared prevalent
+tet(H)	Doxycycline;Tetracycline	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+tet(L)	Doxycycline;Minocycline;Tetracycline;Tigecycline	2	2	2	1	1	0	3/3	2/3	5/6	Commercial core, also detected in free-range
+tet(M)	Doxycycline;Minocycline;Tetracycline	0	0	0	0	1	1	0/3	2/3	2/6	Other
+tet(O)	Doxycycline;Minocycline;Tetracycline	1	1	1	1	0	1	3/3	2/3	5/6	Commercial core, also detected in free-range
+tet(Q)	Doxycycline;Minocycline;Tetracycline	1	1	0	1	1	2	2/3	3/3	5/6	Free-range core, also detected in commercial
+tet(W)	Doxycycline;Minocycline;Tetracycline	1	1	1	1	1	0	3/3	2/3	5/6	Commercial core, also detected in free-range
+tet(X)	Doxycycline;Minocycline;Tetracycline;Tigecycline	0	0	1	1	0	1	1/3	2/3	3/6	Other
+tet(X5)	Doxycycline;Minocycline;Tetracycline;Tigecycline	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+tet(Y)	Doxycycline;Tetracycline	0	1	0	0	1	0	1/3	1/3	2/6	Other
+tetA(P)	Doxycycline;Tetracycline	1	2	1	1	0	1	3/3	2/3	5/6	Commercial core, also detected in free-range
+tetB(P)	Doxycycline;Minocycline;Tetracycline	1	1	1	1	0	1	3/3	2/3	5/6	Commercial core, also detected in free-range
+tmexC2	Doxycycline;Minocycline;Tetracycline;Tigecycline	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+tmexC3	Doxycycline;Minocycline;Tetracycline;Tigecycline	0	1	0	0	0	0	1/3	0/3	1/6	Singleton

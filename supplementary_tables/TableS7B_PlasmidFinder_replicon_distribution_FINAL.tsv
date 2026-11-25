@@ -1,0 +1,30 @@
+Replicon	Reference accession	GHJTC01A	GHJTC02A	GHJTC03A	GHJTF01A	GHJTF02A	GHJTF03A	Commercial prevalence	Free-range prevalence	Overall prevalence	Distribution category
+Col(MG828)_1	NC_008486	1	1	1	1	1	1	3/3	3/3	6/6	Core (6/6 farms)
+Col(pHAD28)_1	KU674895	1	1	1	1	1	1	3/3	3/3	6/6	Core (6/6 farms)
+ColpVC_1	JX133088	1	1	1	0	1	1	3/3	2/3	5/6	Commercial core, also detected in free-range
+repUS43_1_CDS12738(DOp1)	CP003584	1	1	1	1	1	0	3/3	2/3	5/6	Commercial core, also detected in free-range
+Col3M_1	JX514065	0	1	0	1	1	1	1/3	3/3	4/6	Free-range core, also detected in commercial
+p0111_1	AP010962	1	1	1	0	1	0	3/3	1/3	4/6	Commercial core, also detected in free-range
+Col156_1	NC_009781	1	0	1	1	0	0	2/3	1/3	3/6	Other
+IncFIA(HI1)_1_HI1	AF250878	1	0	1	0	1	0	2/3	1/3	3/6	Other
+IncFIB(AP001918)_1	AP001918	1	1	1	0	0	0	3/3	0/3	3/6	Commercial-exclusive (3/3)
+IncFIB(K)_1_Kpn3	JN233704	1	1	1	0	0	0	3/3	0/3	3/6	Commercial-exclusive (3/3)
+rep22_1b_repB(pAMalpha1)	AF503772	1	1	0	1	0	0	2/3	1/3	3/6	Other
+IncFIB(pB171)_1_pB171	AB024946	0	0	0	0	1	1	0/3	2/3	2/6	Other
+IncFII(pHN7A8)_1_pHN7A8	JN232517	0	0	0	1	1	0	0/3	2/3	2/6	Other
+IncHI1B(CIT)_1_pNDM-CIT	JX182975	1	0	1	0	0	0	2/3	0/3	2/6	Other
+repUS12_3_rep(pMSA16)	JQ246438	0	1	1	0	0	0	2/3	0/3	2/6	Other
+Col440I_1	CP023920.1	1	0	0	0	0	0	1/3	0/3	1/6	Singleton
+IncFIA_1	AP001918	0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+IncFIB(pHCM2)_1_pHCM2	AL513384	1	0	0	0	0	0	1/3	0/3	1/6	Singleton
+IncFIC(FII)_1	AP001918	0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+IncFII(pCoo)_1_pCoo	CR942285	0	0	0	1	0	0	0/3	1/3	1/6	Singleton
+IncFII(pRSB107)_1_pRSB107	AJ851089	0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+IncFII(pSE11)_1_pSE11	AP009242	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+IncFII_1_pSFO	AF401292	0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+IncQ1_1	M28829.1	0	1	0	0	0	0	1/3	0/3	1/6	Singleton
+IncX1_1	EU370913	1	0	0	0	0	0	1/3	0/3	1/6	Singleton
+IncY_1	K02380	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+rep22_1a_repB(pUB110)	X03408	0	0	0	0	1	0	0/3	1/3	1/6	Singleton
+repUS2_1_repA(pBI143)	BFU30316	0	0	0	0	0	1	0/3	1/3	1/6	Singleton
+repUS65_1_pli0015(pLI100)	AL592102	0	0	0	0	0	1	0/3	1/3	1/6	Singleton
