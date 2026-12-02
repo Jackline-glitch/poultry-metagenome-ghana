@@ -1,7 +1,7 @@
 # Comparative shotgun metagenomics of free-range and commercial housed-layer poultry in Cape Coast, Ghana
 
 
-**Zenodo DOI:** `10.5281/zenodo.24752031`  
+**Zenodo DOI:** `10.5281/zenodo.24752791`  
 **NCBI BioProject:** `PRJNA1568465`  
 **SRA Study:** `SRP760135`
 
@@ -114,3 +114,8 @@ The `scripts/original/` directory contains checksummed copies of the original wo
 The `scripts/final_tables/` and `scripts/final_figures/` directories contain portable copies of the scripts used to generate the final analytical outputs.
 
 Internal historical identifiers such as `Commercial_caged` may remain where required for compatibility with existing analysis files. Public-facing labels use `Commercial housed-layer` to accurately describe the commercial production system sampled in this study.
+
+## Release history
+
+- **v1.0.1** — corrected poultry age range to 12–18 months. Zenodo DOI: `10.5281/zenodo.24752791`
+- **v1.0.0** — initial reproducibility release. Zenodo DOI: `10.5281/zenodo.24752031`
