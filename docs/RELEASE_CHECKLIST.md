@@ -10,6 +10,6 @@
 - [x] Add raw-read SRA/ENA accession
 - [x] Add compact source data for each main figure/table
 - [x] Add final GitHub URL to `CITATION.cff`
-- [ ] Tag `v1.0.0`
-- [ ] Create a Zenodo archive and DOI
+- [x] Tag `v1.0.0`
+- [x] Create a Zenodo archive and DOI
 - [ ] Add GitHub and Zenodo links to the thesis/manuscript

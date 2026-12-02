@@ -1,5 +1,11 @@
 # Comparative shotgun metagenomics of free-range and commercial housed-layer poultry in Cape Coast, Ghana
 
+
+**Zenodo DOI:** `10.5281/zenodo.24752031`  
+**NCBI BioProject:** `PRJNA1568465`  
+**SRA Study:** `SRP760135`
+
+
 This repository is prepared to support reproducibility of the MPhil thesis:
 
 **Comparative shotgun metagenomic characterisation of the faecal microbiome, functional potential and antimicrobial resistance ecology of free-range and commercial housed-layer poultry in Cape Coast, Ghana**
