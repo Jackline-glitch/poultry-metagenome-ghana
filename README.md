@@ -54,7 +54,7 @@ With three farms per group there are only 20 unique 3-vs-3 allocations. The mini
 
 ## Raw data
 
-Raw FASTQ files should not be committed to GitHub. Deposit raw sequence data in a public sequence archive such as NCBI SRA or ENA and record the accession in `DATA_AVAILABILITY.md`.
+Raw FASTQ files are deposited in the NCBI Sequence Read Archive under BioProject **PRJNA1568465** and SRA Study **SRP760135** and are not committed to GitHub. Sample-level BioSample and SRA run accessions are provided in `DATA_AVAILABILITY.md` and `metadata/ncbi_accessions.tsv`.
 
 Large intermediate files, reference databases, Bowtie2 indexes and assemblies should also remain outside Git.
 
@@ -76,7 +76,7 @@ results/                  lightweight final outputs only
 1. Run `scripts/00_collect_original_scripts.sh`.
 2. Review all scripts for passwords, tokens, personal paths and confidential farm information.
 3. Replace absolute paths with configurable variables **only in cleaned copies**; preserve originals unchanged.
-4. Add raw-data accession(s).
+4. Raw sequence data deposited at NCBI SRA: PRJNA1568465 / SRP760135.
 5. Add final GitHub URL to `CITATION.cff`.
 6. Create a tagged release (e.g. `v1.0.0`).
 7. Archive the release in Zenodo to obtain a DOI.
