@@ -95,6 +95,10 @@ See `CITATION.cff`.
 
 Code is released under the MIT License. Data tables may require separate licensing depending on the final repository policy.
 
+## Manuscript supplementary material
+
+[Manuscript 2: acquired resistome and virulome (Tables S1A–S8A)](supplementary_tables/manuscript2/README.md). This manuscript-specific supplement includes the complete Excel workbook and original TSV files. The thesis supplementary tables remain unchanged.
+
 ## Reproducing final thesis tables and figures
 
 Set the root directory containing the original analysis outputs:

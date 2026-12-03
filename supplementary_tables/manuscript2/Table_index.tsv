@@ -1,0 +1,35 @@
+Table	Description	Data_rows	Filename
+S1A	farm metadata	6	Table_S1A_farm_metadata.tsv
+S1B	sequencing QC	6	Table_S1B_sequencing_QC.tsv
+S1C	assembly context ge1kb	6	Table_S1C_assembly_context_ge1kb.tsv
+S1D	library QC	6	Table_S1D_library_QC.tsv
+S2A	ResFinder acquired ARG repertoire	119	Table_S2A_ResFinder_acquired_ARG_repertoire.tsv
+S2B	canonical ARG prevalence	119	Table_S2B_canonical_ARG_prevalence.tsv
+S2C	inclusive ARG core counts	3	Table_S2C_inclusive_ARG_core_counts.tsv
+S2D	canonical ARG richness by farm	6	Table_S2D_canonical_ARG_richness_by_farm.tsv
+S2E	canonical richness definition QC	6	Table_S2E_canonical_richness_definition_QC.tsv
+S3A	KMA ARG abundance	145	Table_S3A_KMA_ARG_abundance.tsv
+S3B	full KMA gene effects	145	Table_S3B_full_KMA_gene_effects.tsv
+S3C	resistance class burden	10	Table_S3C_resistance_class_burden.tsv
+S3D	resistance class effects	10	Table_S3D_resistance_class_effects.tsv
+S3E	complete order ARGs	10	Table_S3E_complete_order_ARGs.tsv
+S4A	Aitchison primary and sensitivity	2	Table_S4A_Aitchison_primary_and_sensitivity.tsv
+S4B	Aitchison primary coordinates	6	Table_S4B_Aitchison_primary_coordinates.tsv
+S4C	Aitchison sensitivity coordinates	6	Table_S4C_Aitchison_sensitivity_coordinates.tsv
+S5A	gene detection concordance	152	Table_S5A_gene_detection_concordance.tsv
+S5B	sample detection concordance	6	Table_S5B_sample_detection_concordance.tsv
+S5C	complete order ARG support	10	Table_S5C_complete_order_ARG_support.tsv
+S6A	VFDB gene profiles	108	Table_S6A_VFDB_gene_profiles.tsv
+S6B	VFDB gene prevalence	108	Table_S6B_VFDB_gene_prevalence.tsv
+S6C	VFDB richness	6	Table_S6C_VFDB_richness.tsv
+S6D	VFDB category profiles	8	Table_S6D_VFDB_category_profiles.tsv
+S6E	VFDB category effects	8	Table_S6E_VFDB_category_effects.tsv
+S6F	VFDB Jaccard summary	1	Table_S6F_VFDB_Jaccard_summary.tsv
+S6G	VFDB PCoA coordinates	6	Table_S6G_VFDB_PCoA_coordinates.tsv
+S7A	CARD sample summary	6	Table_S7A_CARD_sample_summary.tsv
+S7B	CARD mechanism effects	6	Table_S7B_CARD_mechanism_effects.tsv
+S7C	CARD ARO annotations	216	Table_S7C_CARD_ARO_annotations.tsv
+S7D	CARD ARO prevalence	216	Table_S7D_CARD_ARO_prevalence.tsv
+S7E	CARD annotation repertoire	98	Table_S7E_CARD_annotation_repertoire.tsv
+S7F	integrated metric effects	16	Table_S7F_integrated_metric_effects.tsv
+S8A	software database status	16	Table_S8A_software_database_status.tsv

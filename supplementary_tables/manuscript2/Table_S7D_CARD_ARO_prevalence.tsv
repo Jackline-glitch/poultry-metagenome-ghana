@@ -1,0 +1,217 @@
+ARO	Best_Hit_ARO	Model_type	Drug_Class	Resistance_Mechanism	AMR_Gene_Family	Commercial_prevalence	Free_range_prevalence	Total_prevalence	Category	GHJTC01A	GHJTC02A	GHJTC03A	GHJTF01A	GHJTF02A	GHJTF03A
+3000027	emrA	protein homolog model	fluoroquinolone antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000074	emrB	protein homolog model	fluoroquinolone antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000165	tet(A)	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000167	tet(C)	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	0	1	Singleton	0	1	0	0	0	0
+3000182	tet(Y)	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	0	1	Singleton	0	1	0	0	0	0
+3000186	tet(M)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	3	3	6	Core_6_of_6	5	5	5	3	1	1
+3000190	tet(O)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	3	3	6	Core_6_of_6	1	1	1	1	3	1
+3000191	tet(Q)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	3	3	6	Core_6_of_6	7	5	2	2	2	4
+3000194	tet(W)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	3	2	5	Commercial_core_not_exclusive	2	1	1	1	1	0
+3000195	tetB(P)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3000196	tet(32)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	2	1	3	Other	1	0	1	2	0	0
+3000197	tet(36)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	2	1	3	Other	0	4	1	1	0	0
+3000205	tet(X)	protein homolog model	glycylcycline; tetracycline antibiotic	antibiotic inactivation	tetracycline inactivation enzyme	1	1	2	Other	0	0	1	0	0	1
+3000206	emrK	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000216	acrB	protein homolog model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000230	ANT(2'')-Ia	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(2'')	2	1	3	Other	0	1	1	1	0	0
+3000237	TolC	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; peptide antibiotic; aminocoumarin antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux	ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3000254	emrY	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000263	marA	protein homolog model	fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux; reduced permeability to antibiotic	resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3000316	mphA	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	3	0	3	Commercial_exclusive_3_of_3	1	1	1	0	0	0
+3000318	mphB	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	1	0	1	Singleton	0	1	0	0	0	0
+3000375	ErmB	protein homolog model	macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic; streptogramin A antibiotic; streptogramin B antibiotic	antibiotic target alteration	Erm 23S ribosomal RNA methyltransferase	1	1	2	Other	0	1	0	1	0	0
+3000410	sul1	protein homolog model	sulfonamide antibiotic	antibiotic target replacement	sulfonamide resistant sul	2	3	5	Free_range_core_not_exclusive	1	0	1	1	1	1
+3000412	sul2	protein homolog model	sulfonamide antibiotic	antibiotic target replacement	sulfonamide resistant sul	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000413	sul3	protein homolog model	sulfonamide antibiotic	antibiotic target replacement	sulfonamide resistant sul	2	0	2	Other	0	1	1	0	0	0
+3000491	acrD	protein homolog model	aminoglycoside antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000498	ErmF	protein homolog model	macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic; streptogramin A antibiotic; streptogramin B antibiotic	antibiotic target alteration	Erm 23S ribosomal RNA methyltransferase	3	1	4	Commercial_core_not_exclusive	1	1	1	1	0	0
+3000499	AcrE	protein homolog model	fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000502	AcrF	protein homolog model	fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000508	gadX	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000516	emrR	protein homolog model	fluoroquinolone antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	5	1
+3000518	CRP	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	2	1	1	2	1
+3000522	ErmG	protein homolog model	macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic; streptogramin A antibiotic; streptogramin B antibiotic	antibiotic target alteration	Erm 23S ribosomal RNA methyltransferase	2	0	2	Other	1	1	0	0	0	0
+3000556	tet(44)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	3	0	3	Commercial_exclusive_3_of_3	1	1	1	0	0	0
+3000566	tet(39)	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	2	2	4	Shared_prevalent	1	0	1	1	1	0
+3000567	tet(40)	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	1	4	Commercial_core_not_exclusive	1	1	1	1	0	0
+3000593	ErmQ	protein homolog model	macrolide antibiotic; lincosamide antibiotic; streptogramin antibiotic; streptogramin A antibiotic; streptogramin B antibiotic	antibiotic target alteration	Erm 23S ribosomal RNA methyltransferase	1	0	1	Singleton	0	1	0	0	0	0
+3000656	AcrS	protein homolog model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	2	3	5	Free_range_core_not_exclusive	1	0	1	1	1	1
+3000676	H-NS	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; cephalosporin; penicillin beta-lactam; tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	2	1	1	1	2	1
+3000777	adeF	protein homolog model	fluoroquinolone antibiotic; tetracycline antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	5	12	3	8	4	20
+3000792	mdtA	protein homolog model	aminocoumarin antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000793	mdtB	protein homolog model	aminocoumarin antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	2	5	Commercial_core_not_exclusive	1	1	1	1	0	1
+3000794	mdtC	protein homolog model	aminocoumarin antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	2	5	Commercial_core_not_exclusive	1	1	1	1	0	1
+3000795	mdtE	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000796	mdtF	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000828	baeR	protein overexpression model	aminoglycoside antibiotic; aminocoumarin antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3000830	cpxA	protein homolog model	aminoglycoside antibiotic; aminocoumarin antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	2	5	Commercial_core_not_exclusive	1	1	1	1	0	1
+3000832	evgA	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3000833	evgS	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; penicillin beta-lactam; tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump	3	1	4	Commercial_core_not_exclusive	1	1	1	0	0	1
+3000873	TEM-1	protein homolog model	monobactam; cephalosporin; penicillin beta-lactam	antibiotic inactivation	TEM beta-lactamase	2	0	2	Other	1	1	0	0	0	0
+3000979	TEM-116	protein homolog model	monobactam; cephalosporin; penicillin beta-lactam	antibiotic inactivation	TEM beta-lactamase	0	3	3	Free_range_exclusive_3_of_3	0	0	0	1	1	1
+3001037	TEM-171	protein homolog model	monobactam; cephalosporin; penicillin beta-lactam	antibiotic inactivation	TEM beta-lactamase	1	0	1	Singleton	0	0	1	0	0	0
+3001214	mdtM	protein homolog model	fluoroquinolone antibiotic; lincosamide antibiotic; nucleoside antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	2	5	Commercial_core_not_exclusive	1	1	1	1	2	0
+3001216	mdtH	protein homolog model	fluoroquinolone antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	2	3	5	Free_range_core_not_exclusive	1	1	0	1	1	1
+3001328	Escherichia coli mdfA	protein homolog model	tetracycline antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3001329	mdtG	protein homolog model	phosphonic acid antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	2	1	2	1	2	1
+3001405	OXA-10	protein homolog model	cephalosporin; penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase; OXA-10-like beta-lactamase	1	0	1	Singleton	0	1	0	0	0	0
+3001412	OXA-17	protein homolog model	cephalosporin; penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase; OXA-10-like beta-lactamase	0	1	1	Singleton	0	0	0	1	0	0
+3001439	OXA-101	protein homolog model	cephalosporin; penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase; OXA-10-like beta-lactamase	0	1	1	Singleton	0	0	0	1	0	0
+3001611	OXA-58	protein homolog model	carbapenem; penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase; OXA-58-like beta-lactamase	1	0	1	Singleton	0	1	0	0	0	0
+3001777	OXA-347	protein homolog model	penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase	2	0	2	Other	1	1	0	0	0	0
+3001780	OXA-85	protein homolog model	penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase	1	0	1	Singleton	0	1	0	0	0	0
+3002241	CARB-2	protein homolog model	penicillin beta-lactam	antibiotic inactivation	CARB beta-lactamase	1	0	1	Singleton	0	0	1	0	0	0
+3002243	CARB-4	protein homolog model	penicillin beta-lactam	antibiotic inactivation	CARB beta-lactamase	2	2	4	Shared_prevalent	0	1	1	1	1	0
+3002549	AAC(6')-Ic	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	AAC(6')	1	2	3	Other	0	0	1	1	0	1
+3002579	AAC(6')-Ib8	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	AAC(6')	1	0	1	Singleton	0	1	0	0	0	0
+3002580	AAC(6')-Ib9	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	AAC(6')	0	1	1	Singleton	0	0	0	1	0	0
+3002594	AAC(6')-IIa	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	AAC(6')	1	0	1	Singleton	0	1	0	0	0	0
+3002597	AAC(6')-Ie-APH(2'')-Ia bifunctional protein	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	aminoglycoside bifunctional resistance protein	1	0	1	Singleton	0	1	0	0	0	0
+3002601	aadA	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	3	2	5	Commercial_core_not_exclusive	1	1	2	1	0	1
+3002603	aadA3	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	2	1	3	Other	0	1	1	0	0	1
+3002623	ANT(4')-Ia	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(4')	1	0	1	Singleton	0	1	0	0	0	0
+3002626	ANT(6)-Ia	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(6)	2	0	2	Other	0	1	1	0	0	0
+3002628	aad(6)	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(6)	1	0	1	Singleton	0	1	0	0	0	0
+3002629	ANT(6)-Ib	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(6)	2	0	2	Other	1	1	0	0	0	0
+3002639	APH(3'')-Ib	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	APH(3'')	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3002641	APH(3')-Ia	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	APH(3')	3	1	4	Commercial_core_not_exclusive	1	1	1	0	1	0
+3002647	APH(3')-IIIa	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	APH(3')	3	1	4	Commercial_core_not_exclusive	1	1	1	1	0	0
+3002660	APH(6)-Id	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	APH(6)	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3002676	catB3	protein homolog model	phenicol antibiotic	antibiotic inactivation	chloramphenicol acetyltransferase (CAT)	1	1	2	Other	0	1	0	1	0	0
+3002683	catA1	protein homolog model	phenicol antibiotic	antibiotic inactivation	chloramphenicol acetyltransferase (CAT)	1	0	1	Singleton	0	1	0	0	0	0
+3002687	catQ	protein homolog model	phenicol antibiotic	antibiotic inactivation	chloramphenicol acetyltransferase (CAT)	1	2	3	Other	0	1	0	1	1	0
+3002693	cmlA1	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	0	1	Singleton	0	0	1	0	0	0
+3002694	cmlA4	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	0	1	1	Singleton	0	0	0	0	0	1
+3002695	cmlA5	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	0	1	1	Singleton	0	0	0	0	1	0
+3002696	cmlA6	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	0	1	Singleton	0	1	0	0	0	0
+3002699	cmlB1	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	0	1	Singleton	0	1	0	0	0	0
+3002703	cmx	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	0	1	Singleton	0	1	0	0	0	0
+3002705	floR	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	2	3	5	Free_range_core_not_exclusive	0	1	1	1	1	1
+3002709	QnrA3	protein homolog model	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	0	1	1	Singleton	0	0	0	0	1	0
+3002724	QnrB10	protein homolog model	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	2	2	4	Shared_prevalent	1	0	1	0	1	1
+3002734	QnrB19	protein homolog model	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	1	0	1	Singleton	0	1	0	0	0	0
+3002788	QnrD1	protein homolog model	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	1	2	3	Other	0	1	0	1	1	0
+3002790	QnrS1	protein homolog model	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	3	1	4	Commercial_core_not_exclusive	1	1	1	0	1	0
+3002799	QnrVC1	protein homolog model	fluoroquinolone antibiotic	antibiotic target protection	quinolone resistance protein (qnr)	1	0	1	Singleton	0	1	0	0	0	0
+3002826	EreA2	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide esterase	1	0	1	Singleton	0	1	0	0	0	0
+3002836	lnuB	protein homolog model	lincosamide antibiotic	antibiotic inactivation	lincosamide nucleotidyltransferase (LNU)	2	1	3	Other	0	1	1	0	1	0
+3002837	lnuC	protein homolog model	lincosamide antibiotic	antibiotic inactivation	lincosamide nucleotidyltransferase (LNU)	3	2	5	Commercial_core_not_exclusive	2	1	1	1	0	1
+3002848	arr-3	protein homolog model	rifamycin antibiotic	antibiotic inactivation	rifampin ADP-ribosyltransferase (Arr)	2	0	2	Other	0	1	1	0	0	0
+3002854	dfrA1	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	3	2	5	Commercial_core_not_exclusive	1	1	1	1	1	0
+3002859	dfrA14	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	2	1	3	Other	1	0	1	0	1	0
+3002860	dfrA17	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	1	0	1	Singleton	0	1	0	0	0	0
+3002861	dfrA5	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	2	0	2	Other	0	1	1	0	0	0
+3002868	dfrG	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	1	1	2	Other	0	1	0	0	0	1
+3002895	SAT-2	protein homolog model	nucleoside antibiotic	antibiotic inactivation	streptothricin acetyltransferase (SAT)	1	0	1	Singleton	1	0	0	0	0	0
+3002897	SAT-4	protein homolog model	nucleoside antibiotic	antibiotic inactivation	streptothricin acetyltransferase (SAT)	3	1	4	Commercial_core_not_exclusive	1	1	1	1	0	0
+3002909	vanG	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	glycopeptide resistance gene cluster; Van ligase	3	3	6	Core_6_of_6	8	7	3	11	6	5
+3002943	vanH gene in vanB cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanH; glycopeptide resistance gene cluster	1	1	2	Other	2	0	0	0	0	1
+3002944	vanH gene in vanD cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanH; glycopeptide resistance gene cluster	2	2	4	Shared_prevalent	2	1	0	2	0	1
+3002945	vanH gene in vanF cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanH; glycopeptide resistance gene cluster	1	0	1	Singleton	1	0	0	0	0	0
+3002948	vanH gene in vanO cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanH; glycopeptide resistance gene cluster	2	2	4	Shared_prevalent	1	1	0	3	0	1
+3002955	vanY gene in vanA cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanY; glycopeptide resistance gene cluster	3	2	5	Commercial_core_not_exclusive	2	8	2	12	0	4
+3002956	vanY gene in vanB cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanY; glycopeptide resistance gene cluster	3	3	6	Core_6_of_6	15	5	4	13	3	2
+3002958	vanY gene in vanF cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanY; glycopeptide resistance gene cluster	3	3	6	Core_6_of_6	2	3	2	4	3	2
+3002959	vanY gene in vanG cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanY; glycopeptide resistance gene cluster	3	3	6	Core_6_of_6	7	7	3	5	1	5
+3002961	vanY gene in vanM cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanY; glycopeptide resistance gene cluster	2	3	5	Free_range_core_not_exclusive	5	0	5	10	2	4
+3002964	vanW gene in vanB cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanW; glycopeptide resistance gene cluster	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3002965	vanW gene in vanG cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanW; glycopeptide resistance gene cluster	3	3	6	Core_6_of_6	4	3	4	10	2	6
+3002972	vanT gene in vanG cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	glycopeptide resistance gene cluster; vanT	3	3	6	Core_6_of_6	30	21	7	28	8	15
+3002986	bacA	protein homolog model	peptide antibiotic	antibiotic target alteration	undecaprenyl pyrophosphate related proteins	3	3	6	Core_6_of_6	1	1	2	1	2	1
+3002999	CblA-1	protein homolog model	cephalosporin	antibiotic inactivation	CblA beta-lactamase	0	1	1	Singleton	0	0	0	0	0	1
+3003002	CfxA2	protein homolog model	cephalosporin	antibiotic inactivation	CfxA beta-lactamase	2	0	2	Other	1	1	0	0	0	0
+3003011	dfrA10	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	1	0	1	Singleton	0	1	0	0	0	0
+3003013	dfrA15	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	2	3	5	Free_range_core_not_exclusive	0	1	1	1	1	1
+3003014	dfrA16	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	1	0	1	Singleton	0	1	0	0	0	0
+3003069	vanXY gene in vanG cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	glycopeptide resistance gene cluster; vanXY	1	3	4	Free_range_core_not_exclusive	2	0	0	2	1	2
+3003071	mphF	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	1	0	1	Singleton	0	1	0	0	0	0
+3003096	CfxA5	protein homolog model	cephalosporin	antibiotic inactivation	CfxA beta-lactamase	0	1	1	Singleton	0	0	0	0	0	1
+3003109	msrE	protein homolog model	macrolide antibiotic; streptogramin antibiotic	antibiotic target protection	msr-type ABC-F protein	2	2	4	Shared_prevalent	1	1	0	0	1	1
+3003196	tet(45)	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	2	5	Commercial_core_not_exclusive	3	3	3	2	1	0
+3003206	lsaE	protein homolog model	lincosamide antibiotic; streptogramin antibiotic; pleuromutilin antibiotic	antibiotic target protection	lsa-type ABC-F protein	1	1	2	Other	0	1	0	0	1	0
+3003207	FosK	protein homolog model	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	1	0	1	Singleton	0	0	2	0	0	0
+3003208	FosXCC	protein homolog model	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	0	2	2	Other	0	0	0	1	1	0
+3003210	FosA4	protein homolog model	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	0	1	1	Singleton	0	0	0	0	1	0
+3003369	Escherichia coli EF-Tu mutants conferring resistance to Pulvomycin	protein variant model	elfamycin antibiotic	antibiotic target alteration	elfamycin resistant EF-Tu	1	3	4	Free_range_core_not_exclusive	0	0	2	1	2	1
+3003378	Escherichia coli AcrAB-TolC with MarR mutations conferring resistance to ciprofloxacin and tetracycline	protein overexpression model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic target alteration; antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	2	1	1	1	3	1
+3003381	Escherichia coli soxR with mutation conferring antibiotic resistance	protein overexpression model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic target alteration; antibiotic efflux	ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	2	1	1	1	2	1
+3003479	tetR	protein overexpression model	tetracycline antibiotic	antibiotic target alteration; antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	2	3	Other	0	1	0	0	1	1
+3003511	Escherichia coli soxS with mutation conferring antibiotic resistance	protein overexpression model	fluoroquinolone antibiotic; monobactam; carbapenem; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic target alteration; antibiotic efflux; reduced permeability to antibiotic	ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump; General Bacterial Porin with reduced permeability to beta-lactams	3	3	6	Core_6_of_6	2	1	1	1	3	1
+3003548	mdtN	protein homolog model	nucleoside antibiotic; disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	2	5	Commercial_core_not_exclusive	1	1	1	1	0	1
+3003549	mdtO	protein homolog model	nucleoside antibiotic; disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3003550	mdtP	protein homolog model	nucleoside antibiotic; disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3003576	eptA	protein homolog model	peptide antibiotic	antibiotic target alteration	pmr phosphoethanolamine transferase	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3003577	ugd	protein homolog model	peptide antibiotic	antibiotic target alteration	pmr phosphoethanolamine transferase	0	1	1	Singleton	0	0	0	1	0	0
+3003578	PmrF	protein homolog model	peptide antibiotic	antibiotic target alteration	pmr phosphoethanolamine transferase	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3003724	vanW gene in vanI cluster	protein homolog model	glycopeptide antibiotic	antibiotic target alteration	vanW; glycopeptide resistance gene cluster	3	3	6	Core_6_of_6	31	22	8	26	7	13
+3003741	mphE	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	2	3	5	Free_range_core_not_exclusive	0	1	1	1	1	1
+3003742	mphG	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	1	1	2	Other	0	1	0	0	0	1
+3003807	Escherichia coli AcrAB-TolC with AcrR mutation conferring resistance to ciprofloxacin, tetracycline, and ceftazidime	protein overexpression model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic target alteration; antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	2	1	1	1	2	1
+3003839	Mrx	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide phosphotransferase (MPH)	3	0	3	Commercial_exclusive_3_of_3	1	1	1	0	0	0
+3003841	kdpE	protein homolog model	aminoglycoside antibiotic	antibiotic efflux	kdpDE	2	3	5	Free_range_core_not_exclusive	0	1	1	1	2	1
+3003843	leuO	protein homolog model	nucleoside antibiotic; disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	3	1
+3003890	Escherichia coli UhpT with mutation conferring resistance to fosfomycin	protein variant model	phosphonic acid antibiotic	antibiotic target alteration	antibiotic-resistant UhpT	0	1	1	Singleton	0	0	0	0	1	0
+3003900	Escherichia coli cyaA with mutation conferring resistance to fosfomycin	protein variant model	phosphonic acid antibiotic	antibiotic target alteration	antibiotic-resistant cya adenylate cyclase	0	1	1	Singleton	0	0	0	1	0	0
+3003950	msbA	protein homolog model	nitroimidazole antibiotic	antibiotic efflux	ATP-binding cassette (ABC) antibiotic efflux pump	3	3	6	Core_6_of_6	2	1	1	1	2	1
+3003952	YojI	protein homolog model	peptide antibiotic	antibiotic efflux	ATP-binding cassette (ABC) antibiotic efflux pump	2	3	5	Free_range_core_not_exclusive	0	1	1	1	1	1
+3004039	Escherichia coli emrE	protein homolog model	macrolide antibiotic	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	2	3	5	Free_range_core_not_exclusive	2	0	2	1	2	1
+3004043	Escherichia coli acrA	protein homolog model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3004089	ANT(3'')-IIa	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	1	0	1	Singleton	0	1	0	0	0	0
+3004107	Pseudomonas aeruginosa soxR	protein homolog model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic target alteration; antibiotic efflux	ATP-binding cassette (ABC) antibiotic efflux pump; major facilitator superfamily (MFS) antibiotic efflux pump; resistance-nodulation-cell division (RND) antibiotic efflux pump	0	1	1	Singleton	0	0	0	0	0	1
+3004191	APH(2'')-If	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	APH(2'')	1	0	1	Singleton	1	0	0	0	0	0
+3004239	NPS-1	protein homolog model	cephalosporin; penicillin beta-lactam	antibiotic inactivation	NPS beta-lactamase	1	0	1	Singleton	0	1	0	0	0	0
+3004290	Escherichia coli ampC beta-lactamase	protein homolog model	cephalosporin; penicillin beta-lactam	antibiotic inactivation	ampC-type beta-lactamase	0	1	1	Singleton	0	0	0	1	0	0
+3004359	ACI-1	protein homolog model	cephalosporin; penicillin beta-lactam	antibiotic inactivation	ACI beta-lactamase	0	1	1	Singleton	0	0	0	0	1	0
+3004441	tet(59)	protein homolog model	tetracycline antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	1	0	1	Singleton	0	1	0	0	0	0
+3004442	tet(W/N/W)	protein homolog model	tetracycline antibiotic	antibiotic target protection	tetracycline-resistant ribosomal protection protein	1	0	1	Singleton	2	0	0	0	0	0
+3004446	Haemophilus influenzae PBP3 conferring resistance to beta-lactam antibiotics	protein variant model	cephalosporin; penicillin beta-lactam	antibiotic target alteration	Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3004470	poxtA	protein homolog model	tetracycline antibiotic; oxazolidinone antibiotic; phenicol antibiotic	antibiotic target protection	Miscellaneous ABC-F subfamily ATP-binding cassette ribosomal protection proteins	1	0	1	Singleton	6	0	0	0	0	0
+3004547	dfrA6	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	1	0	1	Singleton	0	1	0	0	0	0
+3004574	Acinetobacter baumannii AbaQ	protein homolog model	fluoroquinolone antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	0	1	1	Singleton	0	0	0	0	1	0
+3004580	Klebsiella pneumoniae KpnE	protein homolog model	macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	2	1
+3004583	Klebsiella pneumoniae KpnF	protein homolog model	macrolide antibiotic; aminoglycoside antibiotic; cephalosporin; tetracycline antibiotic; peptide antibiotic; rifamycin antibiotic; disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	4	1
+3004597	Klebsiella pneumoniae KpnH	protein homolog model	macrolide antibiotic; fluoroquinolone antibiotic; aminoglycoside antibiotic; carbapenem; cephalosporin; penicillin beta-lactam; peptide antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	0	1	1	Singleton	0	0	0	0	1	0
+3004600	LnuH	protein homolog model	lincosamide antibiotic	antibiotic inactivation	lincosamide nucleotidyltransferase (LNU)	1	0	1	Singleton	0	3	0	0	0	0
+3004601	LnuP	protein homolog model	lincosamide antibiotic	antibiotic inactivation	lincosamide nucleotidyltransferase (LNU)	1	0	1	Singleton	0	1	0	0	0	0
+3004608	EreD	protein homolog model	macrolide antibiotic	antibiotic inactivation	macrolide esterase	1	0	1	Singleton	0	2	0	0	0	0
+3004621	AAC(3)-IIe	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	AAC(3)	1	0	1	Singleton	0	1	0	0	0	0
+3004623	AAC(3)-IId	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	AAC(3)	0	1	1	Singleton	0	0	0	0	1	0
+3004655	nimB	protein homolog model	nitroimidazole antibiotic	antibiotic inactivation	nitroimidazole reductase	0	1	1	Singleton	0	0	0	1	0	0
+3004659	Mef(En2)	protein homolog model	macrolide antibiotic; lincosamide antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	2	2	4	Shared_prevalent	1	1	0	1	0	1
+3004682	aadA27	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(3'')	1	0	1	Singleton	0	1	0	0	0	0
+3004683	aadS	protein homolog model	aminoglycoside antibiotic	antibiotic inactivation	ANT(6)	2	0	2	Other	1	1	0	0	0	0
+3004720	tet(X4)	protein homolog model	glycylcycline; tetracycline antibiotic	antibiotic inactivation	tetracycline inactivation enzyme	0	1	1	Singleton	0	0	0	0	1	0
+3005010	qacEdelta1	protein homolog model	disinfecting agents and antiseptics	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	3	6	Core_6_of_6	1	1	1	1	1	1
+3005036	BLMT	protein homolog model	glycopeptide antibiotic	antibiotic inactivation	Bleomycin resistant protein	1	0	1	Singleton	0	1	0	0	0	0
+3005040	YajC	protein homolog model	fluoroquinolone antibiotic; cephalosporin; glycylcycline; penicillin beta-lactam; tetracycline antibiotic; oxazolidinone antibiotic; glycopeptide antibiotic; rifamycin antibiotic; phenicol antibiotic; disinfecting agents and antiseptics	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	0	2	2	Other	0	0	0	1	0	1
+3005043	cmlA9	protein homolog model	phenicol antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	2	1	3	Other	0	1	1	0	0	1
+3005053	ArnT	protein homolog model	peptide antibiotic	antibiotic target alteration	pmr phosphoethanolamine transferase	3	3	6	Core_6_of_6	2	1	2	1	3	1
+3005069	rsmA	protein homolog model	fluoroquinolone antibiotic; diaminopyrimidine antibiotic; phenicol antibiotic	antibiotic efflux	resistance-nodulation-cell division (RND) antibiotic efflux pump	3	3	6	Core_6_of_6	2	12	3	4	7	5
+3005098	qacL	protein homolog model	disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	2	0	2	Other	0	1	1	0	0	0
+3005348	DfrA36	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	1	0	1	Singleton	0	1	0	0	0	0
+3005354	dfr22	protein homolog model	diaminopyrimidine antibiotic	antibiotic target replacement	trimethoprim resistant dihydrofolate reductase dfr	1	1	2	Other	0	1	0	1	0	0
+3006875	EC-14	protein homolog model	cephalosporin	antibiotic inactivation	EC beta-lactamase	0	1	1	Singleton	0	0	0	0	0	1
+3006876	EC-15	protein homolog model	cephalosporin	antibiotic inactivation	EC beta-lactamase	3	0	3	Commercial_exclusive_3_of_3	1	1	1	0	0	0
+3006912	CfiA2	protein homolog model	carbapenem	antibiotic inactivation	CfiA beta-lactamase	1	0	1	Singleton	0	1	0	0	0	0
+3006919	CfiA4	protein homolog model	carbapenem	antibiotic inactivation	CfiA beta-lactamase	0	1	1	Singleton	0	0	0	0	0	1
+3007014	qacJ	protein homolog model	disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	3	3	6	Core_6_of_6	3	14	5	6	3	8
+3007015	qacG	protein homolog model	disinfecting agents and antiseptics	antibiotic efflux	small multidrug resistance (SMR) antibiotic efflux pump	3	3	6	Core_6_of_6	6	13	12	12	9	9
+3007042	msr(G)	protein homolog model	macrolide antibiotic; streptogramin antibiotic	antibiotic target protection	msr-type ABC-F protein	3	1	4	Commercial_core_not_exclusive	1	1	2	1	0	0
+3007044	mef(F)	protein homolog model	macrolide antibiotic	antibiotic efflux	major facilitator superfamily (MFS) antibiotic efflux pump	3	2	5	Commercial_core_not_exclusive	1	2	1	1	0	1
+3007104	nimA	protein homolog model	nitroimidazole antibiotic	antibiotic inactivation	nitroimidazole reductase	1	1	2	Other	2	0	0	0	0	1
+3007107	nimE	protein homolog model	nitroimidazole antibiotic	antibiotic inactivation	nitroimidazole reductase	0	1	1	Singleton	0	0	0	1	0	0
+3007109	nimG	protein homolog model	nitroimidazole antibiotic	antibiotic inactivation	nitroimidazole reductase	2	3	5	Free_range_core_not_exclusive	1	0	1	2	2	2
+3007112	nimJ	protein homolog model	nitroimidazole antibiotic	antibiotic inactivation	nitroimidazole reductase	1	3	4	Free_range_core_not_exclusive	0	1	0	1	1	1
+3007368	FosG	protein homolog model	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	1	0	1	Singleton	0	0	1	0	0	0
+3007369	FosH	protein homolog model	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	1	0	1	Singleton	1	0	0	0	0	0
+3007371	FosA8	protein homolog model	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	1	2	3	Other	0	0	1	2	0	1
+3007372	FosBx1	protein homolog model	phosphonic acid antibiotic	antibiotic inactivation	fosfomycin thiol transferase	1	2	3	Other	0	0	1	2	1	0
+3007437	EBR-5	protein homolog model	carbapenem; cephalosporin; penicillin beta-lactam	antibiotic inactivation	EBR beta-lactamase	1	1	2	Other	0	1	0	1	0	0
+3007837	CARB-58	protein homolog model	penicillin beta-lactam	antibiotic inactivation	CARB beta-lactamase	1	0	1	Singleton	0	1	0	0	0	0
+3008118	CMY-181	protein homolog model	cephalosporin	antibiotic inactivation	CMY beta-lactamase	0	1	1	Singleton	0	0	0	0	1	0
+3008124	CMY-189	protein homolog model	cephalosporin	antibiotic inactivation	CMY beta-lactamase	0	1	1	Singleton	0	0	0	0	1	0
+3008426	OXA-1005	protein homolog model	carbapenem; penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase; OXA-134-like beta-lactamase	0	1	1	Singleton	0	0	0	0	0	1
+3008620	OXA-1208	protein homolog model	carbapenem; penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase; OXA-211-like beta-lactamase	0	1	1	Singleton	0	0	0	0	1	0
+3008768	OXA-991	protein homolog model	carbapenem; penicillin beta-lactam	antibiotic inactivation	OXA beta-lactamase; OXA-134-like beta-lactamase	0	2	2	Other	0	0	0	1	0	1
+3009065	SRT-4	protein homolog model	cephalosporin	antibiotic inactivation	SRT beta-lactamase	1	1	2	Other	0	0	1	0	0	1

@@ -1,0 +1,7 @@
+Sample	TableS5A_positive_canonical_genes	Master_unique_Gene	Master_unique_Raw_Gene	Master_total_hit_rows	ABRicate_NUM_FOUND	Table5_reported_ARG_richness	S5A_minus_Table5	UniqueGene_minus_Table5	UniqueRawGene_minus_Table5	NUMFOUND_minus_Table5
+GHJTF01A	40	40	40	40	40.0	40.0	0.0	0.0	0.0	0.0
+GHJTF02A	38	38	39	39	39.0	39.0	-1.0	-1.0	0.0	0.0
+GHJTF03A	34	34	35	36	35.0	35.0	-1.0	-1.0	0.0	0.0
+GHJTC01A	36	36	37	38	37.0	37.0	-1.0	-1.0	0.0	0.0
+GHJTC02A	90	90	94	97	94.0	94.0	-4.0	-4.0	0.0	0.0
+GHJTC03A	47	47	49	49	49.0	49.0	-2.0	-2.0	0.0	0.0

@@ -1,0 +1,3 @@
+# Preserve archived TSV bytes (including original line endings) and Excel workbook.
+*.tsv -text
+*.xlsx -text

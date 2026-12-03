@@ -1,0 +1,17 @@
+Analysis	Tool_or_database	Version_or_release	Parameter_or_evidence	Status
+Read QC	FastQC	0.12.1	Archived thesis/repository	Recorded
+Read QC	MultiQC	1.18	Archived thesis/repository	Recorded
+Read trimming	fastp	0.23.4	Q20; max low-quality fraction 40%; max N 5; min length 50 bp	Recorded
+Read count verification	SeqKit	2.13.0	Thesis section 3.8; repository version record	Recorded
+Host removal	Bowtie2	2.5.5	Gallus gallus GRCg7b GCF_016699485.2	Recorded
+Assembly	MEGAHIT	1.2.9	Manuscripts 1 and 2; independent per farm	Recorded in manuscript
+Protein prediction	Prodigal	2.6.3	Original final workflow script: ≥500-bp contigs, -p meta; terminal stop symbols removed before RGI protein input; predicted CDS denominator S7A.	Recorded in manuscript
+Acquired ARG annotation	ABRicate	1.4.0	ResFinder; identity ≥90%; reference coverage ≥80%; ≥500-bp assemblies (thesis/manuscript)	Recorded
+ARG reference database	ResFinder	Local snapshot 2026-Mar-04; 3,206 sequences	resfinder_2026Mar04.fasta; SHA-256 e0df4d10932cafa32df26f732574c5984f017fea54cc0b552bd65cc6c815de05; upstream release/commit not recorded	Snapshot and reference fingerprint confirmed
+Read ARG quantification	KMA	1.6.8 (recorded analysis-environment installation; historical executable version unverified)	All six logs: -ipe R1 R2 -t_db <ResFinder index> -o PREFIX -t 18; template identity ≥90%, coverage ≥80%; canonical label strips terminal _digits; highest depth, then coverage, then identity; no additional explicit post-mapping q/p filter in original script.	Mapping and filtering confirmed; exact executed version not printed in logs
+Broad resistome annotation	RGI	6.0.5	Original 2026-09-16 terminal record; final protein mode -t protein -a DIAMOND -n 18 --local -d wgs --clean. All six original Perfect and Strict counts match S7A exactly. DIAMOND version not separately recorded.	Version and final execution workflow confirmed
+Broad resistance database	CARD	CARD canonical 4.0.1; local database date 2026-Mar-04	Original 2026-09-16 RGI terminal record and project database manifest	Recorded
+Virulence annotation	ABRicate	1.4.0 (thesis/repository record; original VFDB command environment abricate_env)	Original 2026-09-17 six-farm command: --db vfdb --minid 90 --mincov 80 --threads 18; ≥500-bp assemblies. Best representative per farm and gene selected by coverage then identity.	Screening and representative-hit parameters confirmed; historical executable version recorded in thesis only
+Virulence reference database	VFDB	4,592 nucleotide sequences; 2026-Mar-04 original run inventory	Original six-farm terminal record 2026-09-17; later ABRicate inventory dated 2026-Jun-05 not substituted for original run. Exact VFDB FASTA fingerprint/upstream release not recovered.	Original snapshot date and size confirmed
+Statistical analysis	Python/NumPy/pandas	Not recorded in available archive	Stage1/2 original scripts use NumPy and pandas; historical interpreter/package versions not established; current conda inventory is not historical proof.	Original code available; exact historical library versions not recovered
+Figures	Matplotlib	Not recorded in available archive	poultry_figures_env and poultry_repo_env currently contain Matplotlib 3.11.2; historical use not established	Outstanding

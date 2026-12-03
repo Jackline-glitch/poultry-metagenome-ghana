@@ -1,0 +1,7 @@
+Sample_ID	Production_system	Bird_type	Feeding_system	Reported_antimicrobial_exposure	Approximate_age	Biological_unit	SRA_run	BioProject
+GHJTF01A	Household free-range	Local poultry	Scavenging	No direct household exposure reported	12–18 months	Farm-level faecal composite	SRR42003590	PRJNA1568465
+GHJTF02A	Household free-range	Local poultry	Scavenging	No direct household exposure reported	12–18 months	Farm-level faecal composite	SRR42003589	PRJNA1568465
+GHJTF03A	Household free-range	Local poultry	Scavenging	No direct household exposure reported	12–18 months	Farm-level faecal composite	SRR42003588	PRJNA1568465
+GHJTC01A	Commercial housed-layer	Commercial layers	Formulated feed	Reported	12–18 months	Farm-level faecal composite	SRR42003587	PRJNA1568465
+GHJTC02A	Commercial housed-layer	Commercial layers	Formulated feed	Reported	12–18 months	Farm-level faecal composite	SRR42003586	PRJNA1568465
+GHJTC03A	Commercial housed-layer	Commercial layers	Formulated feed	Reported	12–18 months	Farm-level faecal composite	SRR42003585	PRJNA1568465

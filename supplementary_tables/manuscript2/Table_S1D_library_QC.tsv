@@ -1,0 +1,7 @@
+Sample_ID	Macrogen_Library_ID	Production_System	Library_Type	Concentration_ng_uL	Concentration_nM	Library_Size_bp	QC_Result	Arrival_Date	Experiment_Date	Order_Number	QC_Method_Size	QC_Method_Quantity	Platform_QC_Criterion_nM	Criterion_Assessment
+FR1	GHJTF01A	Household free-range	TruSeq Nano DNA (350_META)	9.9	22.48	667	Pass	2026-08-14	2026-08-25	EN00012613	TapeStation D1000 Screen Tape	LightCycler qPCR	10	Pass — concentration ≥10 nM
+FR2	GHJTF02A	Household free-range	TruSeq Nano DNA (350_META)	9.97	23.63	639	Pass	2026-08-14	2026-08-25	EN00012613	TapeStation D1000 Screen Tape	LightCycler qPCR	10	Pass — concentration ≥10 nM
+FR3	GHJTF03A	Household free-range	TruSeq Nano DNA (350_META)	20.63	48.99	638	Pass	2026-08-14	2026-08-25	EN00012613	TapeStation D1000 Screen Tape	LightCycler qPCR	10	Pass — concentration ≥10 nM
+CL1	GHJTC01A	Commercial layer	TruSeq Nano DNA (350_META)	7.44	17.98	627	Pass	2026-08-14	2026-08-25	EN00012613	TapeStation D1000 Screen Tape	LightCycler qPCR	10	Pass — concentration ≥10 nM
+CL2	GHJTC02A	Commercial layer	TruSeq Nano DNA (350_META)	18.93	43.92	653	Pass	2026-08-14	2026-08-25	EN00012613	TapeStation D1000 Screen Tape	LightCycler qPCR	10	Pass — concentration ≥10 nM
+CL3	GHJTC03A	Commercial layer	TruSeq Nano DNA (350_META)	7.06	16.25	658	Pass	2026-08-14	2026-08-25	EN00012613	TapeStation D1000 Screen Tape	LightCycler qPCR	10	Pass — concentration ≥10 nM

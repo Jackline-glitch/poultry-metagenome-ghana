@@ -1,0 +1,7 @@
+Sample_ID	Raw_read_pairs_exact	Post_trim_read_pairs_million_rounded	Post_trim_retention_percent_reported	Host_alignment_percent_reported	Host_depleted_read_pairs_exact	Final_retention_percent_reported
+GHJTF01A	15699017	15.2	96.82	0.08	15176450	96.67
+GHJTF02A	18164162	17.59	96.84	0.07	17564604	96.7
+GHJTF03A	19518232	19.1	97.86	0.04	19085394	97.78
+GHJTC01A	16402212	15.45	94.21	0.08	15428031	94.06
+GHJTC02A	17249189	16.73	97.0	0.06	16711158	96.88
+GHJTC03A	18015882	17.37	96.42	0.13	17333496	96.21

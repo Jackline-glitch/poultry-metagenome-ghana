@@ -1,0 +1,99 @@
+Annotation_type	Annotation	Number_of_ARO_models
+Drug_Class	penicillin beta-lactam	41
+Drug_Class	tetracycline antibiotic	40
+Drug_Class	cephalosporin	36
+Drug_Class	fluoroquinolone antibiotic	35
+Drug_Class	aminoglycoside antibiotic	30
+Drug_Class	macrolide antibiotic	28
+Drug_Class	phenicol antibiotic	26
+Drug_Class	disinfecting agents and antiseptics	23
+Drug_Class	glycopeptide antibiotic	17
+Drug_Class	rifamycin antibiotic	14
+Drug_Class	glycylcycline	13
+Drug_Class	diaminopyrimidine antibiotic	12
+Drug_Class	carbapenem	11
+Drug_Class	lincosamide antibiotic	11
+Drug_Class	peptide antibiotic	10
+Drug_Class	phosphonic acid antibiotic	10
+Drug_Class	nucleoside antibiotic	7
+Drug_Class	streptogramin antibiotic	7
+Drug_Class	aminocoumarin antibiotic	6
+Drug_Class	nitroimidazole antibiotic	6
+Drug_Class	monobactam	5
+Drug_Class	streptogramin A antibiotic	4
+Drug_Class	streptogramin B antibiotic	4
+Drug_Class	sulfonamide antibiotic	3
+Drug_Class	oxazolidinone antibiotic	2
+Drug_Class	elfamycin antibiotic	1
+Drug_Class	pleuromutilin antibiotic	1
+Resistance_Mechanism	antibiotic inactivation	84
+Resistance_Mechanism	antibiotic efflux	71
+Resistance_Mechanism	antibiotic target alteration	34
+Resistance_Mechanism	antibiotic target protection	19
+Resistance_Mechanism	antibiotic target replacement	14
+Resistance_Mechanism	reduced permeability to antibiotic	2
+AMR_Gene_Family	major facilitator superfamily (MFS) antibiotic efflux pump	41
+AMR_Gene_Family	resistance-nodulation-cell division (RND) antibiotic efflux pump	28
+AMR_Gene_Family	glycopeptide resistance gene cluster	15
+AMR_Gene_Family	trimethoprim resistant dihydrofolate reductase dfr	11
+AMR_Gene_Family	OXA beta-lactamase	9
+AMR_Gene_Family	tetracycline-resistant ribosomal protection protein	9
+AMR_Gene_Family	fosfomycin thiol transferase	7
+AMR_Gene_Family	ATP-binding cassette (ABC) antibiotic efflux pump	6
+AMR_Gene_Family	macrolide phosphotransferase (MPH)	6
+AMR_Gene_Family	quinolone resistance protein (qnr)	6
+AMR_Gene_Family	small multidrug resistance (SMR) antibiotic efflux pump	6
+AMR_Gene_Family	nitroimidazole reductase	5
+AMR_Gene_Family	vanY	5
+AMR_Gene_Family	AAC(6')	4
+AMR_Gene_Family	ANT(3'')	4
+AMR_Gene_Family	ANT(6)	4
+AMR_Gene_Family	Erm 23S ribosomal RNA methyltransferase	4
+AMR_Gene_Family	lincosamide nucleotidyltransferase (LNU)	4
+AMR_Gene_Family	pmr phosphoethanolamine transferase	4
+AMR_Gene_Family	vanH	4
+AMR_Gene_Family	CARB beta-lactamase	3
+AMR_Gene_Family	OXA-10-like beta-lactamase	3
+AMR_Gene_Family	TEM beta-lactamase	3
+AMR_Gene_Family	chloramphenicol acetyltransferase (CAT)	3
+AMR_Gene_Family	sulfonamide resistant sul	3
+AMR_Gene_Family	vanW	3
+AMR_Gene_Family	AAC(3)	2
+AMR_Gene_Family	APH(3')	2
+AMR_Gene_Family	CMY beta-lactamase	2
+AMR_Gene_Family	CfiA beta-lactamase	2
+AMR_Gene_Family	CfxA beta-lactamase	2
+AMR_Gene_Family	EC beta-lactamase	2
+AMR_Gene_Family	General Bacterial Porin with reduced permeability to beta-lactams	2
+AMR_Gene_Family	OXA-134-like beta-lactamase	2
+AMR_Gene_Family	macrolide esterase	2
+AMR_Gene_Family	msr-type ABC-F protein	2
+AMR_Gene_Family	streptothricin acetyltransferase (SAT)	2
+AMR_Gene_Family	tetracycline inactivation enzyme	2
+AMR_Gene_Family	ACI beta-lactamase	1
+AMR_Gene_Family	ANT(2'')	1
+AMR_Gene_Family	ANT(4')	1
+AMR_Gene_Family	APH(2'')	1
+AMR_Gene_Family	APH(3'')	1
+AMR_Gene_Family	APH(6)	1
+AMR_Gene_Family	Bleomycin resistant protein	1
+AMR_Gene_Family	CblA beta-lactamase	1
+AMR_Gene_Family	EBR beta-lactamase	1
+AMR_Gene_Family	Miscellaneous ABC-F subfamily ATP-binding cassette ribosomal protection proteins	1
+AMR_Gene_Family	NPS beta-lactamase	1
+AMR_Gene_Family	OXA-211-like beta-lactamase	1
+AMR_Gene_Family	OXA-58-like beta-lactamase	1
+AMR_Gene_Family	Penicillin-binding protein mutations conferring resistance to beta-lactam antibiotics	1
+AMR_Gene_Family	SRT beta-lactamase	1
+AMR_Gene_Family	Van ligase	1
+AMR_Gene_Family	aminoglycoside bifunctional resistance protein	1
+AMR_Gene_Family	ampC-type beta-lactamase	1
+AMR_Gene_Family	antibiotic-resistant UhpT	1
+AMR_Gene_Family	antibiotic-resistant cya adenylate cyclase	1
+AMR_Gene_Family	elfamycin resistant EF-Tu	1
+AMR_Gene_Family	kdpDE	1
+AMR_Gene_Family	lsa-type ABC-F protein	1
+AMR_Gene_Family	rifampin ADP-ribosyltransferase (Arr)	1
+AMR_Gene_Family	undecaprenyl pyrophosphate related proteins	1
+AMR_Gene_Family	vanT	1
+AMR_Gene_Family	vanXY	1
