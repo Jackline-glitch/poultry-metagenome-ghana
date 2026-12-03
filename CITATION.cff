@@ -5,10 +5,9 @@ type: software
 authors:
   - family-names: "Tepson"
     given-names: "Jackline Ayebah"
-version: 1.0.1
-doi: 10.5281/zenodo.24752791
+version: 1.1.0
 repository-code: "https://github.com/Jackline-glitch/poultry-metagenome-ghana"
-date-released: 2026-12-02
+date-released: 2026-12-03
 license: MIT
 keywords:
   - shotgun metagenomics
